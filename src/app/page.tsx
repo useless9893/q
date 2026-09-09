@@ -189,7 +189,11 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {papers.map((paper) => {
             const Icon = getPaperIcon(paper);
-            const badgeText = paper.difficulty <= 15 ? "Easy to rank" : `KD ${paper.difficulty}`;
+            // Student-facing badge: actual exam type (SA1 / SA2 / FA1 / Annual) or Previous Year
+            const badgeText =
+              paper.examTypes && paper.examTypes.length > 0
+                ? paper.examTypes.slice(0, 2).join(" / ")
+                : "Previous Year";
 
             return (
               <Card
