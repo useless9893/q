@@ -1,6 +1,7 @@
 export interface Paper {
   id: string;
-  slug: string[]; // ['class-8', 'biology'] for /question-papers/class-8/biology
+  slug: string[]; // ['class-8', 'biology'] or ['unseen-poems-hindi']
+  fullPath?: string; // Canonical full route path
   title: string; // "8th Class Biology Question Paper"
   description: string; // SEO description
   class: string; // "8" or "Polytechnic" etc.
@@ -21,7 +22,8 @@ export interface Paper {
 export const PAPERS: Paper[] = [
   {
     id: "p1-unseen-poems-hindi",
-    slug: ["poems", "unseen-poems-hindi"],
+    slug: ["unseen-poems-hindi"],
+    fullPath: "/poems/unseen-poems-hindi",
     title: "Unseen Poem in Hindi with Questions and Answers",
     description:
       "Download and practice unseen poems in Hindi with questions and answers for school exams. Solved Hindi comprehension passages, practice exercises, and answer keys.",
@@ -49,6 +51,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p2-class-9-bengali",
     slug: ["class-9", "bengali"],
+    fullPath: "/question-papers/class-9/bengali",
     title: "Class 9 Bengali Question Paper 2019 & Madhyamik Model Papers",
     description:
       "Download West Bengal Class 9 Bengali question paper 2019 and previous year Madhyamik preparatory model papers with complete answer guidelines.",
@@ -78,6 +81,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p3-class-8-biology",
     slug: ["class-8", "biology"],
+    fullPath: "/question-papers/class-8/biology",
     title: "8th Class Biology Question Paper (SA1, SA2 & FA3)",
     description:
       "Download 8th class biology question papers for 2017, 2018, and 2019 SA1, SA2, and FA3 examinations. Comprehensive previous years papers for 8th standard biology.",
@@ -123,6 +127,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p4-class-8-maths",
     slug: ["class-8", "maths"],
+    fullPath: "/question-papers/class-8/maths",
     title: "8th Class Maths Question Paper 2018 & SA1 Model Papers",
     description:
       "Get 8th class maths question paper 2018, SA1 mathematics question paper, and 8th standard maths sample model question papers with exam pattern details.",
@@ -156,6 +161,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p5-polytechnic-english",
     slug: ["polytechnic", "english"],
+    fullPath: "/competitive-exams/polytechnic/english",
     title: "Polytechnic English Question Paper 1st Year (Diploma)",
     description:
       "Download Polytechnic diploma 1st year English question papers. Practice previous semester questions, communication skills, and grammar model question papers.",
@@ -183,6 +189,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p6-class-10-telugu",
     slug: ["class-10", "telugu"],
+    fullPath: "/question-papers/class-10/telugu",
     title: "10th Class Telugu SA1 & SA2 Question Paper",
     description:
       "Download 10th class Telugu SA1 and SA2 question papers for 2017 to 2019. Model papers with question pattern for AP and TS SSC board examinations.",
@@ -210,6 +217,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p7-fa-question-papers",
     slug: ["fa-question-papers"],
+    fullPath: "/question-papers/fa-question-papers",
     title: "FA 1 Question Paper (Formative Assessment 1 Model Papers)",
     description:
       "Comprehensive FA 1 question paper collection for school exams. Access Formative Assessment 1 model question papers, unit tests, and revision papers.",
@@ -236,7 +244,8 @@ export const PAPERS: Paper[] = [
   },
   {
     id: "p8-iit-genius",
-    slug: ["competitive-exams", "iit-genius"],
+    slug: ["iit-genius"],
+    fullPath: "/competitive-exams/iit-genius",
     title: "IIT Genius Question Paper & Previous Year Test Papers",
     description:
       "Practice IIT Genius question papers and previous year sample papers. Test your aptitude, science, and mathematics skills for talent search competitions.",
@@ -264,6 +273,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p9-class-6-science",
     slug: ["class-6", "science"],
+    fullPath: "/question-papers/class-6/science",
     title: "6th Standard Science Question Paper 2018 (Government Model)",
     description:
       "Download 6th standard science question paper 2018 and government question papers. Complete 6th class science annual exam model questions with study tips.",
@@ -291,6 +301,7 @@ export const PAPERS: Paper[] = [
   {
     id: "p10-class-8-social",
     slug: ["class-8", "social"],
+    fullPath: "/question-papers/class-8/social",
     title: "8th Class Social Question Paper 2018 SA1 & SA2",
     description:
       "Download 8th class Social Studies question paper 2018 SA1 and government question papers for 8th class 2018 SA2. History, geography, and civics revision.",
@@ -315,7 +326,75 @@ export const PAPERS: Paper[] = [
     content: null,
     relatedPaperIds: ["p3-class-8-biology", "p4-class-8-maths", "p9-class-6-science"],
   },
+  {
+    id: "p11-class-9-english",
+    slug: ["class-9", "english"],
+    fullPath: "/question-papers/class-9/english",
+    title: "9th Class English Question Paper 2019 & Annual Model Papers",
+    description:
+      "Download 9th class 2019 English question paper, 9th annual model question paper, and Class 9 State Board exam papers with grammar exercises.",
+    class: "9",
+    subject: "English",
+    board: "State Board",
+    years: ["2019"],
+    examTypes: ["Annual"],
+    language: "English",
+    primaryKeyword: "9th 2019 english question paper",
+    secondaryKeywords: [
+      "question paper 9th class 2019",
+      "9th model question paper 2019 english",
+      "9th class 2019 english question paper",
+      "2019 9th question paper english",
+      "9th english annual question paper 2019",
+      "english question paper 2019 class 9 state board",
+    ],
+    keywords: [
+      "9th 2019 english question paper",
+      "question paper 9th class 2019",
+      "9th model question paper 2019 english",
+      "9th class 2019 english question paper",
+      "2019 9th question paper english",
+      "9th english annual question paper 2019",
+      "english question paper 2019 class 9 state board",
+    ],
+    totalCombinedVolume: 3260000,
+    difficulty: 23,
+    content: null,
+    relatedPaperIds: ["p2-class-9-bengali", "p4-class-8-maths"],
+  },
+  {
+    id: "p23-class-8-physics",
+    slug: ["class-8", "physics"],
+    fullPath: "/question-papers/class-8/physics",
+    title: "8th Class Physics Question Paper (Annual & Second Term)",
+    description:
+      "Download 8th class physics question paper and 8th standard second term exam model papers with key questions and solutions.",
+    class: "8",
+    subject: "Physics",
+    board: "State Board",
+    years: ["2018", "2019"],
+    examTypes: ["Annual", "Term 2"],
+    language: "English",
+    primaryKeyword: "8th class physics question paper",
+    secondaryKeywords: ["8th standard second term english question paper"],
+    keywords: [
+      "8th class physics question paper",
+      "8th standard second term english question paper",
+    ],
+    totalCombinedVolume: 200000,
+    difficulty: 22,
+    content: null,
+    relatedPaperIds: ["p3-class-8-biology", "p4-class-8-maths", "p10-class-8-social"],
+  },
 ];
+
+/**
+ * Returns the canonical URL path for a paper.
+ */
+export function getPaperPath(paper: Paper): string {
+  if (paper.fullPath) return paper.fullPath;
+  return `/question-papers/${paper.slug.join("/")}`;
+}
 
 /**
  * Normalizes slug segments and finds a matching paper in the dataset.
@@ -324,11 +403,32 @@ export function getPaperBySlug(slug: string[]): Paper | undefined {
   if (!slug || slug.length === 0) return undefined;
   const joinedSlug = slug.map((s) => s.toLowerCase().trim()).join("/");
 
-  return PAPERS.find((p) => p.slug.map((s) => s.toLowerCase().trim()).join("/") === joinedSlug);
+  return PAPERS.find((p) => {
+    const pSlug = p.slug.map((s) => s.toLowerCase().trim()).join("/");
+    if (pSlug === joinedSlug) return true;
+    const pathSlug = getPaperPath(p).replace(/^\/[^/]+\//, "");
+    return pathSlug.toLowerCase() === joinedSlug;
+  });
 }
 
 /**
- * Returns all available Tier 1 papers.
+ * Resolves a paper by its exact route path.
+ */
+export function getPaperByPath(path: string): Paper | undefined {
+  const clean = path.replace(/\/+$/, "").toLowerCase();
+  return PAPERS.find((p) => getPaperPath(p).toLowerCase() === clean);
+}
+
+/**
+ * Returns all papers in a specific URL section (e.g. "question-papers", "poems", "competitive-exams").
+ */
+export function getPapersBySection(section: string): Paper[] {
+  const prefix = `/${section.toLowerCase().trim()}/`;
+  return PAPERS.filter((p) => getPaperPath(p).startsWith(prefix));
+}
+
+/**
+ * Returns all available papers.
  */
 export function getAllPapers(): Paper[] {
   return PAPERS;

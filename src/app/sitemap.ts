@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { getAllPapers } from "@/data/papers";
+import { getAllPapers, getPaperPath } from "@/data/papers";
 
 /**
  * Generates an automated XML sitemap conforming to Google Search Console
@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const papers = getAllPapers();
 
   const paperEntries: MetadataRoute.Sitemap = papers.map((paper) => ({
-    url: `${SITE_CONFIG.url}/question-papers/${paper.slug.join("/")}`,
+    url: `${SITE_CONFIG.url}${getPaperPath(paper)}`,
     lastModified: currentDate,
     changeFrequency: "weekly",
     priority: 0.8,

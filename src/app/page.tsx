@@ -16,7 +16,7 @@ import {
   LucideProps,
 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
-import { getAllPapers, Paper } from "@/data/papers";
+import { getAllPapers, getPaperPath, Paper } from "@/data/papers";
 
 type IconComponent = React.ComponentType<LucideProps>;
 
@@ -200,7 +200,7 @@ export default function Home() {
                 key={paper.id}
                 title={paper.title}
                 description={`${paper.class !== "General" ? `${paper.class} • ` : ""}${paper.subject} • ${paper.board}. ${paper.years.join(", ")} papers.`}
-                href={`/question-papers/${paper.slug.join("/")}`}
+                href={getPaperPath(paper)}
                 icon={Icon}
                 badge={badgeText}
               />
