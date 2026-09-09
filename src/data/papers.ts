@@ -1,21 +1,21 @@
 export interface Paper {
   id: string;
-  slug: string[]; // e.g. ['class-8', 'biology'] for /question-papers/class-8/biology
-  title: string; // e.g. "8th Class Biology Question Paper (SA1, SA2 & Annual)"
-  description: string; // SEO meta description
-  class: string; // e.g. "Class 8"
-  subject: string; // e.g. "Biology"
-  board: string; // e.g. "State Board / CBSE"
-  years: string[]; // e.g. ["2017", "2018", "2019"]
-  examTypes: string[]; // e.g. ["SA1", "SA2", "FA1", "Annual"]
-  language: string; // e.g. "English"
-  primaryKeyword: string; // Main target keyword
-  secondaryKeywords: string[]; // Combined synonyms / variations
-  keywords: string[]; // Array of all keywords this page targets
-  totalCombinedVolume: number; // Aggregate search volume
-  difficulty: number; // Average keyword difficulty KD
-  content: null; // Placeholder for Phase 5 content
-  relatedPaperIds: string[]; // IDs of related papers in this dataset
+  slug: string[]; // ['class-8', 'biology'] for /question-papers/class-8/biology
+  title: string; // "8th Class Biology Question Paper"
+  description: string; // SEO description
+  class: string; // "8" or "Polytechnic" etc.
+  subject: string; // "Biology"
+  board: string; // "General" / "State Board" / "CBSE"
+  years: string[]; // ["2017", "2018", "2019"]
+  examTypes: string[]; // ["SA1", "SA2", "FA1", "FA3", "Annual"]
+  language: string; // "English" / "Hindi" / "Both"
+  primaryKeyword: string; // Main keyword for SEO
+  secondaryKeywords: string[]; // All combined keywords
+  keywords?: string[]; // Optional combined array for easy tag/meta use
+  totalCombinedVolume: number; // Total search volume
+  difficulty: number; // Average KD
+  content: null; // No content yet
+  relatedPaperIds: string[]; // IDs of related papers
 }
 
 export const PAPERS: Paper[] = [
@@ -24,7 +24,7 @@ export const PAPERS: Paper[] = [
     slug: ["poems", "unseen-poems-hindi"],
     title: "Unseen Poem in Hindi with Questions and Answers",
     description:
-      "Practice unseen poems in Hindi with questions and answers for school exams. Includes Hindi comprehension passages, solved practice questions, and marking scheme.",
+      "Download and practice unseen poems in Hindi with questions and answers for school exams. Solved Hindi comprehension passages, practice exercises, and answer keys.",
     class: "All Classes",
     subject: "Hindi Poems",
     board: "CBSE / State Board",
@@ -49,15 +49,15 @@ export const PAPERS: Paper[] = [
   {
     id: "p2-class-9-bengali",
     slug: ["class-9", "bengali"],
-    title: "Class 9 Bengali Question Paper 2019 & Model Papers",
+    title: "Class 9 Bengali Question Paper 2019 & Madhyamik Model Papers",
     description:
-      "Download Class 9 Bengali question papers from 2019, Madhyamik preparatory questions, and class 8 to 9 Bengali sample model papers with guidance.",
-    class: "Class 9",
+      "Download West Bengal Class 9 Bengali question paper 2019 and previous year Madhyamik preparatory model papers with complete answer guidelines.",
+    class: "9",
     subject: "Bengali",
-    board: "WBBSE / State Board",
+    board: "State Board",
     years: ["2019", "2020"],
     examTypes: ["Summative", "Annual"],
-    language: "Bengali",
+    language: "Both",
     primaryKeyword: "class 9 bengali question 2019",
     secondaryKeywords: [
       "2019 bengali question paper",
@@ -78,14 +78,14 @@ export const PAPERS: Paper[] = [
   {
     id: "p3-class-8-biology",
     slug: ["class-8", "biology"],
-    title: "8th Class Biology Question Paper (SA1, SA2 & Annual)",
+    title: "8th Class Biology Question Paper (SA1, SA2 & FA3)",
     description:
-      "Download 8th class biology question papers for 2017, 2018, and 2019 SA2 & FA3 exams. Free question papers for 8th standard biology with preparation tips.",
-    class: "Class 8",
+      "Download 8th class biology question papers for 2017, 2018, and 2019 SA1, SA2, and FA3 examinations. Comprehensive previous years papers for 8th standard biology.",
+    class: "8",
     subject: "Biology",
-    board: "State Board / CBSE",
+    board: "State Board",
     years: ["2017", "2018", "2019"],
-    examTypes: ["SA1", "SA2", "FA3", "Annual"],
+    examTypes: ["SA1", "SA2", "FA1", "FA3", "Annual"],
     language: "English",
     primaryKeyword: "8th class biology question paper",
     secondaryKeywords: [
@@ -123,12 +123,12 @@ export const PAPERS: Paper[] = [
   {
     id: "p4-class-8-maths",
     slug: ["class-8", "maths"],
-    title: "8th Class Maths Question Paper (SA1 & Annual 2018)",
+    title: "8th Class Maths Question Paper 2018 & SA1 Model Papers",
     description:
-      "Get 8th class maths question paper 2018, SA1 maths question paper, and 8th standard mathematics previous year model papers with pattern overview.",
-    class: "Class 8",
-    subject: "Mathematics",
-    board: "State Board / CBSE",
+      "Get 8th class maths question paper 2018, SA1 mathematics question paper, and 8th standard maths sample model question papers with exam pattern details.",
+    class: "8",
+    subject: "Maths",
+    board: "State Board",
     years: ["2018", "2019"],
     examTypes: ["SA1", "Annual"],
     language: "English",
@@ -158,12 +158,12 @@ export const PAPERS: Paper[] = [
     slug: ["polytechnic", "english"],
     title: "Polytechnic English Question Paper 1st Year (Diploma)",
     description:
-      "Download Polytechnic diploma 1st year English question papers. Essential model papers, grammar practice questions, and previous year semester exam papers.",
-    class: "Diploma / Polytechnic",
+      "Download Polytechnic diploma 1st year English question papers. Practice previous semester questions, communication skills, and grammar model question papers.",
+    class: "Polytechnic",
     subject: "English",
-    board: "BTE / State Technical Board",
+    board: "General",
     years: ["2021", "2022", "2023"],
-    examTypes: ["Semester 1", "Annual"],
+    examTypes: ["Annual"],
     language: "English",
     primaryKeyword: "polytechnic english question paper 1st year",
     secondaryKeywords: [
@@ -185,13 +185,13 @@ export const PAPERS: Paper[] = [
     slug: ["class-10", "telugu"],
     title: "10th Class Telugu SA1 & SA2 Question Paper",
     description:
-      "Download 10th class Telugu SA1 and SA2 question papers from 2017 to 2019. Model papers with blue print for AP and TS SSC board examinations.",
-    class: "Class 10",
+      "Download 10th class Telugu SA1 and SA2 question papers for 2017 to 2019. Model papers with question pattern for AP and TS SSC board examinations.",
+    class: "10",
     subject: "Telugu",
-    board: "BSEAP / BSE Telangana",
+    board: "State Board",
     years: ["2017", "2018", "2019"],
     examTypes: ["SA1", "SA2"],
-    language: "Telugu",
+    language: "Both",
     primaryKeyword: "10th class telugu sa1 question paper",
     secondaryKeywords: [
       "sa2 telugu question paper 2018 2019",
@@ -212,13 +212,13 @@ export const PAPERS: Paper[] = [
     slug: ["fa-question-papers"],
     title: "FA 1 Question Paper (Formative Assessment 1 Model Papers)",
     description:
-      "Comprehensive FA 1 question papers collection for school students. Access Formative Assessment 1 model question papers, sample tests, and question banks.",
-    class: "Classes 6-10",
-    subject: "All Subjects",
-    board: "State Board / SCERT",
+      "Comprehensive FA 1 question paper collection for school exams. Access Formative Assessment 1 model question papers, unit tests, and revision papers.",
+    class: "General",
+    subject: "General",
+    board: "State Board",
     years: ["2022", "2023", "2024"],
     examTypes: ["FA1"],
-    language: "English / Regional",
+    language: "Both",
     primaryKeyword: "fa 1 question paper",
     secondaryKeywords: [
       "fa1 question paper",
@@ -239,12 +239,12 @@ export const PAPERS: Paper[] = [
     slug: ["competitive-exams", "iit-genius"],
     title: "IIT Genius Question Paper & Previous Year Test Papers",
     description:
-      "Practice IIT Genius question papers and previous year sample papers. Test your aptitude, science, and mathematics concepts for talent search competitions.",
-    class: "Competitive / Talent Exam",
+      "Practice IIT Genius question papers and previous year sample papers. Test your aptitude, science, and mathematics skills for talent search competitions.",
+    class: "Competitive",
     subject: "Aptitude & Science",
-    board: "National Talent Foundation",
+    board: "General",
     years: ["2022", "2023"],
-    examTypes: ["Talent Search", "Scholarship"],
+    examTypes: ["Annual"],
     language: "English",
     primaryKeyword: "iit genius question paper",
     secondaryKeywords: [
@@ -264,14 +264,14 @@ export const PAPERS: Paper[] = [
   {
     id: "p9-class-6-science",
     slug: ["class-6", "science"],
-    title: "6th Standard Science Question Paper (Government & Model Papers)",
+    title: "6th Standard Science Question Paper 2018 (Government Model)",
     description:
-      "Download 6th standard science question papers (2018 & government question papers). Class 6 science model papers, annual exam tests, and syllabus questions.",
-    class: "Class 6",
+      "Download 6th standard science question paper 2018 and government question papers. Complete 6th class science annual exam model questions with study tips.",
+    class: "6",
     subject: "Science",
-    board: "State Board / Government",
+    board: "State Board",
     years: ["2018", "2019"],
-    examTypes: ["Annual", "Government Model"],
+    examTypes: ["Annual"],
     language: "English",
     primaryKeyword: "6th standard science question paper 2018",
     secondaryKeywords: [
@@ -291,27 +291,27 @@ export const PAPERS: Paper[] = [
   {
     id: "p10-class-8-social",
     slug: ["class-8", "social"],
-    title: "8th Class Social Question Paper (SA1, SA2 2018)",
+    title: "8th Class Social Question Paper 2018 SA1 & SA2",
     description:
-      "Download 8th class Social Studies question paper 2018 SA1 & SA2 government question papers. Comprehensive revision for history, geography, and civics.",
-    class: "Class 8",
-    subject: "Social Studies",
-    board: "State Board / Government",
+      "Download 8th class Social Studies question paper 2018 SA1 and government question papers for 8th class 2018 SA2. History, geography, and civics revision.",
+    class: "8",
+    subject: "Social",
+    board: "State Board",
     years: ["2018", "2019"],
     examTypes: ["SA1", "SA2"],
     language: "English",
     primaryKeyword: "8th class social question paper 2018 sa1",
     secondaryKeywords: [
       "government question papers for 8th class 2018 sa2",
-      "8th social sa1 paper",
+      "8th class social question paper 2018 sa1 government",
     ],
     keywords: [
       "8th class social question paper 2018 sa1",
       "government question papers for 8th class 2018 sa2",
-      "8th social sa1 paper",
+      "8th class social question paper 2018 sa1 government",
     ],
-    totalCombinedVolume: 2070000,
-    difficulty: 22,
+    totalCombinedVolume: 2076000,
+    difficulty: 23,
     content: null,
     relatedPaperIds: ["p3-class-8-biology", "p4-class-8-maths", "p9-class-6-science"],
   },
