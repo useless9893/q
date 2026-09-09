@@ -152,6 +152,7 @@ export default function Home() {
       </section>
 
       {/* <!-- ADSENSE: Below-hero leaderboard ad placeholder --> */}
+      {/*
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
         <div
           role="note"
@@ -162,6 +163,7 @@ export default function Home() {
           <span className="text-[10px] text-text-muted/60 mt-0.5">728x90 Responsive Unit</span>
         </div>
       </div>
+      */}
 
       {/* Section 1: Available Question Papers (10 Tier 1 Verified Live Pages) */}
       <section

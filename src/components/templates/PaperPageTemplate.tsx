@@ -187,6 +187,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
 
               {/* In-Content Ad Placeholder */}
               {/* <!-- ADSENSE: In-content ad placeholder --> */}
+              {/*
               <div
                 role="note"
                 aria-label="Advertisement placeholder"
@@ -195,6 +196,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 <span>Advertisement Placeholder (In-Content)</span>
                 <span className="text-[10px] text-text-muted/60 mt-1">Responsive Ad Unit</span>
               </div>
+              */}
 
               {/* Tips Section */}
               <section
@@ -296,6 +298,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
 
               {/* Before Footer Ad Placeholder */}
               {/* <!-- ADSENSE: Before-footer ad placeholder --> */}
+              {/*
               <div
                 role="note"
                 aria-label="Advertisement placeholder"
@@ -304,6 +307,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 <span>Advertisement Placeholder (Before Footer)</span>
                 <span className="text-[10px] text-text-muted/60 mt-1">Horizontal Banner Ad Unit</span>
               </div>
+              */}
             </div>
 
             {/* Right Column (Sidebar, 30% / 4 of 12 cols) */}
@@ -348,6 +352,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
 
               {/* Sidebar Ad Placeholder */}
               {/* <!-- ADSENSE: Sidebar ad placeholder --> */}
+              {/*
               <div
                 role="note"
                 aria-label="Advertisement placeholder"
@@ -356,6 +361,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 <span>Advertisement Placeholder (Sidebar)</span>
                 <span className="text-[10px] text-text-muted/60 mt-1">300x250 or Sticky Box</span>
               </div>
+              */}
 
               {/* Related Papers Section */}
               <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-4">
