@@ -52,21 +52,32 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: [
       {
-        url: "/sociobodh-logo.webp",
+        url: "/questionbodh-og.webp",
         width: 1200,
         height: 630,
         alt: "QuestionBodh — Your Question Paper Hub",
       },
     ],
   },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      { url: "/icon.svg" },
+    ],
+  },
+  manifest: "/site.webmanifest",
   twitter: {
     card: "summary_large_image",
     title: "QuestionBodh — Your Question Paper Hub",
     description: SITE_CONFIG.description,
-    images: ["/sociobodh-logo.webp"],
-  },
-  icons: {
-    icon: "/favicon.ico",
+    images: ["/questionbodh-og.webp"],
   },
 };
 

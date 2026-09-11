@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Globe, Share2 } from "lucide-react";
+import { Logo } from "@/components/ui/Logo";
 
 export function Footer() {
   return (
@@ -11,13 +12,7 @@ export function Footer() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
             {/* Column 1: Brand & Description & Social Placeholders */}
             <div className="flex flex-col">
-              <Link
-                href="/"
-                className="font-outfit text-xl font-bold tracking-tight text-brand-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded-sm transition-opacity hover:opacity-95"
-                aria-label="QuestionBodh Home"
-              >
-                Question<span className="text-brand-gold">Bodh</span>
-              </Link>
+              <Logo size="sm" />
               <p className="mt-3 text-sm text-text-secondary leading-relaxed max-w-xs">
                 Find question papers for all classes, boards, and competitive exams.
               </p>

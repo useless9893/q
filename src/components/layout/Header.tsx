@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { Menu, Search, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { Logo } from "@/components/ui/Logo";
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -93,13 +94,9 @@ export function Header() {
               <div className="flex flex-col flex-1">
                 {/* Drawer Header with Logo & Touch-friendly Close Button */}
                 <div className="flex items-center justify-between pb-4 border-b border-border-subtle">
-                  <Link
-                    href="/"
-                    className="font-outfit text-xl font-bold tracking-tight text-brand-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded-sm"
-                    onClick={handleClose}
-                  >
-                    Question<span className="text-brand-gold">Bodh</span>
-                  </Link>
+                  <div onClick={handleClose}>
+                    <Logo size="sm" />
+                  </div>
 
                   {/* Accessible 44px touch target close button */}
                   <button
@@ -179,15 +176,9 @@ export function Header() {
     <>
       <header className="sticky top-0 z-50 w-full h-14 lg:h-16 bg-brand-navy/85 backdrop-blur-md border-b border-border-subtle transition-all duration-normal">
         <div className="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          {/* Left: Text Logo */}
+          {/* Left: Brand Logo */}
           <div className="flex items-center">
-            <Link
-              href="/"
-              className="font-outfit text-xl lg:text-2xl font-bold tracking-tight text-brand-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold rounded-sm transition-opacity hover:opacity-95"
-              aria-label="QuestionBodh Home"
-            >
-              Question<span className="text-brand-gold">Bodh</span>
-            </Link>
+            <Logo size="sm" />
           </div>
 
           {/* Center: Desktop Navigation Links (Only existing pages for Phase 2) */}
