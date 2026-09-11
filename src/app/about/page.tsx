@@ -43,21 +43,46 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "@id": pageUrl,
-    name: "About QuestionBodh",
-    description: "About QuestionBodh — India's growing question paper hub for school, board, university, and competitive exam preparation.",
-    url: pageUrl,
-    publisher: {
-      "@type": "Organization",
-      name: SITE_CONFIG.name,
-      url: SITE_CONFIG.url,
-      contactPoint: {
-        "@type": "ContactPoint",
-        email: "contact@questionbodh.com",
-        contactType: "customer service",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": `${pageUrl}#about`,
+        name: "About QuestionBodh",
+        description:
+          "Learn about QuestionBodh and its founder Mohd Aftab — India's growing question paper hub for school, board, university, and competitive exam preparation.",
+        url: pageUrl,
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+          logo: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+          contactPoint: {
+            "@type": "ContactPoint",
+            email: "contact@questionbodh.com",
+            contactType: "customer service",
+          },
+        },
       },
-    },
+      {
+        "@type": "Person",
+        "@id": `${pageUrl}#author`,
+        name: "Mohd Aftab",
+        jobTitle: "Founder & Lead Academic Curator",
+        url: `${pageUrl}#mohd-aftab`,
+        image: `${SITE_CONFIG.url}/founder.webp`,
+        description:
+          "Founder and Lead Academic Curator of QuestionBodh. Leads the academic research, curriculum alignment, and transcription verification for school, state board, and competitive exam question papers.",
+        worksFor: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+        },
+        sameAs: [
+          SITE_CONFIG.links.twitter,
+          SITE_CONFIG.links.github,
+        ],
+      },
+    ],
   };
 
   const breadcrumbItems = [
@@ -268,6 +293,71 @@ export default function AboutPage() {
                 </span>
               </li>
             </ul>
+          </section>
+
+          {/* Academic Leadership & Editorial Team (E-E-A-T) */}
+          <section
+            id="mohd-aftab"
+            aria-labelledby="leadership-heading"
+            className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-bg-card via-brand-navy-light/40 to-bg-card border border-brand-gold/30 space-y-6 shadow-lg"
+          >
+            <div className="flex items-center gap-2.5">
+              <Sparkles className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+              <h2
+                id="leadership-heading"
+                className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
+              >
+                Academic Leadership & Editorial Team
+              </h2>
+            </div>
+
+            <div className="flex flex-col md:flex-row items-center md:items-start gap-6 pt-2">
+              {/* Founder Avatar */}
+              <div className="relative shrink-0">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-2 border-brand-gold/40 shadow-glow bg-brand-navy p-1">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/founder.webp"
+                    alt="Mohd Aftab — Founder & Lead Academic Curator of QuestionBodh"
+                    width={128}
+                    height={128}
+                    className="w-full h-full object-cover rounded-xl"
+                    loading="lazy"
+                  />
+                </div>
+                <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-gold text-brand-navy border border-white/20 shadow-sm">
+                  Founder
+                </span>
+              </div>
+
+              {/* Bio Details */}
+              <div className="space-y-3 text-center md:text-left flex-1">
+                <div>
+                  <h3 className="font-heading text-xl sm:text-2xl font-bold text-brand-white">
+                    Mohd Aftab
+                  </h3>
+                  <p className="text-xs sm:text-sm font-medium text-brand-gold">
+                    Founder & Lead Academic Curator • QuestionBodh
+                  </p>
+                </div>
+
+                <p className="text-sm text-text-secondary leading-relaxed">
+                  Mohd Aftab leads the academic curation, blueprint transcription, and curriculum verification at QuestionBodh. With a steadfast commitment to democratic education, he created QuestionBodh to bridge the resource divide for millions of students preparing for State Boards (BSEB, UPMSP, WBBSE), Central Boards, and competitive exams across India.
+                </p>
+
+                <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-1 text-xs">
+                  <span className="px-2.5 py-1 rounded-full bg-brand-navy-light/80 text-brand-gold border border-brand-gold/30 font-medium">
+                    Verified Academic Curator
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-brand-navy-light/80 text-text-secondary border border-border-subtle font-medium">
+                    Curriculum Architecture
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-brand-navy-light/80 text-text-secondary border border-border-subtle font-medium">
+                    Open Educational Resources (OER)
+                  </span>
+                </div>
+              </div>
+            </div>
           </section>
 
           {/* Contact Section */}

@@ -7,8 +7,9 @@ export const SITE_CONFIG = {
   description:
     "Find previous year question papers, model papers, syllabus, and solutions across school classes, state and central boards, university semesters, and competitive exams.",
   author: {
-    name: "QuestionBodh Editorial Team",
-    url: "https://www.questionbodh.com",
+    name: "Mohd Aftab",
+    title: "Founder & Lead Academic Curator",
+    url: "https://www.questionbodh.com/about",
   },
   links: {
     twitter: "https://twitter.com/questionbodh",

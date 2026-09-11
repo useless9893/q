@@ -360,12 +360,18 @@ export function Header() {
                     />
                   </button>
 
-                  {/* Dropdown Menu Panel (Double-Bezel Hardware aesthetic) */}
-                  {isOpen && link.items && (
+                  {/* Dropdown Menu Panel: Rendered in SSR DOM for SEO crawlability */}
+                  {link.items && (
                     <div
-                      className="absolute top-full left-1/2 -translate-x-1/2 pt-2 z-50 w-80 xl:w-96 animate-in fade-in slide-in-from-top-2 duration-200"
+                      className={cn(
+                        "absolute top-full left-1/2 -translate-x-1/2 pt-2 z-50 w-80 xl:w-96 transition-all duration-200",
+                        isOpen
+                          ? "opacity-100 pointer-events-auto translate-y-0 visible"
+                          : "opacity-0 pointer-events-none -translate-y-1 invisible"
+                      )}
                       role="menu"
                       aria-orientation="vertical"
+                      aria-hidden={!isOpen}
                     >
                       {/* Outer Hardware Shell */}
                       <div className="p-2 rounded-2xl bg-brand-navy-light/95 backdrop-blur-xl border border-border-subtle shadow-2xl ring-1 ring-white/10">

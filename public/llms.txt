@@ -1,0 +1,45 @@
+# QuestionBodh (https://www.questionbodh.com)
+> India's premier academic repository for school classes (6-12), state education boards, university degree semesters, and competitive examination question papers.
+
+## Core Academic Repositories
+
+### 1. State Education Boards (/board)
+Verified previous year question papers, OMR objective question banks, and official blueprints:
+- [Bihar Board BSEB](https://www.questionbodh.com/board/bihar-board): Matric (10th) and Inter (12th) objective sets & model papers.
+- [UP Board UPMSP](https://www.questionbodh.com/board/up-board/class-10): High School Class 10 examination papers & marking patterns.
+- [Madhyamik WBBSE](https://www.questionbodh.com/board/madhyamik): West Bengal Class 10 Physical Science and Mathematics papers.
+- [HBSE Haryana](https://www.questionbodh.com/board/hbse): Senior Secondary Class 12 question sets.
+- [HP Board HPBOSE](https://www.questionbodh.com/board/hp-board/class-11): +1 Chemistry and Physics papers.
+- [Odisha Board](https://www.questionbodh.com/board/odisha-board/class-10): BSE Odisha High School MIL Odia and exam sets.
+
+### 2. National & State Competitive Exams (/competitive-exams)
+Solved past examination papers and answer keys:
+- [UPSC Civil Services](https://www.questionbodh.com/competitive-exams/upsc): IAS Prelims General Studies Paper 1 and CSAT past papers.
+- [CTET](https://www.questionbodh.com/competitive-exams/ctet): Central Teacher Eligibility Test Paper 2 questions with solutions.
+- [KTET](https://www.questionbodh.com/competitive-exams/ktet): Kerala High School Teacher Eligibility Test (Category 3).
+- [MPPSC](https://www.questionbodh.com/competitive-exams/mppsc): Madhya Pradesh State Service Prelims GS papers.
+- [Polytechnic](https://www.questionbodh.com/competitive-exams/polytechnic/english): 1st year diploma communication English papers.
+- [Olympiads & Scholarships](https://www.questionbodh.com/competitive-exams/iit-genius): IIT Genius, Hindustan Olympiad, and Dakshana selection tests.
+
+### 3. University Degree Semesters (/university)
+Semester question papers for B.A, B.Sc, B.Com, and B.Tech under CBCS:
+- [Aligarh Muslim University](https://www.questionbodh.com/university/amu): Class 11 entrance and semester papers.
+- [Tripura University](https://www.questionbodh.com/university/tripura-university): CBCS semester question papers for undergraduate degrees.
+- [RTMNU Nagpur University](https://www.questionbodh.com/university/nagpur-university): Summer and winter B.Sc/B.Com degree papers.
+- [Lovely Professional University](https://www.questionbodh.com/university/lpu): Engineering MTH 165, ECE 213 end-term exams.
+- [Thiruvalluvar University](https://www.questionbodh.com/university/thiruvalluvar-university): Foundation Tamil and degree examination sets.
+
+### 4. School Classes 6 to 12 (/question-papers)
+- Formative Assessments (FA1, FA3) and Summative Assessments (SA1, SA2).
+- Complete subject coverage: Mathematics, Science, Biology, Social Science, Hindi, English, Sanskrit, and regional languages.
+
+### 5. Interactive Practice & Literature
+- [General Knowledge Quiz](https://www.questionbodh.com/gk/english): 4-category test engine with verified explanations.
+- [GK in Hindi](https://www.questionbodh.com/gk/hindi): 10-question practice sets in Hindi.
+- [Hindi Unseen Poems](https://www.questionbodh.com/poems/unseen-poems-hindi): Apathit Kavyansh with solved multiple choice answers.
+- [Chapter Q&A](https://www.questionbodh.com/chapter-questions): Textbook workbook solutions (Suvira Story, Vibhu Kaka, Vinay Ke Pad, Binda, Baat Athani Ki).
+
+## Editorial Leadership
+QuestionBodh is curated under the editorial leadership of **Mohd Aftab** (Founder & Lead Academic Curator). All papers and solutions are verified against official board publications and curriculum blueprints.
+Contact: contact@questionbodh.com
+About: https://www.questionbodh.com/about

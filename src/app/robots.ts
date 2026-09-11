@@ -9,8 +9,13 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
-        disallow: ["/test-components/", "/api/"],
+        allow: ["/", "/api/og"],
+        disallow: ["/test-components/", "/offline"],
+      },
+      {
+        userAgent: ["GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "anthropic-ai"],
+        allow: ["/", "/llms.txt", "/llms-full.txt"],
+        disallow: ["/offline"],
       },
     ],
     sitemap: `${SITE_CONFIG.url}/sitemap.xml`,

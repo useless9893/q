@@ -30,6 +30,9 @@ export const metadata: Metadata = {
   },
   description: SITE_CONFIG.description,
   keywords: SITE_CONFIG.keywords,
+  alternates: {
+    canonical: SITE_CONFIG.url,
+  },
   authors: [{ name: SITE_CONFIG.author.name, url: SITE_CONFIG.author.url }],
   creator: SITE_CONFIG.author.name,
   publisher: SITE_CONFIG.name,
@@ -115,7 +118,7 @@ export default function RootLayout({
         {/* Microsoft Clarity */}
         <Script
           id="microsoft-clarity"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               (function(c,l,a,r,i,t,y){

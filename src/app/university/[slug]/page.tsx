@@ -146,8 +146,8 @@ export default async function UniversityDetailPage({ params }: PageProps) {
         dateModified: "2025-02-01T08:00:00+05:30",
         author: {
           "@type": "Person",
-          name: "Deepak Kumar",
-          jobTitle: "Lead Academic Curator",
+          name: "Mohd Aftab",
+          jobTitle: "Founder & Lead Academic Curator",
           url: `${SITE_CONFIG.url}/about`,
         },
         publisher: {
@@ -182,8 +182,8 @@ export default async function UniversityDetailPage({ params }: PageProps) {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Universities", href: "#" },
-    { label: university.location.state, href: "#" },
+    { label: "Universities", href: "/university" },
+    { label: university.location.state, href: `/university/${university.slug}` },
     { label: university.name, href: `/university/${university.slug}` },
   ];
 

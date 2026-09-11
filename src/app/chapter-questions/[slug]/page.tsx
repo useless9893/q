@@ -135,8 +135,8 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
         dateModified: "2025-02-01T08:00:00+05:30",
         author: {
           "@type": "Person",
-          name: "Deepak Kumar",
-          jobTitle: "Lead Academic Curator",
+          name: "Mohd Aftab",
+          jobTitle: "Founder & Lead Academic Curator",
           url: `${SITE_CONFIG.url}/about`,
         },
         publisher: {
@@ -172,7 +172,7 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Chapter Questions", href: "#" },
+    { label: "Chapter Q&A", href: "/chapter-questions" },
     { label: chapter.chapterName, href: `/chapter-questions/${chapter.slug}` },
   ];
 

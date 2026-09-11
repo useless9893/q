@@ -1,0 +1,50 @@
+# QuestionBodh (Full Specification & Academic Manifest)
+Canonical Domain: https://www.questionbodh.com
+Founder & Lead Academic Curator: Mohd Aftab
+
+QuestionBodh is an educational resource platform offering open, ad-supported access to authentic previous years' question papers, model examination blueprints, OMR practice banks, and verified step-by-step solutions for students across India.
+
+## Category 1: State Education Boards
+- BSEB Bihar School Examination Board: Matric (Class 10) & Intermediate (Class 12) objective sets in Hindi, English, Math, Science, and Social Science.
+- UPMSP Uttar Pradesh Madhyamik Shiksha Parishad: Class 10 High School Hindi, Science, and Mathematics previous years papers.
+- WBBSE West Bengal Board of Secondary Education: Madhyamik Class 10 Physical Science, Life Science, and Math papers.
+- HBSE Board of School Education Haryana: Class 11 and Class 12 Physics, Chemistry, and Mathematics annual papers.
+- HPBOSE Himachal Pradesh Board of School Education: Class 11 Chemistry and Physics papers.
+- BSE Odisha: Class 10 High School MIL Odia and annual exam sets.
+
+## Category 2: Competitive Entrance & Recruitment Examinations
+- UPSC (Union Public Service Commission): Civil Services Preliminary Examination (GS Paper 1 & CSAT).
+- CTET (Central Teacher Eligibility Test): Paper 2 Elementary Stage with verified answer keys.
+- KTET (Kerala Teacher Eligibility Test): Category 3 High School Physical Science.
+- MPPSC (Madhya Pradesh Public Service Commission): State Service Prelims GS.
+- Polytechnic: SBTET / BTE Diploma 1st Year Technical Communication & English papers.
+- JNVST: Jawahar Navodaya Vidyalaya Class 9 Lateral Entry Selection Test.
+- State Police Recruitment: Mumbai & Pune Police Constable written examinations.
+- Talent Search & Olympiads: IIT Genius STEM Foundation, Hindustan Olympiad, Dakshana Foundation JDST/NDST tests.
+
+## Category 3: Central & State Universities
+- Aligarh Muslim University (AMU): Class 11 Senior Secondary School Entrance and university semester exams.
+- Tripura University: Undergraduate B.A, B.Sc, B.Com, and B.Tech CBCS semester examination papers.
+- RTMNU Rashtrasant Tukadoji Maharaj Nagpur University: Bachelor of Science and Commerce summer/winter papers.
+- Lovely Professional University (LPU): Engineering MTH 165 (Calculus), ECE 213, ECE 131 ETE exams.
+- Thiruvalluvar University: Tamil Literature foundation and B.A/B.Sc semester degree papers.
+
+## Category 4: School Classes (6 through 12)
+- Class 6: Mathematics, Science, Social Science, English.
+- Class 7: Hindi, English, Bengali, All Subjects.
+- Class 8: Biology (SA1, SA2, FA3), Mathematics (2017, 2018), Social Studies, Hindi, Physics, Sanskrit.
+- Class 9: English (Annual & State Board), Mathematics, Bengali (Madhyamik prep).
+- Class 10: Science (Objective & Subjective), SA1 Sets, Telugu.
+- Higher Secondary (11-12): Chemistry, Physics, Bengali HS, Math HS.
+
+## Category 5: Interactive General Knowledge & Literature Q&A
+- Interactive GK Quiz (English): Multiple-choice questions across Indian History, Physical Geography, General Science, and Current Affairs.
+- सामान्य ज्ञान प्रश्नोत्तरी (हिन्दी): Devanagari GK test with conceptual explanations.
+- Hindi Unseen Poems (अपठित काव्यांश): High-yield comprehension poems with objective questions.
+- Chapter Q&A: In-depth workbook answers for Suvira Story, Vibhu Kaka, Vinay Ke Pad (Tulsidas), Binda (Mahadevi Verma), Baat Athani Ki (Sudarshan), and Springtime à la Carte (O. Henry).
+
+## Editorial & Quality Standards
+All examination papers and questions published on QuestionBodh are collected from official board publications, university portals, and authorized educational repositories.
+Transcriptions, marking schemes, and answer options are verified by our academic curator Mohd Aftab.
+Contact Email: contact@questionbodh.com
+Website: https://www.questionbodh.com

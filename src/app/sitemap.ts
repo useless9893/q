@@ -110,6 +110,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const hubEntries: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_CONFIG.url}/board`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_CONFIG.url}/competitive-exams`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_CONFIG.url}/university`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_CONFIG.url}/chapter-questions`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_CONFIG.url}/question-papers`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+  ];
+
   const allEntries: MetadataRoute.Sitemap = [
     {
       url: SITE_CONFIG.url,
@@ -117,6 +150,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
     },
+    ...hubEntries,
     ...legalEntries,
     ...paperEntries,
     ...boardEntries,

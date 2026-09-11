@@ -91,13 +91,13 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
       answer: `Yes. All question papers for Class ${paper.class} (${paper.board}) strictly follow the official textbook curriculum, marking schemes, and blueprints released by the respective education boards.`,
     },
     {
-      question: `Can I download this ${paper.title} as a PDF?`,
+      question: `Can I download this ${paper.title} as a PDF or save for offline study?`,
       answer:
-        "A fast, one-click PDF download option will be enabled directly on this page as soon as the transcribed questions and verified answers are published.",
+        "Yes. You can use your browser's Print feature (Ctrl+P or Cmd+P) to save this entire verified question set directly as a clean PDF. Furthermore, all papers you open are automatically cached offline by QuestionBodh so you can practice even without an internet connection.",
     },
   ];
 
-  // Schema.org Article, FAQPage & WebPage JSON-LD
+  // Schema.org Article, LearningResource, FAQPage & WebPage JSON-LD
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -113,8 +113,8 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
         dateModified: "2025-02-01T08:00:00+05:30",
         author: {
           "@type": "Person",
-          name: "Deepak Kumar",
-          jobTitle: "Lead Academic Curator",
+          name: "Mohd Aftab",
+          jobTitle: "Founder & Lead Academic Curator",
           url: `${SITE_CONFIG.url}/about`,
         },
         publisher: {
@@ -132,6 +132,22 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
           name: paper.subject,
         },
         educationalLevel: paper.class,
+      },
+      {
+        "@type": "LearningResource",
+        "@id": `${pageUrl}#learning-resource`,
+        name: paper.title,
+        description: paper.description,
+        learningResourceType: "Exam paper",
+        educationalLevel: `Class ${paper.class}`,
+        assesses: paper.subject,
+        url: pageUrl,
+        inLanguage: isHindi ? "hi" : paper.language ? paper.language.toLowerCase() : "en",
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+        },
       },
       {
         "@type": "FAQPage",

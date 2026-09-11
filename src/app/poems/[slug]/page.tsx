@@ -136,8 +136,8 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
         dateModified: "2025-02-01T08:00:00+05:30",
         author: {
           "@type": "Person",
-          name: "Deepak Kumar",
-          jobTitle: "Lead Academic Curator",
+          name: "Mohd Aftab",
+          jobTitle: "Founder & Lead Academic Curator",
           url: `${SITE_CONFIG.url}/about`,
         },
         publisher: {
@@ -173,8 +173,8 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Poems", href: "#" },
-    { label: "Hindi", href: "#" },
+    { label: "Chapter Q&A", href: "/chapter-questions" },
+    { label: "Hindi Poems", href: "/poems/unseen-poems-hindi" },
     { label: poem.title, href: `/poems/${poem.slug}` },
   ];
 

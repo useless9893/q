@@ -145,8 +145,8 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
         dateModified: "2025-02-01T08:00:00+05:30",
         author: {
           "@type": "Person",
-          name: "Deepak Kumar",
-          jobTitle: "Lead Academic Curator",
+          name: "Mohd Aftab",
+          jobTitle: "Founder & Lead Academic Curator",
           url: `${SITE_CONFIG.url}/about`,
         },
         publisher: {
@@ -182,8 +182,8 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Board Papers", href: "#" },
-    { label: boardPaper.boardName, href: "#" },
+    { label: "Board Exams", href: "/board" },
+    { label: boardPaper.boardName, href: `/board/${boardPaper.slug[0]}` },
     { label: boardPaper.title, href: boardPaper.fullPath },
   ];
 
