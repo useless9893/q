@@ -4,6 +4,7 @@ import { getAllPapers, getPaperPath } from "@/data/papers";
 import { getAllUniversities } from "@/data/universities";
 import { getAllPoems } from "@/data/poems";
 import { getAllExams } from "@/data/exams";
+import { getAllChapters } from "@/data/chapters";
 
 /**
  * Generates an automated XML sitemap conforming to Google Search Console
@@ -15,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const universities = getAllUniversities();
   const poems = getAllPoems();
   const exams = getAllExams();
+  const chapters = getAllChapters();
 
   const paperEntries: MetadataRoute.Sitemap = papers.map((paper) => ({
     url: `${SITE_CONFIG.url}${getPaperPath(paper)}`,
@@ -39,6 +41,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const examEntries: MetadataRoute.Sitemap = exams.map((exam) => ({
     url: `${SITE_CONFIG.url}${exam.fullPath}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const chapterEntries: MetadataRoute.Sitemap = chapters.map((chapter) => ({
+    url: `${SITE_CONFIG.url}/chapter-questions/${chapter.slug}`,
     lastModified: currentDate,
     changeFrequency: "weekly",
     priority: 0.8,
@@ -84,10 +93,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
     },
+    ...legalEntries,
     ...paperEntries,
     ...universityEntries,
     ...poemEntries,
     ...examEntries,
-    ...legalEntries,
+    ...chapterEntries,
   ];
 }

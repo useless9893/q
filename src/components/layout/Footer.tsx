@@ -1,8 +1,11 @@
 import Link from "next/link";
 import { Globe, Share2 } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
+import { FOOTER_LINKS } from "@/lib/constants";
 
 export function Footer() {
+  const { quickLinks, resources, legal } = FOOTER_LINKS;
+
   return (
     <>
       {/* <!-- ADSENSE: Footer ad placeholder --> */}
@@ -37,81 +40,57 @@ export function Footer() {
             {/* Column 2: Quick Links */}
             <div>
               <h3 className="font-outfit text-xs font-semibold uppercase tracking-wider text-text-primary mb-4">
-                Quick Links
+                {quickLinks.title}
               </h3>
               <ul className="space-y-2.5 text-sm" role="list">
-                <li>
-                  <Link
-                    href="/"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    Home
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/about"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    Contact Us
-                  </Link>
-                </li>
+                {quickLinks.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
 
-            {/* Column 3: Resources (Coming Soon — no broken links) */}
+            {/* Column 3: Featured Papers & Exams (Real verified routes) */}
             <div>
               <h3 className="font-outfit text-xs font-semibold uppercase tracking-wider text-text-primary mb-4">
-                Resources
+                {resources.title}
               </h3>
-              <div className="flex flex-col items-start gap-2">
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-brand-navy-light text-brand-gold border border-border-subtle">
-                  Coming Soon
-                </span>
-                <p className="text-xs text-text-muted leading-relaxed">
-                  Curated study materials, model papers, and syllabus guides are currently being prepared.
-                </p>
-              </div>
+              <ul className="space-y-2.5 text-sm" role="list">
+                {resources.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             {/* Column 4: Legal */}
             <div>
               <h3 className="font-outfit text-xs font-semibold uppercase tracking-wider text-text-primary mb-4">
-                Legal
+                {legal.title}
               </h3>
               <ul className="space-y-2.5 text-sm" role="list">
-                <li>
-                  <Link
-                    href="/privacy-policy"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    Privacy Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/terms-of-service"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    Terms of Service
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/disclaimer"
-                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                  >
-                    Disclaimer
-                  </Link>
-                </li>
+                {legal.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

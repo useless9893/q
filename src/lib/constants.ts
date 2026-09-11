@@ -26,12 +26,16 @@ export const SITE_CONFIG = {
   ],
 };
 
-// Only include links to pages that exist after Phase 2 (Homepage only)
-// TODO: Add as pages are built for future links:
-// - /question-papers
-// - /poems/unseen-poems-hindi
-// - /gk/english
-// - /competitive-exams
+// ONLY add nav links for routes that have a dedicated index page.
+// Since we currently have individual detail pages (not top-level index hubs like /question-papers/),
+// we keep nav minimal: just Home for now.
+// Rule: DO NOT add a nav link unless clicking it leads to a real, working page.
+// Future index routes to add once index pages exist:
+// - /question-papers (Question Papers)
+// - /poems (Poems)
+// - /competitive-exams (Competitive Exams)
+// - /university (Universities)
+// - /gk (General Knowledge)
 export const NAV_LINKS: NavLink[] = [
   {
     label: "Home",
@@ -39,21 +43,28 @@ export const NAV_LINKS: NavLink[] = [
   },
 ];
 
-// Grouped footer links by section
-// Only links to existing pages are active. '#' placeholders used for pages built in later phases.
+// Grouped footer links by section.
+// Rule: Every link must lead to a real, working page (no broken links or placeholders).
 export const FOOTER_LINKS: Record<string, FooterSection> = {
   quickLinks: {
     title: "Quick Links",
     links: [
       { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
-      { label: "Contact", href: "/contact" },
+      { label: "Contact Us", href: "/contact" },
     ],
   },
   resources: {
-    title: "Resources",
+    title: "Featured Papers & Exams",
     links: [
-      // Coming soon resources
+      { label: "Hindi Unseen Poems", href: "/poems/unseen-poems-hindi" },
+      { label: "Polytechnic English", href: "/competitive-exams/polytechnic/english" },
+      { label: "IIT Genius Exam Papers", href: "/competitive-exams/iit-genius" },
+      { label: "Tripura University", href: "/university/tripura-university" },
+      { label: "Thiruvalluvar University", href: "/university/thiruvalluvar-university" },
+      { label: "LPU Question Papers", href: "/university/lpu" },
+      { label: "AMU Question Papers", href: "/university/amu" },
+      { label: "Class 8 Biology Paper", href: "/question-papers/class-8/biology" },
     ],
   },
   legal: {
