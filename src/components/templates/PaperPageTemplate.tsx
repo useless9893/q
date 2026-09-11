@@ -14,6 +14,8 @@ import {
 import { Breadcrumb, BreadcrumbItem } from "@/components/layout/Breadcrumb";
 import { Badge } from "@/components/ui/Badge";
 import { ShareButton } from "@/components/ui/ShareButton";
+import { AdPlaceholder } from "@/components/monetization/AdPlaceholder";
+import { EmailSignup } from "@/components/monetization/EmailSignup";
 import { SITE_CONFIG } from "@/lib/constants";
 import { Paper, getPaperPath, getRelatedPapers } from "@/data/papers";
 
@@ -224,11 +226,16 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
           </div>
         </section>
 
+        {/* Below Header Ad */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+          <AdPlaceholder position="below-header" />
+        </div>
+
         {/* Main Content Area (Two-column layout on desktop) */}
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Left Column (Main, 70% / 8 of 12 cols) */}
-            <div className="lg:col-span-8 space-y-10">
+            <div className="lg:col-span-8 space-y-8">
               {/* Paper Content Area: Content Coming Soon State */}
               <section
                 aria-labelledby="paper-content-heading"
@@ -262,18 +269,8 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 </div>
               </section>
 
-              {/* In-Content Ad Placeholder */}
-              {/* <!-- ADSENSE: In-content ad placeholder --> */}
-              {/*
-              <div
-                role="note"
-                aria-label="Advertisement placeholder"
-                className="w-full py-8 border border-dashed border-border-subtle/80 rounded-xl bg-bg-card/30 flex flex-col items-center justify-center text-xs text-text-muted tracking-wider uppercase"
-              >
-                <span>Advertisement Placeholder (In-Content)</span>
-                <span className="text-[10px] text-text-muted/60 mt-1">Responsive Ad Unit</span>
-              </div>
-              */}
+              {/* In-Content Ad 1 */}
+              <AdPlaceholder position="in-content-1" />
 
               {/* Tips Section */}
               <section
@@ -319,7 +316,10 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 </div>
               </section>
 
-              {/* FAQ Section Placeholder */}
+              {/* In-Content Ad 2 */}
+              <AdPlaceholder position="in-content-2" />
+
+              {/* FAQ Section */}
               <section
                 aria-labelledby="faqs-heading"
                 className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-4"
@@ -351,22 +351,19 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 </div>
               </section>
 
-              {/* Before Footer Ad Placeholder */}
-              {/* <!-- ADSENSE: Before-footer ad placeholder --> */}
-              {/*
-              <div
-                role="note"
-                aria-label="Advertisement placeholder"
-                className="w-full py-8 border border-dashed border-border-subtle/80 rounded-xl bg-bg-card/30 flex flex-col items-center justify-center text-xs text-text-muted tracking-wider uppercase"
-              >
-                <span>Advertisement Placeholder (Before Footer)</span>
-                <span className="text-[10px] text-text-muted/60 mt-1">Horizontal Banner Ad Unit</span>
-              </div>
-              */}
+              {/* Email Signup at Bottom of Content */}
+              <EmailSignup
+                variant="card"
+                title={`Get Class ${paper.class} ${paper.subject} Updates`}
+                subtitle="Join students getting newly solved papers, question blueprints, and marking rubrics delivered to their inbox."
+              />
             </div>
 
             {/* Right Column (Sidebar, 30% / 4 of 12 cols) */}
             <aside className="lg:col-span-4 space-y-6">
+              {/* Sidebar Top Ad */}
+              <AdPlaceholder position="sidebar-top" />
+
               {/* Exam Info Card */}
               <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-5">
                 <div className="flex items-center gap-2 border-b border-border-subtle pb-3">
@@ -405,18 +402,8 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 </div>
               </div>
 
-              {/* Sidebar Ad Placeholder */}
-              {/* <!-- ADSENSE: Sidebar ad placeholder --> */}
-              {/*
-              <div
-                role="note"
-                aria-label="Advertisement placeholder"
-                className="w-full py-12 border border-dashed border-border-subtle/80 rounded-xl bg-bg-card/30 flex flex-col items-center justify-center text-xs text-text-muted tracking-wider uppercase text-center px-4"
-              >
-                <span>Advertisement Placeholder (Sidebar)</span>
-                <span className="text-[10px] text-text-muted/60 mt-1">300x250 or Sticky Box</span>
-              </div>
-              */}
+              {/* Sidebar Compact Email Signup */}
+              <EmailSignup variant="compact" />
 
               {/* Related Papers Section */}
               <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-4">
@@ -455,9 +442,17 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                   </p>
                 )}
               </div>
+
+              {/* Sidebar Bottom Ad */}
+              <AdPlaceholder position="sidebar-bottom" />
             </aside>
           </div>
         </main>
+
+        {/* Before Footer Ad */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+          <AdPlaceholder position="before-footer" />
+        </div>
       </div>
     </>
   );

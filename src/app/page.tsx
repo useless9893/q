@@ -32,6 +32,8 @@ import { getAllBoardPapers } from "@/data/boards";
 import { getAllExams } from "@/data/exams";
 import { getAllUniversities } from "@/data/universities";
 import { getAllChapters } from "@/data/chapters";
+import { AdPlaceholder } from "@/components/monetization/AdPlaceholder";
+import { EmailSignup } from "@/components/monetization/EmailSignup";
 import { SITE_CONFIG } from "@/lib/constants";
 
 type IconComponent = React.ComponentType<LucideProps>;
@@ -334,6 +336,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Below Header Ad Banner */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        <AdPlaceholder position="below-header" />
+      </div>
 
       {/* 2. Popular Papers Section (Top 6 by Search Volume) */}
       <section
@@ -707,6 +714,16 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Email Collection Form (Homepage P11.2) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+        <EmailSignup variant="card" />
+      </section>
+
+      {/* Before Footer Ad Banner */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        <AdPlaceholder position="before-footer" />
+      </div>
     </>
   );
 }

@@ -22,6 +22,8 @@ import {
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { Badge } from "@/components/ui/Badge";
 import { ShareButton } from "@/components/ui/ShareButton";
+import { AdPlaceholder } from "@/components/monetization/AdPlaceholder";
+import { EmailSignup } from "@/components/monetization/EmailSignup";
 import { SITE_CONFIG } from "@/lib/constants";
 import { getUniversityBySlug, getAllUniversities } from "@/data/universities";
 import { PAPERS, getPaperPath } from "@/data/papers";
@@ -239,11 +241,16 @@ export default async function UniversityDetailPage({ params }: PageProps) {
           </div>
         </header>
 
+        {/* Below Header Ad */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+          <AdPlaceholder position="below-header" />
+        </div>
+
         {/* Main Content Area (Two-column layout on desktop) */}
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Left Column (Main, 70% / 8 of 12 cols) */}
-            <div className="lg:col-span-8 space-y-10">
+            <div className="lg:col-span-8 space-y-8">
               {/* Paper Content Area: Content Coming Soon State */}
               <section
                 aria-labelledby="paper-content-heading"
@@ -284,6 +291,9 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                   </p>
                 </div>
               </section>
+
+              {/* In-Content Ad 1 */}
+              <AdPlaceholder position="in-content-1" />
 
               {/* University-Specific Info Grid: Location, Courses, Departments */}
               <section
@@ -412,6 +422,9 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                 </div>
               </section>
 
+              {/* In-Content Ad 2 */}
+              <AdPlaceholder position="in-content-2" />
+
               {/* FAQ Section targeting Google PAA */}
               <section
                 aria-labelledby="university-faqs-heading"
@@ -443,10 +456,20 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                   ))}
                 </div>
               </section>
+
+              {/* Email Signup at Bottom of Content */}
+              <EmailSignup
+                variant="card"
+                title={`Get ${university.name} Updates`}
+                subtitle="Join university students getting previous semester question papers, internal exam solutions, and syllabus updates."
+              />
             </div>
 
             {/* Right Column (Sidebar, 30% / 4 of 12 cols) */}
             <aside className="lg:col-span-4 space-y-6">
+              {/* Sidebar Top Ad */}
+              <AdPlaceholder position="sidebar-top" />
+
               {/* University Fast Facts Card */}
               <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-5">
                 <div className="flex items-center gap-2 border-b border-border-subtle pb-3">
@@ -493,6 +516,9 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                 </div>
               </div>
 
+              {/* Compact Email Signup in Sidebar */}
+              <EmailSignup variant="compact" />
+
               {/* Related Papers Section */}
               <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-4">
                 <div className="flex items-center justify-between border-b border-border-subtle pb-3">
@@ -530,9 +556,17 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                   </p>
                 )}
               </div>
+
+              {/* Sidebar Bottom Ad */}
+              <AdPlaceholder position="sidebar-bottom" />
             </aside>
           </div>
         </main>
+
+        {/* Before Footer Ad */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+          <AdPlaceholder position="before-footer" />
+        </div>
       </div>
     </>
   );

@@ -3,6 +3,7 @@ import { Inter, Outfit } from "next/font/google";
 import { SITE_CONFIG } from "@/lib/constants";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ServiceWorkerRegister } from "@/components/pwa/ServiceWorkerRegister";
 import "./globals.css";
 import Script from "next/script";
 
@@ -134,6 +135,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen flex flex-col bg-bg-body text-text-primary font-inter antialiased">
+        <ServiceWorkerRegister />
         <Header />
         <main className="flex-1">{children}</main>
         {/* <!-- ADSENSE: Footer ad placeholder --> */}

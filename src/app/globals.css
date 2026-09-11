@@ -164,3 +164,34 @@ h1, h2, h3, h4, h5, h6 {
   scrollbar-width: thin;
   scrollbar-color: var(--border-default) var(--bg-body);
 }
+
+/* === Core Web Vitals & Performance Optimizations === */
+/* 1. Prevent Layout Shifts (CLS) on Images & Media */
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+/* 2. Content Visibility Auto for Offscreen Grids & Long Lists */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 320px;
+}
+
+/* 3. Smooth Accessibility with Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
