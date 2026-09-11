@@ -26,20 +26,16 @@ export const SITE_CONFIG = {
   ],
 };
 
-// ONLY add nav links for routes that have a dedicated index page.
-// Since we currently have individual detail pages (not top-level index hubs like /question-papers/),
-// we keep nav minimal: just Home for now.
+// Top-level navigation links for active index and core hub routes.
 // Rule: DO NOT add a nav link unless clicking it leads to a real, working page.
-// Future index routes to add once index pages exist:
-// - /question-papers (Question Papers)
-// - /poems (Poems)
-// - /competitive-exams (Competitive Exams)
-// - /university (Universities)
-// - /gk (General Knowledge)
 export const NAV_LINKS: NavLink[] = [
   {
     label: "Home",
     href: "/",
+  },
+  {
+    label: "GK Quiz",
+    href: "/gk/english",
   },
 ];
 
@@ -55,8 +51,10 @@ export const FOOTER_LINKS: Record<string, FooterSection> = {
     ],
   },
   resources: {
-    title: "Featured Papers & Exams",
+    title: "Featured Papers & Quizzes",
     links: [
+      { label: "GK Quiz (English)", href: "/gk/english" },
+      { label: "GK Quiz (हिन्दी)", href: "/gk/hindi" },
       { label: "Hindi Unseen Poems", href: "/poems/unseen-poems-hindi" },
       { label: "Polytechnic English", href: "/competitive-exams/polytechnic/english" },
       { label: "IIT Genius Exam Papers", href: "/competitive-exams/iit-genius" },

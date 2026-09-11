@@ -116,7 +116,9 @@ export function Header() {
                   aria-label="Mobile Menu Navigation"
                 >
                   {NAV_LINKS.map((link) => {
-                    const isActive = pathname === link.href;
+                    const isActive =
+                      pathname === link.href ||
+                      (link.href !== "/" && pathname.startsWith(link.href.replace(/\/english$/, "")));
                     return (
                       <Link
                         key={link.href}
@@ -196,7 +198,9 @@ export function Header() {
             aria-label="Main Navigation"
           >
             {NAV_LINKS.map((link) => {
-              const isActive = pathname === link.href;
+              const isActive =
+                pathname === link.href ||
+                (link.href !== "/" && pathname.startsWith(link.href.replace(/\/english$/, "")));
               return (
                 <Link
                   key={link.href}

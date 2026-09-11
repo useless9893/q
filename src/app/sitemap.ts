@@ -53,6 +53,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const gkEntries: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_CONFIG.url}/gk/english`,
+      lastModified: currentDate,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_CONFIG.url}/gk/hindi`,
+      lastModified: currentDate,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
+  ];
+
   const legalEntries: MetadataRoute.Sitemap = [
     {
       url: `${SITE_CONFIG.url}/about`,
@@ -99,5 +114,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...poemEntries,
     ...examEntries,
     ...chapterEntries,
+    ...gkEntries,
   ];
 }

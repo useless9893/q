@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import {
   Search,
   Sparkles,
@@ -13,6 +14,10 @@ import {
   Layers,
   Bookmark,
   BookmarkCheck,
+  Brain,
+  Zap,
+  CheckCircle2,
+  ArrowRight,
   LucideProps,
 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
@@ -211,7 +216,115 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section 2: Browse by Class (Non-linking cards with Coming Soon status) */}
+      {/* Section 2: Test Your Knowledge (Interactive GK Quiz) */}
+      <section
+        aria-labelledby="gk-quiz-heading"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14"
+      >
+        <div className="relative overflow-hidden p-1 rounded-[2rem] bg-gradient-to-r from-brand-gold/20 via-border-default to-brand-navy-light/60 border border-border-strong shadow-2xl">
+          <div className="relative z-10 p-6 sm:p-10 rounded-[calc(2rem-0.25rem)] bg-bg-card flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+            {/* Left Content Area */}
+            <div className="space-y-4 max-w-2xl text-left">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-gold/15 text-brand-gold border border-brand-gold/30">
+                <Brain className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Interactive Practice Engine</span>
+              </div>
+
+              <h2
+                id="gk-quiz-heading"
+                className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-white tracking-tight leading-tight"
+              >
+                Test Your Knowledge —{" "}
+                <span className="text-brand-gold">Interactive GK Quiz</span>
+              </h2>
+
+              <p className="text-sm sm:text-base text-text-secondary leading-relaxed">
+                Test your general awareness with rapid 10-question quizzes across Indian
+                History, Physical Geography, and General Science. Get instant results,
+                learn from detailed conceptual explanations, and challenge classmates.
+              </p>
+
+              {/* Feature Pills */}
+              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-text-muted">
+                <span className="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-bg-body/70 border border-border-subtle text-text-secondary">
+                  <Zap className="w-3 h-3 text-brand-gold" />
+                  Instant Score & Feedback
+                </span>
+                <span className="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-bg-body/70 border border-border-subtle text-text-secondary">
+                  <CheckCircle2 className="w-3 h-3 text-success" />
+                  Detailed Explanations
+                </span>
+                <span className="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-bg-body/70 border border-border-subtle text-text-secondary">
+                  <Award className="w-3 h-3 text-info" />
+                  WhatsApp Shareable Score
+                </span>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="flex flex-wrap items-center gap-3.5 pt-3">
+                <Link
+                  href="/gk/english"
+                  className="group inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:bg-brand-gold-light active:scale-95 transition-all duration-fast shadow-glow"
+                >
+                  <span>Start English GK Quiz</span>
+                  <div className="w-6 h-6 rounded-full bg-brand-navy/10 flex items-center justify-center transition-transform duration-fast group-hover:translate-x-1">
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </div>
+                </Link>
+
+                <Link
+                  href="/gk/hindi"
+                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-brand-navy-light/80 hover:bg-brand-navy-light text-brand-white border border-border-subtle font-semibold text-sm active:scale-95 transition-all duration-fast"
+                >
+                  <span>🇮🇳 हिन्दी प्रश्नोत्तरी (Hindi Quiz)</span>
+                </Link>
+              </div>
+            </div>
+
+            {/* Right Interactive Preview Card */}
+            <Link
+              href="/gk/english"
+              className="group block w-full max-w-sm shrink-0 p-5 rounded-2xl bg-bg-body/80 border border-border-subtle hover:border-brand-gold/60 transition-all duration-normal shadow-lg hover:shadow-glow active:scale-[0.99]"
+            >
+              <div className="flex items-center justify-between text-xs text-text-muted mb-3 border-b border-border-subtle/80 pb-2.5">
+                <span className="text-brand-gold font-semibold flex items-center gap-1">
+                  <Sparkles className="w-3 h-3" /> Question 1 of 10
+                </span>
+                <span className="px-2 py-0.5 rounded-full bg-brand-navy-light text-text-secondary border border-border-subtle">
+                  Geography
+                </span>
+              </div>
+
+              <p className="text-sm font-semibold text-text-primary mb-3 leading-snug group-hover:text-brand-gold transition-colors">
+                Which river is known as the &apos;Dakshin Ganga&apos; (Ganges of the South)?
+              </p>
+
+              <div className="space-y-2 text-xs">
+                <div className="p-2.5 rounded-lg border border-border-subtle bg-bg-card/60 text-text-secondary">
+                  A. Krishna
+                </div>
+                <div className="p-2.5 rounded-lg border border-success/40 bg-success/15 text-success font-semibold flex items-center justify-between">
+                  <span>B. Godavari</span>
+                  <CheckCircle2 className="w-4 h-4 text-success" />
+                </div>
+                <div className="p-2.5 rounded-lg border border-border-subtle bg-bg-card/60 text-text-secondary">
+                  C. Cauvery
+                </div>
+                <div className="p-2.5 rounded-lg border border-border-subtle bg-bg-card/60 text-text-secondary">
+                  D. Narmada
+                </div>
+              </div>
+
+              <div className="mt-3.5 pt-2.5 border-t border-border-subtle/80 flex items-center justify-between text-[11px] text-text-muted">
+                <span className="text-brand-gold font-medium">Click to Play Live Quiz</span>
+                <ArrowRight className="w-3 h-3 text-text-muted group-hover:text-brand-gold group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 3: Browse by Class (Non-linking cards with Coming Soon status) */}
       <section
         aria-labelledby="browse-classes-heading"
         className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12"
