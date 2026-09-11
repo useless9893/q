@@ -77,6 +77,8 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
   const pageUrl = `${SITE_CONFIG.url}${getPaperPath(paper)}`;
   const tips = getPreparationTips(paper.subject);
 
+  const isHindi = paper.language.toLowerCase() === "hindi";
+
   // Schema.org WebPage JSON-LD
   const pageSchema = {
     "@context": "https://schema.org",
@@ -84,7 +86,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
     name: paper.title,
     description: paper.description,
     url: pageUrl,
-    inLanguage: paper.language,
+    inLanguage: isHindi ? "hi" : paper.language,
     educationalLevel: paper.class,
     about: {
       "@type": "Thing",
@@ -99,13 +101,23 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
 
   return (
     <>
+      {/* Dynamic <html lang="hi"> override for Hindi question papers */}
+      {isHindi && (
+        <script
+          id="hindi-paper-lang-override"
+          dangerouslySetInnerHTML={{
+            __html: `document.documentElement.lang = "hi";`,
+          }}
+        />
+      )}
+
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
       />
 
-      <div className="min-h-screen bg-bg-body text-text-primary">
+      <div className="min-h-screen bg-bg-body text-text-primary" lang={isHindi ? "hi" : "en"}>
         {/* Header Breadcrumb Container */}
         <div className="border-b border-border-subtle bg-bg-card/40">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

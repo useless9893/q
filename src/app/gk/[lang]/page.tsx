@@ -72,6 +72,10 @@ export async function generateMetadata({ params }: GKPageProps): Promise<Metadat
     keywords,
     alternates: {
       canonical: pageUrl,
+      languages: {
+        en: `${SITE_CONFIG.url}/gk/english`,
+        hi: `${SITE_CONFIG.url}/gk/hindi`,
+      },
     },
     openGraph: {
       title: `${title} | QuestionBodh`,
@@ -86,6 +90,11 @@ export async function generateMetadata({ params }: GKPageProps): Promise<Metadat
       title: `${title} | QuestionBodh`,
       description,
     },
+    other: isHindi
+      ? {
+          "content-language": "hi",
+        }
+      : undefined,
   };
 }
 
@@ -143,13 +152,23 @@ export default async function GKQuizPage({ params }: GKPageProps) {
 
   return (
     <>
+      {/* Dynamic <html lang="hi"> override for Hindi GK quiz */}
+      {isHindi && (
+        <script
+          id="hindi-gk-lang-override"
+          dangerouslySetInnerHTML={{
+            __html: `document.documentElement.lang = "hi";`,
+          }}
+        />
+      )}
+
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
-      <div className="min-h-screen bg-bg-body text-text-primary">
+      <div className="min-h-screen bg-bg-body text-text-primary" lang={isHindi ? "hi" : "en"}>
         {/* Breadcrumb Bar */}
         <div className="border-b border-border-subtle bg-bg-card/40">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

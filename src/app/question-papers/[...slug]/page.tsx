@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const pageUrl = `${SITE_CONFIG.url}${getPaperPath(paper)}`;
+  const isHindi = paper.language.toLowerCase() === "hindi";
 
   return {
     title: paper.title,
@@ -43,13 +44,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     keywords: paper.keywords,
     alternates: {
       canonical: pageUrl,
+      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${paper.title} | QuestionBodh`,
       description: paper.description,
       url: pageUrl,
       siteName: SITE_CONFIG.name,
-      locale: "en_US",
+      locale: isHindi ? "hi_IN" : "en_US",
       type: "article",
     },
     twitter: {
@@ -57,6 +59,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: `${paper.title} | QuestionBodh`,
       description: paper.description,
     },
+    other: isHindi
+      ? {
+          "content-language": "hi",
+        }
+      : undefined,
   };
 }
 

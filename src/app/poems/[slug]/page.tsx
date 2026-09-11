@@ -54,6 +54,7 @@ export async function generateMetadata({ params }: PoemPageProps): Promise<Metad
   }
 
   const pageUrl = `${SITE_CONFIG.url}/poems/${poem.slug}`;
+  const isHindi = poem.language.toLowerCase() === "hindi" || poem.slug.includes("hindi");
 
   return {
     title: `${poem.title} | Solved Comprehension & Model Answers`,
@@ -61,13 +62,14 @@ export async function generateMetadata({ params }: PoemPageProps): Promise<Metad
     keywords: poem.keywords,
     alternates: {
       canonical: pageUrl,
+      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${poem.title} | QuestionBodh`,
       description: poem.description,
       url: pageUrl,
       siteName: SITE_CONFIG.name,
-      locale: "hi_IN",
+      locale: isHindi ? "hi_IN" : "en_US",
       type: "article",
     },
     twitter: {
@@ -75,6 +77,11 @@ export async function generateMetadata({ params }: PoemPageProps): Promise<Metad
       title: `${poem.title} | QuestionBodh`,
       description: poem.description,
     },
+    other: isHindi
+      ? {
+          "content-language": "hi",
+        }
+      : undefined,
   };
 }
 
@@ -143,15 +150,27 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
     "For title selection (उपयुक्त शीर्षक), choose a concise phrase (2 to 4 words) that directly captures the central theme.",
   ];
 
+  const isHindi = poem.language.toLowerCase() === "hindi" || poem.slug.includes("hindi");
+
   return (
     <>
+      {/* Dynamic <html lang="hi"> override for Hindi poetry & comprehension */}
+      {isHindi && (
+        <script
+          id="hindi-poem-lang-override"
+          dangerouslySetInnerHTML={{
+            __html: `document.documentElement.lang = "hi";`,
+          }}
+        />
+      )}
+
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
-      <div className="min-h-screen bg-bg-body text-text-primary">
+      <div className="min-h-screen bg-bg-body text-text-primary" lang={isHindi ? "hi" : "en"}>
         {/* Breadcrumb Bar */}
         <div className="border-b border-border-subtle bg-bg-card/40">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

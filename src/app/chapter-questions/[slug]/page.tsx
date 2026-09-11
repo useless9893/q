@@ -53,19 +53,22 @@ export async function generateMetadata({ params }: ChapterPageProps): Promise<Me
 
   const pageUrl = `${SITE_CONFIG.url}/chapter-questions/${chapter.slug}`;
 
+  const isHindi = chapter.language.toLowerCase() === "hindi";
+
   return {
     title: `${chapter.chapterName} — Questions and Answers | Summary & Solutions`,
     description: chapter.description,
     keywords: chapter.keywords,
     alternates: {
       canonical: pageUrl,
+      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${chapter.chapterName} — Questions and Answers | QuestionBodh`,
       description: chapter.description,
       url: pageUrl,
       siteName: SITE_CONFIG.name,
-      locale: chapter.language === "Hindi" ? "hi_IN" : "en_US",
+      locale: isHindi ? "hi_IN" : "en_US",
       type: "article",
     },
     twitter: {
@@ -73,6 +76,11 @@ export async function generateMetadata({ params }: ChapterPageProps): Promise<Me
       title: `${chapter.chapterName} — Questions and Answers | QuestionBodh`,
       description: chapter.description,
     },
+    other: isHindi
+      ? {
+          "content-language": "hi",
+        }
+      : undefined,
   };
 }
 
@@ -84,6 +92,7 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
     notFound();
   }
 
+  const isHindi = chapter.language.toLowerCase() === "hindi";
   const pageUrl = `${SITE_CONFIG.url}/chapter-questions/${chapter.slug}`;
 
   // Find related chapters from the verified list
@@ -100,7 +109,7 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
         url: pageUrl,
         name: `${chapter.chapterName} — Questions and Answers`,
         description: chapter.description,
-        inLanguage: chapter.language === "Hindi" ? "hi" : "en",
+        inLanguage: isHindi ? "hi" : "en",
         educationalLevel: chapter.class,
         about: {
           "@type": "Thing",
@@ -142,13 +151,23 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
 
   return (
     <>
+      {/* Dynamic <html lang="hi"> override for Hindi literature chapters */}
+      {isHindi && (
+        <script
+          id="hindi-chapter-lang-override"
+          dangerouslySetInnerHTML={{
+            __html: `document.documentElement.lang = "hi";`,
+          }}
+        />
+      )}
+
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
-      <div className="min-h-screen bg-bg-body text-text-primary">
+      <div className="min-h-screen bg-bg-body text-text-primary" lang={isHindi ? "hi" : "en"}>
         {/* Breadcrumb Bar */}
         <div className="border-b border-border-subtle bg-bg-card/40">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
