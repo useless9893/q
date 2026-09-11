@@ -56,6 +56,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const pageUrl = `${SITE_CONFIG.url}${paper.fullPath}`;
+  const ogImageUrl = `${SITE_CONFIG.url}/api/og?title=${encodeURIComponent(paper.title)}&category=${encodeURIComponent(`${paper.boardName} Exam Papers`)}&grade=${encodeURIComponent(`Class ${paper.class}`)}&board=${encodeURIComponent(paper.state)}&description=${encodeURIComponent(paper.description)}`;
 
   return {
     title: `${paper.title} | Previous Year Papers & Model Solutions`,
@@ -71,11 +72,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: SITE_CONFIG.name,
       locale: "en_US",
       type: "article",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: paper.title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: `${paper.title} | QuestionBodh`,
       description: paper.description,
+      images: [ogImageUrl],
     },
   };
 }

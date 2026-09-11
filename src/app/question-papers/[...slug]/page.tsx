@@ -38,6 +38,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const pageUrl = `${SITE_CONFIG.url}${getPaperPath(paper)}`;
   const isHindi = paper.language.toLowerCase() === "hindi";
 
+  const ogImageUrl = `${SITE_CONFIG.url}/api/og?title=${encodeURIComponent(paper.title)}&category=${encodeURIComponent(paper.subject)}&grade=${encodeURIComponent(`Class ${paper.class}`)}&board=${encodeURIComponent(paper.board)}&description=${encodeURIComponent(paper.description)}`;
+
   return {
     title: paper.title,
     description: paper.description,
@@ -53,11 +55,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: SITE_CONFIG.name,
       locale: isHindi ? "hi_IN" : "en_US",
       type: "article",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: paper.title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: `${paper.title} | QuestionBodh`,
       description: paper.description,
+      images: [ogImageUrl],
     },
     other: isHindi
       ? {
