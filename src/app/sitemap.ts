@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
 import { getAllPapers, getPaperPath } from "@/data/papers";
+import { getAllUniversities } from "@/data/universities";
+import { getAllPoems } from "@/data/poems";
+import { getAllExams } from "@/data/exams";
 
 /**
  * Generates an automated XML sitemap conforming to Google Search Console
@@ -9,9 +12,33 @@ import { getAllPapers, getPaperPath } from "@/data/papers";
 export default function sitemap(): MetadataRoute.Sitemap {
   const currentDate = new Date();
   const papers = getAllPapers();
+  const universities = getAllUniversities();
+  const poems = getAllPoems();
+  const exams = getAllExams();
 
   const paperEntries: MetadataRoute.Sitemap = papers.map((paper) => ({
     url: `${SITE_CONFIG.url}${getPaperPath(paper)}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const universityEntries: MetadataRoute.Sitemap = universities.map((u) => ({
+    url: `${SITE_CONFIG.url}/university/${u.slug}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const poemEntries: MetadataRoute.Sitemap = poems.map((poem) => ({
+    url: `${SITE_CONFIG.url}/poems/${poem.slug}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const examEntries: MetadataRoute.Sitemap = exams.map((exam) => ({
+    url: `${SITE_CONFIG.url}${exam.fullPath}`,
     lastModified: currentDate,
     changeFrequency: "weekly",
     priority: 0.8,
@@ -25,5 +52,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     ...paperEntries,
+    ...universityEntries,
+    ...poemEntries,
+    ...examEntries,
   ];
 }
