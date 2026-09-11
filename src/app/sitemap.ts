@@ -44,6 +44,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const legalEntries: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_CONFIG.url}/about`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${SITE_CONFIG.url}/contact`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${SITE_CONFIG.url}/privacy-policy`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
+      url: `${SITE_CONFIG.url}/terms-of-service`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
+      url: `${SITE_CONFIG.url}/disclaimer`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+  ];
+
   return [
     {
       url: SITE_CONFIG.url,
@@ -55,5 +88,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...universityEntries,
     ...poemEntries,
     ...examEntries,
+    ...legalEntries,
   ];
 }

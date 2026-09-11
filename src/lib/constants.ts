@@ -46,28 +46,23 @@ export const FOOTER_LINKS: Record<string, FooterSection> = {
     title: "Quick Links",
     links: [
       { label: "Home", href: "/" },
-      // TODO: Add as pages are built:
-      // { label: "Question Papers", href: "/question-papers" },
-      // { label: "General Knowledge", href: "/gk/english" },
-      // { label: "Hindi Poems", href: "/poems/unseen-poems-hindi" },
+      { label: "About Us", href: "/about" },
+      { label: "Contact", href: "/contact" },
     ],
   },
   resources: {
     title: "Resources",
     links: [
-      // TODO: Add as pages are built:
-      // { label: "Browse by Class", href: "#", comingSoon: true },
-      // { label: "Board Papers", href: "#", comingSoon: true },
-      // { label: "Competitive Exams", href: "#", comingSoon: true },
+      // Coming soon resources
     ],
   },
   legal: {
     title: "Legal",
     links: [
-      // Placeholder links for pages to be built in subsequent phases
-      { label: "About Us", href: "#" /* TODO: /about */ },
-      { label: "Contact", href: "#" /* TODO: /contact */ },
-      { label: "Privacy Policy", href: "#" /* TODO: /privacy-policy */ },
+      { label: "Privacy Policy", href: "/privacy-policy" },
+      { label: "Terms of Service", href: "/terms-of-service" },
+      { label: "Disclaimer", href: "/disclaimer" },
     ],
   },
 };
+

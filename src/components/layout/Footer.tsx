@@ -53,13 +53,22 @@ export function Footer() {
                     Home
                   </Link>
                 </li>
-                {/*
-                  TODO: Add links as pages are built in later phases:
-                  - /question-papers (Question Papers Hub)
-                  - /poems/unseen-poems-hindi (Hindi Poems)
-                  - /gk/english (General Knowledge)
-                  - /competitive-exams (Competitive Exams)
-                */}
+                <li>
+                  <Link
+                    href="/about"
+                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                  >
+                    About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/contact"
+                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                  >
+                    Contact Us
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -78,31 +87,35 @@ export function Footer() {
               </div>
             </div>
 
-            {/* Column 4: Legal (# placeholder links with rel="nofollow" until pages exist) */}
+            {/* Column 4: Legal */}
             <div>
               <h3 className="font-outfit text-xs font-semibold uppercase tracking-wider text-text-primary mb-4">
                 Legal
               </h3>
               <ul className="space-y-2.5 text-sm" role="list">
                 <li>
-                  <a
-                    href="#"
-                    rel="nofollow"
+                  <Link
+                    href="/privacy-policy"
                     className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                    title="Privacy policy page coming soon"
                   >
                     Privacy Policy
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
-                    href="#"
-                    rel="nofollow"
+                  <Link
+                    href="/terms-of-service"
                     className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
-                    title="Terms of service page coming soon"
                   >
                     Terms of Service
-                  </a>
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/disclaimer"
+                    className="text-text-secondary hover:text-brand-gold transition-colors duration-fast"
+                  >
+                    Disclaimer
+                  </Link>
                 </li>
               </ul>
             </div>
