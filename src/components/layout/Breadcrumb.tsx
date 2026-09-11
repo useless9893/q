@@ -25,15 +25,18 @@ export function Breadcrumb({ items, className }: BreadcrumbProps) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: allItems.map((item, index) => {
-      const absoluteUrl = item.href.startsWith("http")
-        ? item.href
-        : `${SITE_CONFIG.url}${item.href.startsWith("/") ? item.href : `/${item.href}`}`;
+      const hasValidUrl = item.href && item.href !== "#";
+      const absoluteUrl = hasValidUrl
+        ? item.href.startsWith("http")
+          ? item.href
+          : `${SITE_CONFIG.url}${item.href.startsWith("/") ? item.href : `/${item.href}`}`
+        : undefined;
 
       return {
         "@type": "ListItem",
         position: index + 1,
         name: item.label,
-        item: absoluteUrl,
+        ...(absoluteUrl ? { item: absoluteUrl } : {}),
       };
     }),
   };

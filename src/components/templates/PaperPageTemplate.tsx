@@ -79,24 +79,89 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
 
   const isHindi = paper.language.toLowerCase() === "hindi";
 
-  // Schema.org WebPage JSON-LD
-  const pageSchema = {
+  const paperFaqs = [
+    {
+      question: "When will the full question paper with solutions be published?",
+      answer: `Our academic editorial team is actively transcribing and verifying questions from official archives for ${paper.title}. Full questions and step-by-step solutions will be updated right here.`,
+    },
+    {
+      question: `Are these ${paper.subject} question papers based on the official syllabus?`,
+      answer: `Yes. All question papers for Class ${paper.class} (${paper.board}) strictly follow the official textbook curriculum, marking schemes, and blueprints released by the respective education boards.`,
+    },
+    {
+      question: `Can I download this ${paper.title} as a PDF?`,
+      answer:
+        "A fast, one-click PDF download option will be enabled directly on this page as soon as the transcribed questions and verified answers are published.",
+    },
+  ];
+
+  // Schema.org Article, FAQPage & WebPage JSON-LD
+  const structuredData = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: paper.title,
-    description: paper.description,
-    url: pageUrl,
-    inLanguage: isHindi ? "hi" : paper.language,
-    educationalLevel: paper.class,
-    about: {
-      "@type": "Thing",
-      name: paper.subject,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: SITE_CONFIG.name,
-      url: SITE_CONFIG.url,
-    },
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${pageUrl}#article`,
+        headline: paper.title,
+        description: paper.description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        inLanguage: isHindi ? "hi" : paper.language ? paper.language.toLowerCase() : "en",
+        datePublished: "2024-01-15T08:00:00+05:30",
+        dateModified: "2025-02-01T08:00:00+05:30",
+        author: {
+          "@type": "Person",
+          name: "Deepak Kumar",
+          jobTitle: "Lead Academic Curator",
+          url: `${SITE_CONFIG.url}/about`,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+          },
+        },
+        image: `${SITE_CONFIG.url}/questionbodh-og.webp`,
+        about: {
+          "@type": "Thing",
+          name: paper.subject,
+        },
+        educationalLevel: paper.class,
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
+        mainEntity: paperFaqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: paper.title,
+        description: paper.description,
+        inLanguage: isHindi ? "hi" : paper.language,
+        educationalLevel: paper.class,
+        about: {
+          "@type": "Thing",
+          name: paper.subject,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+        },
+      },
+    ],
   };
 
   return (
@@ -114,7 +179,7 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
       {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
       <div className="min-h-screen bg-bg-body text-text-primary" lang={isHindi ? "hi" : "en"}>
@@ -270,41 +335,19 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                 </div>
 
                 <div className="divide-y divide-border-subtle/80 space-y-2 pt-2">
-                  <details className="group py-3 select-none cursor-pointer">
-                    <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
-                      <span>When will the full question paper with solutions be published?</span>
-                      <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
-                        +
-                      </span>
-                    </summary>
-                    <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
-                      Our academic team is actively transcribing and verifying questions from official archives. Full questions and solutions will be updated right here.
-                    </p>
-                  </details>
-
-                  <details className="group py-3 select-none cursor-pointer">
-                    <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
-                      <span>Are these question papers based on the official syllabus?</span>
-                      <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
-                        +
-                      </span>
-                    </summary>
-                    <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
-                      Yes. All question papers strictly follow the official textbook curriculum, marking schemes, and blueprints released by the respective education boards.
-                    </p>
-                  </details>
-
-                  <details className="group py-3 select-none cursor-pointer">
-                    <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
-                      <span>Can I download this question paper as a PDF?</span>
-                      <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
-                        +
-                      </span>
-                    </summary>
-                    <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
-                      A fast, one-click PDF download option will be enabled directly on this page as soon as the transcribed questions and verified answers are published.
-                    </p>
-                  </details>
+                  {paperFaqs.map((faq, index) => (
+                    <details key={index} className="group py-3 select-none cursor-pointer">
+                      <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
+                        <span>{faq.question}</span>
+                        <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
+                          +
+                        </span>
+                      </summary>
+                      <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
+                        {faq.answer}
+                      </p>
+                    </details>
+                  ))}
                 </div>
               </section>
 

@@ -123,7 +123,40 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
         },
       },
       {
+        "@type": "Article",
+        "@id": `${pageUrl}#article`,
+        headline: poem.title,
+        description: poem.description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        inLanguage: "hi",
+        datePublished: "2024-01-15T08:00:00+05:30",
+        dateModified: "2025-02-01T08:00:00+05:30",
+        author: {
+          "@type": "Person",
+          name: "Deepak Kumar",
+          jobTitle: "Lead Academic Curator",
+          url: `${SITE_CONFIG.url}/about`,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+          },
+        },
+        image: `${SITE_CONFIG.url}/questionbodh-og.webp`,
+        about: {
+          "@type": "Thing",
+          name: "Hindi Literature Comprehension (अपठित काव्यांश)",
+        },
+        educationalLevel: poem.class,
+      },
+      {
         "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
         mainEntity: poem.faqs.map((faq) => ({
           "@type": "Question",
           name: faq.question,

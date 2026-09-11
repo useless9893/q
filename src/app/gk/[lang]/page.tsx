@@ -5,7 +5,7 @@ import { Sparkles, Brain, Award, BookOpen, CheckCircle } from "lucide-react";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { GKQuizEngine } from "@/components/gk/GKQuizEngine";
 import { SITE_CONFIG } from "@/lib/constants";
-import { GKLanguage } from "@/data/gk-questions";
+import { GKLanguage, getGKQuestions } from "@/data/gk-questions";
 
 interface GKPageProps {
   params: Promise<{
@@ -115,6 +115,8 @@ export default async function GKQuizPage({ params }: GKPageProps) {
     { label: isHindi ? "हिन्दी (Hindi)" : "English", href: `/gk/${language}` },
   ];
 
+  const questions = getGKQuestions(language);
+
   // Schema.org Quiz & WebPage structured data
   const structuredData = {
     "@context": "https://schema.org",
@@ -136,16 +138,38 @@ export default async function GKQuizPage({ params }: GKPageProps) {
       },
       {
         "@type": "Quiz",
+        "@id": `${pageUrl}#quiz`,
         name: isHindi ? "सामान्य ज्ञान प्रश्नोत्तरी (GK Quiz)" : "General Knowledge (GK) Quiz",
         description: isHindi
-          ? "10 प्रश्नों का सामान्य ज्ञान अभ्यास सत्र"
-          : "10-Question General Knowledge practice test covering History, Geography, and Science",
+          ? "प्रतियोगी परीक्षाओं के लिए सामान्य ज्ञान वस्तुनिष्ठ प्रश्नोत्तरी और विस्तृत व्याख्या"
+          : "Comprehensive General Knowledge practice quiz covering History, Geography, and Science with verified answers and explanations.",
         educationalLevel: "All Competitive Exams",
         inLanguage: isHindi ? "hi" : "en",
         provider: {
           "@type": "Organization",
           name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
         },
+        hasPart: questions.slice(0, 25).map((q, idx) => ({
+          "@type": "Question",
+          position: idx + 1,
+          name: q.question,
+          text: q.question,
+          eduQuestionType: "Multiple choice",
+          suggestedAnswer: q.options.map((opt, optIdx) => ({
+            "@type": "Answer",
+            position: optIdx + 1,
+            text: opt,
+          })),
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: q.options[q.correctAnswer],
+            comment: {
+              "@type": "Comment",
+              text: q.explanation,
+            },
+          },
+        })),
       },
     ],
   };

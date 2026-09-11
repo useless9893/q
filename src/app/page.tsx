@@ -32,6 +32,7 @@ import { getAllBoardPapers } from "@/data/boards";
 import { getAllExams } from "@/data/exams";
 import { getAllUniversities } from "@/data/universities";
 import { getAllChapters } from "@/data/chapters";
+import { SITE_CONFIG } from "@/lib/constants";
 
 type IconComponent = React.ComponentType<LucideProps>;
 
@@ -146,8 +147,71 @@ export default function Home() {
     },
   ];
 
+  // Schema.org WebSite, SearchAction, Organization & BreadcrumbList structured data
+  const homeStructuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_CONFIG.url}/#website`,
+        url: `${SITE_CONFIG.url}/`,
+        name: SITE_CONFIG.name,
+        alternateName: ["Question Bodh", "QuestionBodh Hub"],
+        description: SITE_CONFIG.description,
+        inLanguage: "en",
+        publisher: {
+          "@type": "Organization",
+          "@id": `${SITE_CONFIG.url}/#organization`,
+          name: SITE_CONFIG.name,
+          url: `${SITE_CONFIG.url}/`,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+          },
+        },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: `${SITE_CONFIG.url}/?q={search_term_string}`,
+          },
+          "query-input": "required name=search_term_string",
+        },
+      },
+      {
+        "@type": "Organization",
+        "@id": `${SITE_CONFIG.url}/#organization`,
+        name: SITE_CONFIG.name,
+        url: `${SITE_CONFIG.url}/`,
+        logo: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+        sameAs: [
+          SITE_CONFIG.links.twitter,
+          SITE_CONFIG.links.github,
+        ],
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${SITE_CONFIG.url}/#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${SITE_CONFIG.url}/`,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
+      {/* Schema.org WebSite, SearchAction, Organization & BreadcrumbList */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData) }}
+      />
+
       {/* 1. Hero Section with Live Search Filter */}
       <section
         id="search-section"

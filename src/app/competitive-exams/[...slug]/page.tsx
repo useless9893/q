@@ -121,7 +121,39 @@ export default async function CompetitiveExamDetailPage({ params }: PageProps) {
         },
       },
       {
+        "@type": "Article",
+        "@id": `${pageUrl}#article`,
+        headline: exam.title,
+        description: exam.description,
+        url: pageUrl,
+        mainEntityOfPage: pageUrl,
+        inLanguage: exam.language,
+        datePublished: "2024-01-15T08:00:00+05:30",
+        dateModified: "2025-02-01T08:00:00+05:30",
+        author: {
+          "@type": "Person",
+          name: "Deepak Kumar",
+          jobTitle: "Lead Academic Curator",
+          url: `${SITE_CONFIG.url}/about`,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+          },
+        },
+        image: `${SITE_CONFIG.url}/questionbodh-og.webp`,
+        about: {
+          "@type": "Thing",
+          name: exam.examName,
+        },
+      },
+      {
         "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
         mainEntity: exam.faqs.map((faq) => ({
           "@type": "Question",
           name: faq.question,
