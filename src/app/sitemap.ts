@@ -5,6 +5,7 @@ import { getAllUniversities } from "@/data/universities";
 import { getAllPoems } from "@/data/poems";
 import { getAllExams } from "@/data/exams";
 import { getAllChapters } from "@/data/chapters";
+import { getAllBoardPapers } from "@/data/boards";
 
 /**
  * Generates an automated XML sitemap conforming to Google Search Console
@@ -17,9 +18,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const poems = getAllPoems();
   const exams = getAllExams();
   const chapters = getAllChapters();
+  const boardPapers = getAllBoardPapers();
 
   const paperEntries: MetadataRoute.Sitemap = papers.map((paper) => ({
     url: `${SITE_CONFIG.url}${getPaperPath(paper)}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const boardEntries: MetadataRoute.Sitemap = boardPapers.map((bp) => ({
+    url: `${SITE_CONFIG.url}${bp.fullPath}`,
     lastModified: currentDate,
     changeFrequency: "weekly",
     priority: 0.8,
@@ -101,7 +110,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [
+  const allEntries: MetadataRoute.Sitemap = [
     {
       url: SITE_CONFIG.url,
       lastModified: currentDate,
@@ -110,10 +119,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...legalEntries,
     ...paperEntries,
+    ...boardEntries,
     ...universityEntries,
     ...poemEntries,
     ...examEntries,
     ...chapterEntries,
     ...gkEntries,
   ];
+
+  // Deduplicate entries by unique URL to maintain strict technical SEO compliance
+  const seenUrls = new Set<string>();
+  return allEntries.filter((entry) => {
+    if (seenUrls.has(entry.url)) return false;
+    seenUrls.add(entry.url);
+    return true;
+  });
 }

@@ -1,7 +1,15 @@
-export interface NavLink {
+export interface NavDropdownItem {
   label: string;
   href: string;
+  description?: string;
+  badge?: string;
+}
+
+export interface NavLink {
+  label: string;
+  href?: string;
   isExternal?: boolean;
+  items?: NavDropdownItem[];
 }
 
 export interface FooterLink {

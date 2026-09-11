@@ -1,0 +1,465 @@
+import React from "react";
+import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import Link from "next/link";
+import {
+  Award,
+  Bookmark,
+  Building2,
+  Calendar,
+  CheckCircle2,
+  Clock,
+  FileCheck,
+  FileText,
+  GraduationCap,
+  HelpCircle,
+  Sparkles,
+  ArrowRight,
+  ShieldCheck,
+  MapPin,
+} from "lucide-react";
+import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Badge } from "@/components/ui/Badge";
+import { ShareButton } from "@/components/ui/ShareButton";
+import { SITE_CONFIG } from "@/lib/constants";
+import { getBoardPaperBySlug, getAllBoardPapers } from "@/data/boards";
+import { PAPERS, getPaperPath } from "@/data/papers";
+
+interface PageProps {
+  params: Promise<{
+    slug: string[];
+  }>;
+}
+
+/**
+ * Pre-renders all board-specific exam pages statically at build time.
+ */
+export async function generateStaticParams() {
+  const boardPapers = getAllBoardPapers();
+  return boardPapers.map((paper) => ({
+    slug: paper.slug,
+  }));
+}
+
+/**
+ * Generates dynamic SEO metadata with primary & secondary keywords and OpenGraph tags.
+ */
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const paper = getBoardPaperBySlug(slug);
+
+  if (!paper) {
+    return {
+      title: "Board Exam Paper Not Found",
+      description: "The requested board question paper could not be found on QuestionBodh.",
+    };
+  }
+
+  const pageUrl = `${SITE_CONFIG.url}${paper.fullPath}`;
+
+  return {
+    title: `${paper.title} | Previous Year Papers & Model Solutions`,
+    description: paper.description,
+    keywords: paper.keywords,
+    alternates: {
+      canonical: pageUrl,
+    },
+    openGraph: {
+      title: `${paper.title} | QuestionBodh`,
+      description: paper.description,
+      url: pageUrl,
+      siteName: SITE_CONFIG.name,
+      locale: "en_US",
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${paper.title} | QuestionBodh`,
+      description: paper.description,
+    },
+  };
+}
+
+export default async function BoardPaperDetailPage({ params }: PageProps) {
+  const { slug } = await params;
+  const boardPaper = getBoardPaperBySlug(slug);
+
+  if (!boardPaper) {
+    notFound();
+  }
+
+  const pageUrl = `${SITE_CONFIG.url}${boardPaper.fullPath}`;
+
+  // Find related question papers
+  const relatedPapers = boardPaper.relatedPaperIds
+    .map((id) => PAPERS.find((p) => p.id === id))
+    .filter((p): p is (typeof PAPERS)[0] => Boolean(p));
+
+  // Schema.org WebPage & FAQPage JSON-LD
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": pageUrl,
+        url: pageUrl,
+        name: boardPaper.title,
+        description: boardPaper.description,
+        inLanguage: boardPaper.language,
+        about: {
+          "@type": "EducationalOccupationalCredential",
+          name: boardPaper.boardName,
+          educationalLevel: boardPaper.class,
+          recognizedBy: {
+            "@type": "Organization",
+            name: boardPaper.boardName,
+          },
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: boardPaper.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+    ],
+  };
+
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Board Papers", href: "#" },
+    { label: boardPaper.boardName, href: "#" },
+    { label: boardPaper.title, href: boardPaper.fullPath },
+  ];
+
+  const preparationStrategies = [
+    "Carefully solve past 3 to 5 years' board question papers under strict 3-hour exam hall timings to build stamina.",
+    "Master the OMR objective section first: accuracy in multiple choice questions ensures a reliable scoring foundation.",
+    "Memorize standard definitions, chemical equations, mathematical derivations, and labeled diagrams from prescribed state textbooks.",
+    "Follow official board marking schemes: present answers in clear numbered points with underlined keywords to maximize partial credit.",
+  ];
+
+  return (
+    <>
+      {/* Schema.org Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+
+      <div className="min-h-screen bg-bg-body text-text-primary">
+        {/* Breadcrumb Navigation Bar */}
+        <div className="border-b border-border-subtle bg-bg-card/40">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <Breadcrumb items={breadcrumbItems} />
+          </div>
+        </div>
+
+        {/* Header / Title Section */}
+        <header className="border-b border-border-subtle bg-radial from-brand-navy-light/40 via-bg-body to-bg-body py-8 sm:py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-gold/10 text-brand-gold border border-brand-gold/30">
+              <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>{boardPaper.state} • Official Board Blueprint</span>
+            </div>
+
+            <h1 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
+              {boardPaper.title}
+            </h1>
+
+            <p className="text-text-secondary text-sm sm:text-base max-w-3xl leading-relaxed">
+              {boardPaper.description}
+            </p>
+
+            {/* Meta Info Badges */}
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <Badge variant="default">Board: {boardPaper.boardName}</Badge>
+              <Badge variant="info">Class: {boardPaper.class}</Badge>
+              <Badge variant="warning">Subject: {boardPaper.subject}</Badge>
+              <Badge variant="success">Medium: {boardPaper.language}</Badge>
+              <span className="text-xs text-text-muted px-2.5 py-0.5 rounded-full border border-border-subtle bg-bg-card/60">
+                Years: {boardPaper.years.join(", ")}
+              </span>
+            </div>
+          </div>
+        </header>
+
+        {/* Main Content Area (Two-column layout on desktop) */}
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+            {/* Left Column (Main, 70% / 8 of 12 cols) */}
+            <div className="lg:col-span-8 space-y-10">
+              {/* Paper Content Area: Content Coming Soon State */}
+              <section
+                aria-labelledby="board-content-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
+                    <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <h2
+                      id="board-content-heading"
+                      className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
+                    >
+                      Question Paper & Objective Key are being prepared
+                    </h2>
+                    <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
+                      Our board examination faculty panel is digitizing the verified past papers,
+                      OMR objective question solutions, and descriptive marking rubrics for {boardPaper.boardName}.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Bookmark Prompt Card */}
+                <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
+                  <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
+                  <p className="text-text-secondary">
+                    <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
+                    Press{" "}
+                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                      Ctrl + D
+                    </kbd>{" "}
+                    (or{" "}
+                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                      ⌘ + D
+                    </kbd>{" "}
+                    on Mac) to easily access these verified board papers once full solutions are published.
+                  </p>
+                </div>
+              </section>
+
+              {/* Board-Specific Details Grid */}
+              <section
+                aria-labelledby="board-details-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+              >
+                <div className="flex items-center gap-2.5 border-b border-border-subtle pb-4">
+                  <ShieldCheck className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="board-details-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Official Board Details & Examination Blueprint
+                  </h2>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <Building2 className="w-4 h-4" />
+                      <span>Examining Authority</span>
+                    </div>
+                    <p className="text-sm font-medium text-text-primary">{boardPaper.boardName}</p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <MapPin className="w-4 h-4" />
+                      <span>State Jurisdiction</span>
+                    </div>
+                    <p className="text-sm font-medium text-text-primary">{boardPaper.state}, India</p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5 sm:col-span-2">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <GraduationCap className="w-4 h-4" />
+                      <span>Target Class & Standard</span>
+                    </div>
+                    <p className="text-sm text-text-secondary leading-relaxed">
+                      {boardPaper.class} — Curriculum aligned with state board directives and national education framework.
+                    </p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5 sm:col-span-2">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <FileText className="w-4 h-4" />
+                      <span>Exam Format & Coverage</span>
+                    </div>
+                    <p className="text-sm text-text-secondary leading-relaxed">
+                      {boardPaper.examTypes.join(" • ")} covering objective multiple choice questions (OMR) and descriptive theory problems.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              {/* Preparation Tips Section */}
+              <section
+                aria-labelledby="board-tips-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-5"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Sparkles className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="board-tips-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Board Exam Scoring Strategy & Preparation Tips
+                  </h2>
+                </div>
+
+                <ul className="space-y-3.5 text-sm sm:text-base text-text-secondary">
+                  {preparationStrategies.map((tip, index) => (
+                    <li key={index} className="flex items-start gap-3">
+                      <CheckCircle2
+                        className="w-5 h-5 text-brand-gold shrink-0 mt-0.5"
+                        aria-hidden="true"
+                      />
+                      <span className="leading-relaxed">{tip}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* Social Share Buttons */}
+              <section
+                aria-label="Share this board paper"
+                className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-3"
+              >
+                <h3 className="font-heading text-base font-semibold text-text-primary">
+                  Share this Board Paper with Fellow Students
+                </h3>
+                <p className="text-xs sm:text-sm text-text-secondary">
+                  Help classmates prepare by sharing this verified model question paper and objective guide.
+                </p>
+                <div className="pt-2">
+                  <ShareButton title={boardPaper.title} url={pageUrl} />
+                </div>
+              </section>
+
+              {/* FAQ Section targeting Google PAA */}
+              <section
+                aria-labelledby="board-faqs-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-4"
+              >
+                <div className="flex items-center gap-2.5">
+                  <HelpCircle className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="board-faqs-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Frequently Asked Questions
+                  </h2>
+                </div>
+
+                <div className="divide-y divide-border-subtle/80 space-y-2 pt-2">
+                  {boardPaper.faqs.map((faq, index) => (
+                    <details key={index} className="group py-3 select-none cursor-pointer">
+                      <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
+                        <span>{faq.question}</span>
+                        <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
+                          +
+                        </span>
+                      </summary>
+                      <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
+                        {faq.answer}
+                      </p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            </div>
+
+            {/* Right Column (Sidebar, 30% / 4 of 12 cols) */}
+            <aside className="lg:col-span-4 space-y-6">
+              {/* Board Overview Card */}
+              <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-5">
+                <div className="flex items-center gap-2 border-b border-border-subtle pb-3">
+                  <GraduationCap className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h3 className="font-heading text-lg font-bold text-text-primary">
+                    Board Quick Facts
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-sm">
+                  <div className="flex items-start gap-3">
+                    <Building2 className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Board Name</span>
+                      <span className="text-text-primary font-medium text-xs leading-relaxed block">
+                        {boardPaper.boardName}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <MapPin className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">State</span>
+                      <span className="text-text-primary font-medium">{boardPaper.state}</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Award className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Standard / Class</span>
+                      <span className="text-text-primary font-medium">{boardPaper.class}</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Calendar className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Exam Series</span>
+                      <span className="text-text-primary font-medium">{boardPaper.examTypes.join(" • ")}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Related Papers Section */}
+              <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-4">
+                <div className="flex items-center justify-between border-b border-border-subtle pb-3">
+                  <h3 className="font-heading text-lg font-bold text-text-primary">
+                    Related Study Material
+                  </h3>
+                  <span className="text-xs text-text-muted">
+                    {relatedPapers.length} Available
+                  </span>
+                </div>
+
+                {relatedPapers.length > 0 ? (
+                  <div className="space-y-3">
+                    {relatedPapers.map((paper) => (
+                      <Link
+                        key={paper.id}
+                        href={getPaperPath(paper)}
+                        className="group block p-3.5 rounded-xl border border-border-subtle bg-bg-body/60 hover:border-brand-gold/50 hover:bg-brand-navy-light/40 transition-all duration-fast"
+                      >
+                        <h4 className="text-sm font-medium text-text-primary group-hover:text-brand-gold transition-colors line-clamp-2">
+                          {paper.title}
+                        </h4>
+                        <div className="flex items-center gap-2 mt-2 text-xs text-text-muted">
+                          <span className="text-brand-gold font-medium">{paper.class}</span>
+                          <span>•</span>
+                          <span>{paper.subject}</span>
+                          <ArrowRight className="w-3 h-3 text-text-muted group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all ml-auto" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-xs text-text-secondary py-2">
+                    More papers coming soon.
+                  </p>
+                )}
+              </div>
+            </aside>
+          </div>
+        </main>
+      </div>
+    </>
+  );
+}

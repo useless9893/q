@@ -1,5 +1,5 @@
 export type GKCategory = "History" | "Geography" | "Science" | "Current Affairs";
-export type GKLanguage = "english" | "hindi";
+export type GKLanguage = "english" | "hindi" | "en" | "hi";
 
 export interface GKQuestion {
   id: string;
@@ -358,7 +358,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     ],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "चक्रवर्ती राजगोपालाचारी (राजाजी) स्वतंत्र भारत के प्रथम और एकमात्र भारतीय गवर्नर जनरल थे। उन्होंने जून 1948 से जनवरी 1950 तक इस पद का निर्वहन किया।",
   },
@@ -368,7 +368,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["राजस्थान", "गुजरात", "पंजाब", "हरियाणा"],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "लोथल प्राचीन सिंधु घाटी सभ्यता का एक प्रमुख बंदरगाह शहर था, जो गुजरात के भाल क्षेत्र में भोगवा नदी के तट पर स्थित है।",
   },
@@ -378,7 +378,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["1757 ई.", "1764 ई.", "1857 ई.", "1761 ई."],
     correctAnswer: 0,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "प्लासी का ऐतिहासिक युद्ध 23 जून 1757 को बंगाल के नवाब सिराजुद्दौला और ईस्ट इंडिया कंपनी के रॉबर्ट क्लाइव की सेनाओं के मध्य लड़ा गया था।",
   },
@@ -388,7 +388,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["मेगास्थनीज", "चाणक्य (कौटिल्य)", "बाणभट्ट", "कालिदास"],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "अर्थशास्त्र की रचना मौर्य साम्राज्य के प्रधानमंत्री आचार्य चाणक्य (विष्णुगुप्त/कौटिल्य) ने की थी। यह राजनीति, अर्थनीति और सैन्य रणनीति का अप्रतिम ग्रंथ है।",
   },
@@ -398,7 +398,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["1920", "1930", "1942", "1919"],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "दांडी मार्च 12 मार्च 1930 को साबरमती आश्रम से प्रारंभ हुआ और 6 अप्रैल 1930 को दांडी पहुंचकर गांधी जी ने नमक कानून तोड़ा था।",
   },
@@ -408,7 +408,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["बाबर", "हुमायूँ", "अकबर", "शाहजहाँ"],
     correctAnswer: 2,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "मुगल सम्राट अकबर ने अपनी सुलह-ए-कुल (धार्मिक सहिष्णुता) की नीति के तहत 1564 में गैर-मुस्लिम प्रजा से वसूला जाने वाला जजिया कर समाप्त किया था।",
   },
@@ -418,7 +418,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["सम्राट अशोक", "बिंदुसार", "चंद्रगुप्त मौर्य", "बृहद्रथ"],
     correctAnswer: 2,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "चंद्रगुप्त मौर्य ने आचार्य चाणक्य की सहायता से 322 ईसा पूर्व में नंद वंश के अंतिम शासक धनानंद को पराजित कर मौर्य साम्राज्य की स्थापना की थी।",
   },
@@ -433,7 +433,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     ],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "लोकमान्य बाल गंगाधर तिलक ने भारतीय स्वतंत्रता संग्राम के दौरान स्वराज की मांग को जन-आंदोलन बनाने के लिए यह ऐतिहासिक नारा दिया था।",
   },
@@ -443,7 +443,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["इब्राहिम लोदी", "राणा सांगा", "हेमू विक्रमादित्य", "शेरशाह सूरी"],
     correctAnswer: 0,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "21 अप्रैल 1526 को पानीपत के पहले युद्ध में बाबर ने दिल्ली सल्तनत के सुल्तान इब्राहिम लोदी को हराकर भारत में मुगल साम्राज्य की नींव रखी थी।",
   },
@@ -458,7 +458,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     ],
     correctAnswer: 1,
     category: "History",
-    language: "hindi",
+    language: "hi",
     explanation:
       "11 दिसंबर 1946 को डॉ. राजेंद्र प्रसाद को संविधान सभा का स्थायी अध्यक्ष चुना गया था। डॉ. बी.आर. आंबेडकर प्रारूप समिति के अध्यक्ष थे।",
   },
@@ -472,7 +472,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["कृष्णा", "गोदावरी", "कावेरी", "नर्मदा"],
     correctAnswer: 1,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "गोदावरी नदी अपनी विशाल लंबाई (1,465 किमी) और विस्तृत अपवाह तंत्र के कारण 'दक्षिण गंगा' कही जाती है। यह प्रायद्वीपीय भारत की सबसे लंबी नदी है।",
   },
@@ -482,7 +482,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["मालदीव", "श्रीलंका", "बांग्लादेश", "म्यांमार"],
     correctAnswer: 1,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "पाक जलडमरूमध्य तमिलनाडु (भारत) और जाफना प्रायद्वीप (श्रीलंका) के बीच स्थित एक संकीर्ण जलमार्ग है जो दोनों देशों को भौगोलिक रूप से अलग करता है।",
   },
@@ -492,7 +492,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["के-2 (गॉडविन ऑस्टिन)", "कंचनजंघा", "नंदा देवी", "कामेत"],
     correctAnswer: 2,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "नंदा देवी (7,816 मीटर) भारत के उत्तराखंड राज्य में पूर्णतः स्थित देश का सर्वोच्च पर्वत शिखर है, जबकि कंचनजंघा भारत-नेपाल सीमा पर स्थित है।",
   },
@@ -502,7 +502,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["गंगा", "ब्रह्मपुत्र", "सिंधु", "महानदी"],
     correctAnswer: 1,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "माजुली द्वीप असम में ब्रह्मपुत्र नदी के मध्य स्थित है। यह विश्व का सबसे बड़ा आबाद नदी द्वीप है जिसे भारत का पहला द्वीपीय जिला भी घोषित किया गया है।",
   },
@@ -512,7 +512,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["सिक्किम", "असम", "उत्तराखंड", "अरुणाचल प्रदेश"],
     correctAnswer: 0,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "सिक्किम पश्चिम में नेपाल, उत्तर एवं पूर्व में चीन (तिब्बत) तथा दक्षिण-पूर्व में भूटान के साथ अंतरराष्ट्रीय सीमाएं बनाता है।",
   },
@@ -522,7 +522,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["6 राज्य", "7 राज्य", "8 राज्य", "9 राज्य"],
     correctAnswer: 2,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "कर्क रेखा भारत के 8 राज्यों: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम से होकर गुजरती है।",
   },
@@ -532,7 +532,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["अरब सागर", "बंगाल की खाड़ी", "हिंद महासागर", "लाल सागर"],
     correctAnswer: 1,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "भारत के पूर्व में बंगाल की खाड़ी, पश्चिम में अरब सागर तथा दक्षिण में हिंद महासागर स्थित है।",
   },
@@ -542,7 +542,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["शरावती नदी", "पेरियार नदी", "तुंगभद्रा नदी", "कावेरी नदी"],
     correctAnswer: 0,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "जोग जलप्रपात कर्नाटक के शिमोगा जिले में शरावती नदी पर स्थित है। यह 253 मीटर की ऊंचाई से गिरकर चार धाराओं (राजा, रोअरर, रॉकेट, रानी) में विभाजित होता है।",
   },
@@ -552,7 +552,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["काली मिट्टी (रेगुर)", "जलोढ़ मिट्टी", "लाल व पीली मिट्टी", "लैटेराइट मिट्टी"],
     correctAnswer: 1,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "जलोढ़ मिट्टी (Alluvial Soil) भारत के कुल क्षेत्रफल के लगभग 40% भाग पर फैली हुई है, जो उत्तर भारत के विशाल मैदानों और तटीय क्षेत्रों में नदियों द्वारा लाई गई है।",
   },
@@ -562,7 +562,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["रोहतांग दर्रा", "नाथू ला दर्रा", "ज़ोजिला दर्रा", "शिपकी ला दर्रा"],
     correctAnswer: 2,
     category: "Geography",
-    language: "hindi",
+    language: "hi",
     explanation:
       "ज़ोजिला दर्रा (ऊंचाई 3,528 मीटर) राष्ट्रीय राजमार्ग 1 पर स्थित है और यह कश्मीर घाटी को लद्दाख क्षेत्र से जोड़ने वाली प्रमुख जीवनरेखा है।",
   },
@@ -576,7 +576,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["राइबोसोम", "केंद्रक (Nucleus)", "माइटोकॉन्ड्रिया", "गॉल्जीकाय"],
     correctAnswer: 2,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "माइटोकॉन्ड्रिया में कोशिकीय श्वसन द्वारा ऊर्जा एटीपी (ATP) के रूप में उत्पन्न और संचित होती है, इसलिए इसे कोशिका का पावरहाउस कहा जाता है।",
   },
@@ -586,7 +586,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["NaHCO₃", "NaCl", "KCl", "CaCl₂"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "साधारण नमक सोडियम क्लोराइड (NaCl) होता है, जो सोडियम और क्लोरीन के रासायनिक संयोजन से निर्मित होता है।",
   },
@@ -596,7 +596,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन", "आर्गन"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "कार्बन डाइऑक्साइड (CO₂) पृथ्वी की सतह से परावर्तित अवरक्त किरणों (ऊष्मा) को अवशोषित कर वायुमंडल को गर्म रखती है, जिससे ग्रीनहाउस प्रभाव उत्पन्न होता है।",
   },
@@ -611,7 +611,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     ],
     correctAnswer: 0,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "निर्वात में प्रकाश की सटीक चाल 2,99,792,458 मीटर प्रति सेकंड है, जिसे भौतिकी में सामान्यतः 3 × 10⁸ मीटर/सेकंड (3 लाख किमी/सेकंड) माना जाता है।",
   },
@@ -621,7 +621,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["AB+", "O- (ओ नेगेटिव)", "A+", "B-"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "O नेगेटिव (O-) रक्त समूह की लाल रक्त कणिकाओं में कोई भी एंटीजन (A, B या Rh) नहीं होता, जिससे यह रक्त किसी भी व्यक्ति को सुरक्षित रूप से चढ़ाया जा सकता है।",
   },
@@ -631,7 +631,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["जल", "इस्पात", "वायु", "निर्वात (Vacuum)"],
     correctAnswer: 3,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "ध्वनि एक यांत्रिक अनुदैर्ध्य तरंग है जिसे संचरण के लिए किसी भौतिक माध्यम (ठोस, द्रव या गैस) की आवश्यकता होती है। निर्वात में कोई माध्यम न होने से ध्वनि यात्रा नहीं कर सकती।",
   },
@@ -641,7 +641,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["5", "7 (उदासीन)", "9", "0"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "शुद्ध जल में हाइड्रोजन आयनों और हाइड्रॉक्साइड आयनों की सांद्रता समान होती है, जिसके कारण इसका pH मान 7 (उदासीन) होता है।",
   },
@@ -651,7 +651,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["केराटिन", "मेलेनिन", "हीमोग्लोबिन", "कैरोटीन"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "मेलेनिन नामक प्राकृतिक वर्णक त्वचा कोशिकाओं (मेलेनोसाइट्स) द्वारा स्रावित होता है, जो पराबैंगनी किरणों से त्वचा की रक्षा करता है और रंग निर्धारित करता है।",
   },
@@ -661,7 +661,7 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["सोडियम", "पारा (मर्करी)", "गैलियम", "सीसा (लेड)"],
     correctAnswer: 1,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "पारा (Hg) का गलनांक -38.83°C होता है, जिसके कारण यह सामान्य कक्ष तापमान पर तरल (द्रव) अवस्था में पाई जाने वाली एकमात्र धातु है।",
   },
@@ -671,11 +671,19 @@ export const GK_QUESTIONS: GKQuestion[] = [
     options: ["विटामिन A", "विटामिन C", "विटामिन D", "विटामिन K"],
     correctAnswer: 2,
     category: "Science",
-    language: "hindi",
+    language: "hi",
     explanation:
       "सूर्य की पराबैंगनी-बी (UVB) किरणों की उपस्थिति में त्वचा में उपस्थित 7-डिहाइड्रोकोलेस्ट्रॉल रासायनिक क्रिया द्वारा विटामिन D3 में परिवर्तित हो जाता है।",
   },
 ];
+
+/**
+ * Normalizes language string to match both 'hi' / 'hindi' and 'en' / 'english'.
+ */
+function normalizeGKLanguage(lang: GKLanguage): "english" | "hindi" {
+  if (lang === "hi" || lang === "hindi") return "hindi";
+  return "english";
+}
 
 /**
  * Returns questions filtered by language and optionally by category.
@@ -684,7 +692,10 @@ export function getGKQuestions(
   language: GKLanguage,
   category?: GKCategory | "Mixed"
 ): GKQuestion[] {
-  const langQuestions = GK_QUESTIONS.filter((q) => q.language === language);
+  const norm = normalizeGKLanguage(language);
+  const langQuestions = GK_QUESTIONS.filter(
+    (q) => normalizeGKLanguage(q.language) === norm
+  );
   if (!category || category === "Mixed") {
     return langQuestions;
   }
@@ -695,7 +706,10 @@ export function getGKQuestions(
  * Returns available categories for a given language with counts.
  */
 export function getGKCategoriesWithCounts(language: GKLanguage) {
-  const langQuestions = GK_QUESTIONS.filter((q) => q.language === language);
+  const norm = normalizeGKLanguage(language);
+  const langQuestions = GK_QUESTIONS.filter(
+    (q) => normalizeGKLanguage(q.language) === norm
+  );
   const categories: GKCategory[] = ["History", "Geography", "Science"];
 
   return categories.map((cat) => ({

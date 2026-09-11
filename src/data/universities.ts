@@ -323,6 +323,87 @@ export const UNIVERSITIES: University[] = [
     ],
     relatedPaperIds: ["p8-iit-genius", "p4-class-8-maths", "p9-class-6-science"],
   },
+
+  // =========================================================================
+  // P50: /university/nagpur-university
+  // Primary Keyword: "nagpur university question papers bsc" (135K vol)
+  // =========================================================================
+  {
+    id: "p50-nagpur-university",
+    slug: "nagpur-university",
+    name: "Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)",
+    shortName: "RTMNU",
+    title: "Nagpur University Question Papers (RTMNU B.Sc, B.Com & Engineering)",
+    description:
+      "Download Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU) previous year question papers in PDF. Access B.Sc, B.A, B.Com, and B.E summer and winter semester question papers with model answers.",
+    location: {
+      city: "Nagpur",
+      state: "Maharashtra",
+      country: "India",
+      address: "Chhatrapati Shivaji Maharaj Administrative Premises, Ravindranath Tagore Marg, Nagpur 440001",
+    },
+    universityType: "State Public University",
+    established: "1923",
+    accreditation: "UGC Recognized • NAAC Accredited A Grade",
+    courses: [
+      "B.Sc (Physics, Chemistry, Mathematics, Botany, Zoology, Computer Science)",
+      "B.Com & M.Com",
+      "B.A (Humanities & Social Sciences)",
+      "B.E / B.Tech (Engineering & Technology)",
+      "M.Sc (Pure & Applied Sciences)",
+      "B.Pharm & MBA",
+    ],
+    departments: [
+      "Faculty of Science & Technology",
+      "Faculty of Commerce & Management",
+      "Faculty of Humanities",
+      "Faculty of Interdisciplinary Studies",
+    ],
+    examPattern:
+      "Semester Pattern under CBCS: Continuous Internal Evaluation (20 Marks) + End Semester University Theory Examination (80 Marks). Conducted biannually in Summer and Winter sessions.",
+    primaryKeyword: "nagpur university question papers bsc",
+    secondaryKeywords: [
+      "rtmnu question papers bsc 1st sem",
+      "nagpur university previous year question papers",
+      "rtmnu summer exam question paper pdf",
+      "nagpur university bsc chemistry question paper",
+    ],
+    keywords: [
+      "nagpur university question papers bsc",
+      "rtmnu question papers bsc 1st sem",
+      "nagpur university previous year question papers",
+      "rtmnu summer exam question paper pdf",
+      "nagpur university bsc chemistry question paper",
+      "rtmnu old question papers download",
+      "nagpur university question papers bcom",
+    ],
+    totalCombinedVolume: 135000,
+    difficulty: 22,
+    content: null,
+    faqs: [
+      {
+        question: "How can I download RTMNU Nagpur University B.Sc question papers in PDF?",
+        answer:
+          "QuestionBodh compiles official previous year question papers for RTMNU B.Sc Semesters 1 through 6 across Physics, Chemistry, Mathematics, and Life Sciences with clear PDF downloads.",
+      },
+      {
+        question: "What is the examination scheme for B.Sc at Nagpur University?",
+        answer:
+          "Under the CBCS semester system, each theory course carries 100 marks (80 marks external university written exam + 20 marks internal college assessment). Practicals carry 50 marks per subject.",
+      },
+      {
+        question: "When does RTMNU conduct Summer and Winter examinations?",
+        answer:
+          "Winter examinations are held in October/November (Odd Semesters 1, 3, 5), while Summer examinations take place in March/April/May (Even Semesters 2, 4, 6).",
+      },
+      {
+        question: "Are previous year question papers useful for RTMNU exams?",
+        answer:
+          "Yes, approximately 50-60% of question types and standard theorems in Mathematics, physics derivations, and chemistry mechanisms recur from the past 5 examination cycles.",
+      },
+    ],
+    relatedPaperIds: ["univ-tripura-university", "univ-amu", "p5-polytechnic-english"],
+  },
 ];
 
 /**
