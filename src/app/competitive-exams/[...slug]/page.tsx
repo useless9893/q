@@ -1,12 +1,28 @@
+import React from "react";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { PaperPageTemplate } from "@/components/templates/PaperPageTemplate";
-import { SITE_CONFIG } from "@/lib/constants";
+import Link from "next/link";
 import {
-  getAllPapers,
-  getPaperByPath,
-  getPaperPath,
-} from "@/data/papers";
+  Award,
+  Bookmark,
+  Building2,
+  Calendar,
+  CheckCircle2,
+  Clock,
+  FileCheck,
+  FileText,
+  GraduationCap,
+  HelpCircle,
+  Sparkles,
+  ArrowRight,
+  ShieldCheck,
+} from "lucide-react";
+import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { Badge } from "@/components/ui/Badge";
+import { ShareButton } from "@/components/ui/ShareButton";
+import { SITE_CONFIG } from "@/lib/constants";
+import { getExamBySlug, getAllExams } from "@/data/exams";
+import { PAPERS, getPaperPath } from "@/data/papers";
 
 interface PageProps {
   params: Promise<{
@@ -14,38 +30,42 @@ interface PageProps {
   }>;
 }
 
+/**
+ * Pre-renders all competitive exam pages statically at build time.
+ */
 export async function generateStaticParams() {
-  const papers = getAllPapers();
-  return papers
-    .filter((p) => getPaperPath(p).startsWith("/competitive-exams/"))
-    .map((paper) => ({
-      slug: paper.slug,
-    }));
+  const exams = getAllExams();
+  return exams.map((exam) => ({
+    slug: exam.slug,
+  }));
 }
 
+/**
+ * Generates dynamic SEO metadata with primary & secondary keywords and OpenGraph tags.
+ */
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const paper = getPaperByPath(`/competitive-exams/${slug.join("/")}`);
+  const exam = getExamBySlug(slug);
 
-  if (!paper) {
+  if (!exam) {
     return {
-      title: "Competitive Exam Paper Not Found",
+      title: "Competitive Exam Not Found",
       description: "The requested competitive exam question paper could not be found on QuestionBodh.",
     };
   }
 
-  const pageUrl = `${SITE_CONFIG.url}${getPaperPath(paper)}`;
+  const pageUrl = `${SITE_CONFIG.url}${exam.fullPath}`;
 
   return {
-    title: paper.title,
-    description: paper.description,
-    keywords: paper.keywords,
+    title: `${exam.title} | Previous Year Papers & Model Solutions`,
+    description: exam.description,
+    keywords: exam.keywords,
     alternates: {
       canonical: pageUrl,
     },
     openGraph: {
-      title: `${paper.title} | QuestionBodh`,
-      description: paper.description,
+      title: `${exam.title} | QuestionBodh`,
+      description: exam.description,
       url: pageUrl,
       siteName: SITE_CONFIG.name,
       locale: "en_US",
@@ -53,26 +73,388 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: "summary_large_image",
-      title: `${paper.title} | QuestionBodh`,
-      description: paper.description,
+      title: `${exam.title} | QuestionBodh`,
+      description: exam.description,
     },
   };
 }
 
-export default async function CompetitiveExamPage({ params }: PageProps) {
+export default async function CompetitiveExamDetailPage({ params }: PageProps) {
   const { slug } = await params;
-  const paper = getPaperByPath(`/competitive-exams/${slug.join("/")}`);
+  const exam = getExamBySlug(slug);
 
-  if (!paper) {
+  if (!exam) {
     notFound();
   }
+
+  const pageUrl = `${SITE_CONFIG.url}${exam.fullPath}`;
+
+  // Find related question papers and exams
+  const relatedPapers = exam.relatedPaperIds
+    .map((id) => PAPERS.find((p) => p.id === id))
+    .filter((p): p is (typeof PAPERS)[0] => Boolean(p));
+
+  // Schema.org WebPage & FAQPage JSON-LD
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": pageUrl,
+        url: pageUrl,
+        name: exam.title,
+        description: exam.description,
+        inLanguage: exam.language,
+        about: {
+          "@type": "EducationalOccupationalCredential",
+          name: exam.examName,
+          credentialCategory: exam.category,
+          recognizedBy: {
+            "@type": "Organization",
+            name: exam.conductingBody,
+          },
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: SITE_CONFIG.url,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: exam.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+    ],
+  };
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Competitive Exams", href: "#" },
-    { label: paper.class, href: "#" },
-    { label: paper.subject, href: getPaperPath(paper) },
+    { label: exam.category, href: "#" },
+    { label: exam.title, href: exam.fullPath },
   ];
 
-  return <PaperPageTemplate paper={paper} breadcrumbItems={breadcrumbItems} />;
+  const preparationStrategies = [
+    "Analyze previous 3 to 5 years' question papers to recognize recurring topic weightages and high-yield questions.",
+    "Practice under timed 3-hour exam conditions to build rapid speed, stress tolerance, and effective section prioritization.",
+    "Master the specific exam blueprint — allocate initial minutes to high-confidence objective questions before tackling lengthier items.",
+    "Develop accuracy first: in competitive exams with negative marking, avoid wild guesswork on uncertain multi-choice options.",
+  ];
+
+  return (
+    <>
+      {/* Schema.org Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+
+      <div className="min-h-screen bg-bg-body text-text-primary">
+        {/* Breadcrumb Navigation Bar */}
+        <div className="border-b border-border-subtle bg-bg-card/40">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <Breadcrumb items={breadcrumbItems} />
+          </div>
+        </div>
+
+        {/* Header / Title Section */}
+        <header className="border-b border-border-subtle bg-radial from-brand-navy-light/40 via-bg-body to-bg-body py-8 sm:py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-gold/10 text-brand-gold border border-brand-gold/30">
+              <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>{exam.category} • Official Pattern</span>
+            </div>
+
+            <h1 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
+              {exam.title}
+            </h1>
+
+            <p className="text-text-secondary text-sm sm:text-base max-w-3xl leading-relaxed">
+              {exam.description}
+            </p>
+
+            {/* Meta Info Badges */}
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <Badge variant="default">Body: {exam.conductingBody}</Badge>
+              <Badge variant="info">Duration: {exam.duration}</Badge>
+              <Badge variant="warning">Subject: {exam.subject}</Badge>
+              <Badge variant="success">Language: {exam.language}</Badge>
+              <span className="text-xs text-text-muted px-2.5 py-0.5 rounded-full border border-border-subtle bg-bg-card/60">
+                Years: {exam.years.join(", ")}
+              </span>
+            </div>
+          </div>
+        </header>
+
+        {/* Main Content Area (Two-column layout on desktop) */}
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+            {/* Left Column (Main, 70% / 8 of 12 cols) */}
+            <div className="lg:col-span-8 space-y-10">
+              {/* Paper Content Area: Content Coming Soon State */}
+              <section
+                aria-labelledby="exam-content-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+              >
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
+                    <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <h2
+                      id="exam-content-heading"
+                      className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
+                    >
+                      Question Paper & Answer Key are being prepared
+                    </h2>
+                    <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
+                      Our competitive exam editorial panel is currently digitizing the full questions,
+                      marking schemes, and model answer keys for {exam.examName}.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Bookmark Prompt Card */}
+                <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
+                  <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
+                  <p className="text-text-secondary">
+                    <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
+                    Press{" "}
+                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                      Ctrl + D
+                    </kbd>{" "}
+                    (or{" "}
+                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                      ⌘ + D
+                    </kbd>{" "}
+                    on Mac) to easily return once the complete exam papers and solutions are published.
+                  </p>
+                </div>
+              </section>
+
+              {/* Exam-Specific Details Grid */}
+              <section
+                aria-labelledby="exam-details-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+              >
+                <div className="flex items-center gap-2.5 border-b border-border-subtle pb-4">
+                  <ShieldCheck className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="exam-details-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Official Examination Details & Eligibility
+                  </h2>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <Award className="w-4 h-4" />
+                      <span>Exam Name</span>
+                    </div>
+                    <p className="text-sm font-medium text-text-primary">{exam.examName}</p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <Building2 className="w-4 h-4" />
+                      <span>Conducting Body</span>
+                    </div>
+                    <p className="text-sm font-medium text-text-primary">{exam.conductingBody}</p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5 sm:col-span-2">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <GraduationCap className="w-4 h-4" />
+                      <span>Eligibility Criteria</span>
+                    </div>
+                    <p className="text-sm text-text-secondary leading-relaxed">{exam.eligibility}</p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-bg-body/60 border border-border-subtle space-y-1.5 sm:col-span-2">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-brand-gold uppercase tracking-wider">
+                      <FileText className="w-4 h-4" />
+                      <span>Exam Pattern & Blueprint</span>
+                    </div>
+                    <p className="text-sm text-text-secondary leading-relaxed">{exam.examPattern}</p>
+                  </div>
+                </div>
+              </section>
+
+              {/* Preparation Tips Section */}
+              <section
+                aria-labelledby="exam-tips-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-5"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Sparkles className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="exam-tips-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Competitive Strategy & Preparation Tips
+                  </h2>
+                </div>
+
+                <ul className="space-y-3.5 text-sm sm:text-base text-text-secondary">
+                  {preparationStrategies.map((tip, index) => (
+                    <li key={index} className="flex items-start gap-3">
+                      <CheckCircle2
+                        className="w-5 h-5 text-brand-gold shrink-0 mt-0.5"
+                        aria-hidden="true"
+                      />
+                      <span className="leading-relaxed">{tip}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* Social Share Buttons */}
+              <section
+                aria-label="Share this exam paper"
+                className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-3"
+              >
+                <h3 className="font-heading text-base font-semibold text-text-primary">
+                  Share this Question Paper with Candidates
+                </h3>
+                <p className="text-xs sm:text-sm text-text-secondary">
+                  Help fellow aspirants prepare by sharing this verified model question paper.
+                </p>
+                <div className="pt-2">
+                  <ShareButton title={exam.title} url={pageUrl} />
+                </div>
+              </section>
+
+              {/* FAQ Section targeting Google PAA */}
+              <section
+                aria-labelledby="exam-faqs-heading"
+                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-4"
+              >
+                <div className="flex items-center gap-2.5">
+                  <HelpCircle className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h2
+                    id="exam-faqs-heading"
+                    className="font-heading text-xl font-bold text-text-primary"
+                  >
+                    Frequently Asked Questions
+                  </h2>
+                </div>
+
+                <div className="divide-y divide-border-subtle/80 space-y-2 pt-2">
+                  {exam.faqs.map((faq, index) => (
+                    <details key={index} className="group py-3 select-none cursor-pointer">
+                      <summary className="flex items-center justify-between font-medium text-text-primary text-sm sm:text-base group-hover:text-brand-gold transition-colors">
+                        <span>{faq.question}</span>
+                        <span className="text-brand-gold text-lg transition-transform group-open:rotate-45">
+                          +
+                        </span>
+                      </summary>
+                      <p className="text-sm text-text-secondary mt-2.5 leading-relaxed pl-1">
+                        {faq.answer}
+                      </p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            </div>
+
+            {/* Right Column (Sidebar, 30% / 4 of 12 cols) */}
+            <aside className="lg:col-span-4 space-y-6">
+              {/* Exam Info Card */}
+              <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-5">
+                <div className="flex items-center gap-2 border-b border-border-subtle pb-3">
+                  <GraduationCap className="w-5 h-5 text-brand-gold" aria-hidden="true" />
+                  <h3 className="font-heading text-lg font-bold text-text-primary">
+                    Exam Overview
+                  </h3>
+                </div>
+
+                <div className="space-y-4 text-sm">
+                  <div className="flex items-start gap-3">
+                    <Clock className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Duration</span>
+                      <span className="text-text-primary font-medium">{exam.duration}</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Award className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Total Marks / Score</span>
+                      <span className="text-text-primary font-medium">{exam.totalMarks}</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Building2 className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Conducting Body</span>
+                      <span className="text-text-primary font-medium text-xs leading-relaxed block">
+                        {exam.conductingBody}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Calendar className="w-4 h-4 text-brand-gold shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="text-text-muted text-xs block">Exam Format</span>
+                      <span className="text-text-primary font-medium">{exam.examTypes.join(" • ")}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Related Papers Section */}
+              <div className="p-6 rounded-2xl bg-bg-card border border-border-subtle space-y-4">
+                <div className="flex items-center justify-between border-b border-border-subtle pb-3">
+                  <h3 className="font-heading text-lg font-bold text-text-primary">
+                    Related Study Material
+                  </h3>
+                  <span className="text-xs text-text-muted">
+                    {relatedPapers.length} Available
+                  </span>
+                </div>
+
+                {relatedPapers.length > 0 ? (
+                  <div className="space-y-3">
+                    {relatedPapers.map((paper) => (
+                      <Link
+                        key={paper.id}
+                        href={getPaperPath(paper)}
+                        className="group block p-3.5 rounded-xl border border-border-subtle bg-bg-body/60 hover:border-brand-gold/50 hover:bg-brand-navy-light/40 transition-all duration-fast"
+                      >
+                        <h4 className="text-sm font-medium text-text-primary group-hover:text-brand-gold transition-colors line-clamp-2">
+                          {paper.title}
+                        </h4>
+                        <div className="flex items-center gap-2 mt-2 text-xs text-text-muted">
+                          <span className="text-brand-gold font-medium">{paper.class}</span>
+                          <span>•</span>
+                          <span>{paper.subject}</span>
+                          <ArrowRight className="w-3 h-3 text-text-muted group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all ml-auto" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-xs text-text-secondary py-2">
+                    More papers coming soon.
+                  </p>
+                )}
+              </div>
+            </aside>
+          </div>
+        </main>
+      </div>
+    </>
+  );
 }
