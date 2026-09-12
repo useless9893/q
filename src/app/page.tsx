@@ -108,9 +108,9 @@ export default function Home() {
     {
       grade: "Class 6",
       count: papers.filter((p) => p.class === "6").length,
-      sampleHref: "/question-papers/class-6/maths",
-      subjects: "Maths, Science, English, Social",
-      highlight: "Foundation",
+      sampleHref: "/question-papers/class-6/science",
+      subjects: "Science (PDF Ready), Maths, English, Social",
+      highlight: "Model Papers with PDF",
     },
     {
       grade: "Class 7",
@@ -337,10 +337,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Below Header Ad Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+      {/* Below Header Ad Banner (Commented until AdSense approval) */}
+      {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
         <AdPlaceholder position="below-header" />
-      </div>
+      </div> */}
 
       {/* 2. Popular Papers Section (Top 6 by Search Volume) */}
       <section
@@ -380,7 +380,7 @@ export default function Home() {
                 description={paper.description}
                 href={getPaperPath(paper)}
                 icon={Icon}
-                badge={volumeFormatted}
+                badge={paper.hasPdf ? "PDF Available" : volumeFormatted}
               >
                 <div className="flex items-center justify-between pt-2 border-t border-border-subtle/60 text-xs text-text-muted mt-2">
                   <span className="text-brand-gold font-medium">Class {paper.class}</span>
@@ -720,10 +720,10 @@ export default function Home() {
         <EmailSignup variant="card" />
       </section>
 
-      {/* Before Footer Ad Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+      {/* Before Footer Ad Banner (Commented until AdSense approval) */}
+      {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
         <AdPlaceholder position="before-footer" />
-      </div>
+      </div> */}
     </>
   );
 }

@@ -241,10 +241,10 @@ export default async function UniversityDetailPage({ params }: PageProps) {
           </div>
         </header>
 
-        {/* Below Header Ad */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        {/* Below Header Ad (Commented until AdSense approval) */}
+        {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
           <AdPlaceholder position="below-header" />
-        </div>
+        </div> */}
 
         {/* Main Content Area (Two-column layout on desktop) */}
         <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
@@ -563,10 +563,10 @@ export default async function UniversityDetailPage({ params }: PageProps) {
           </div>
         </main>
 
-        {/* Before Footer Ad */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        {/* Before Footer Ad (Commented until AdSense approval) */}
+        {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
           <AdPlaceholder position="before-footer" />
-        </div>
+        </div> */}
       </div>
     </>
   );

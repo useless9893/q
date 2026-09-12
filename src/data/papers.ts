@@ -1,3 +1,15 @@
+export interface PaperDownload {
+  title: string;
+  filename: string;
+  url: string;
+  size: string;
+  examType?: string;
+  pattern?: string;
+  marks?: number;
+  time?: string;
+  description?: string;
+}
+
 export interface Paper {
   id: string;
   slug: string[]; // ['class-8', 'biology'] or ['unseen-poems-hindi']
@@ -15,7 +27,12 @@ export interface Paper {
   keywords?: string[]; // Optional combined array for easy tag/meta use
   totalCombinedVolume: number; // Total search volume
   difficulty: number; // Average KD
-  content: null; // No content yet
+  content: null | {
+    summary?: string;
+    instructions?: string[];
+  };
+  downloads?: PaperDownload[];
+  hasPdf?: boolean;
   relatedPaperIds: string[]; // IDs of related papers
 }
 
@@ -49,6 +66,18 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 958000,
     difficulty: 11,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "हिंदी अपठित काव्यांश (Unseen Hindi Poem) — अभ्यास प्रश्न व उत्तर PDF",
+        filename: "Hindi_Unseen_Poem_Kavayansh.pdf",
+        url: "/questions/Hindi_Unseen_Poem_Kavayansh.pdf",
+        size: "440 KB",
+        examType: "School Board Exam / Term Assessment",
+        pattern: "CBSE & State Board",
+        description: "सम्पूर्ण अपठित काव्यांश, काव्यांश पर आधारित प्रश्न, बहुविकल्पीय प्रश्न (MCQ) तथा आदर्श उत्तर कुंजी सहित।",
+      },
+    ],
     relatedPaperIds: [
       "p12-class-7-hindi",
       "p22-class-8-hindi",
@@ -326,6 +355,31 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 893000,
     difficulty: 28,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 6 Science Annual Examination Question Paper 2026-27 (Government Model)",
+        filename: "Class_6_Science_Question_Paper.pdf",
+        url: "/questions/Class_6_Science_Question_Paper.pdf",
+        size: "21.6 KB",
+        examType: "Annual Examination 2026-27",
+        pattern: "Government Model / Latest Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description: "Standard model paper divided into Sections A through E covering Objective type MCQs, Short Answers, and Long Answers.",
+      },
+      {
+        title: "Class 6 Science Annual Examination Question Paper (Old NCERT Pattern)",
+        filename: "Class_6_Science_Question_Paper_old_ncert.pdf",
+        url: "/questions/Class_6_Science_Question_Paper_old_ncert.pdf",
+        size: "20.0 KB",
+        examType: "Annual Examination 2026-27",
+        pattern: "Old NCERT Syllabus Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description: "Classic pattern question paper covering Food & Nutrition, Components of Food, and Plant Systems with complete sectional division.",
+      },
+    ],
     relatedPaperIds: [
       "p16-class-6-maths",
       "p17-class-6-social",

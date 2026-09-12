@@ -3,6 +3,14 @@ export interface PoemFAQ {
   answer: string;
 }
 
+export interface PoemDownload {
+  title: string;
+  filename: string;
+  url: string;
+  size: string;
+  description?: string;
+}
+
 export interface Poem {
   id: string;
   slug: string; // "unseen-poems-hindi"
@@ -20,6 +28,8 @@ export interface Poem {
   totalCombinedVolume: number;
   difficulty: number;
   content: null;
+  hasPdf?: boolean;
+  downloads?: PoemDownload[];
   faqs: PoemFAQ[];
   relatedPaperIds: string[];
 }
@@ -52,6 +62,17 @@ export const POEMS: Poem[] = [
     totalCombinedVolume: 958000,
     difficulty: 11,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "हिंदी अपठित काव्यांश (Hindi Unseen Poem) — संपूर्ण प्रश्नोत्तरी PDF",
+        filename: "Hindi_Unseen_Poem_Kavayansh.pdf",
+        url: "/questions/Hindi_Unseen_Poem_Kavayansh.pdf",
+        size: "440 KB",
+        description:
+          "कक्षा 6 से 12 के विद्यार्थियों हेतु परीक्षा उपयोगी अपठित काव्यांश, काव्यांश आधारित बोध प्रश्न, बहुविकल्पीय प्रश्न (MCQ) तथा आदर्श उत्तर कुंजी।",
+      },
+    ],
     faqs: [
       {
         question: "अपठित काव्यांश क्या है (What is an unseen poem in Hindi)?",
@@ -80,7 +101,7 @@ export const POEMS: Poem[] = [
         question:
           "Where can I download unseen poems in Hindi with questions and answers PDF?",
         answer:
-          "As soon as our academic editorial team completes verification of the full stanza-by-stanza question bank and model answer keys, a free one-click PDF download option will be available directly on this page.",
+          "You can download the verified Hindi Unseen Poem (अपठित काव्यांश) PDF complete with questions, MCQs, and model answers directly on this page using the free one-click download button above.",
       },
     ],
     relatedPaperIds: [
