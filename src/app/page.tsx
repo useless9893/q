@@ -191,24 +191,12 @@ export default function Home() {
           SITE_CONFIG.links.github,
         ],
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${SITE_CONFIG.url}/#breadcrumb`,
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: `${SITE_CONFIG.url}/`,
-          },
-        ],
-      },
     ],
   };
 
   return (
     <>
-      {/* Schema.org WebSite, SearchAction, Organization & BreadcrumbList */}
+      {/* Schema.org WebSite & Organization structured data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData) }}
