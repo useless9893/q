@@ -183,7 +183,6 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Board Exams", href: "/board" },
-    { label: boardPaper.boardName, href: `/board/${boardPaper.slug[0]}` },
     { label: boardPaper.title, href: boardPaper.fullPath },
   ];
 

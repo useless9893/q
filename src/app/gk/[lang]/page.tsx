@@ -111,7 +111,7 @@ export default async function GKQuizPage({ params }: GKPageProps) {
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "GK", href: "#" },
+    { label: "GK Questions", href: "/gk" },
     { label: isHindi ? "हिन्दी (Hindi)" : "English", href: `/gk/${language}` },
   ];
 

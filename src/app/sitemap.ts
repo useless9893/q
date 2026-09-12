@@ -64,6 +64,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const gkEntries: MetadataRoute.Sitemap = [
     {
+      url: `${SITE_CONFIG.url}/gk`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_CONFIG.url}/gk/english`,
       lastModified: currentDate,
       changeFrequency: "daily",

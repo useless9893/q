@@ -86,11 +86,15 @@ export default async function QuestionPaperPage({ params }: PageProps) {
     notFound();
   }
 
+  const classLabel =
+    paper.class && paper.class !== "General" && paper.class !== "All Classes"
+      ? `Class ${paper.class} `
+      : "";
+
   const breadcrumbItems = [
     { label: "Home", href: "/" },
-    { label: "Question Papers", href: "#" },
-    { label: paper.class !== "General" ? `Class ${paper.class}` : paper.board, href: "#" },
-    { label: paper.subject, href: getPaperPath(paper) },
+    { label: "Question Papers", href: "/question-papers" },
+    { label: `${classLabel}${paper.subject}`, href: getPaperPath(paper) },
   ];
 
   return <PaperPageTemplate paper={paper} breadcrumbItems={breadcrumbItems} />;

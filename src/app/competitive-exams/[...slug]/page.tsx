@@ -181,7 +181,6 @@ export default async function CompetitiveExamDetailPage({ params }: PageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Competitive Exams", href: "/competitive-exams" },
-    { label: exam.category, href: `/competitive-exams/${exam.slug[0]}` },
     { label: exam.title, href: exam.fullPath },
   ];
 

@@ -178,7 +178,6 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Chapter Q&A", href: "/chapter-questions" },
-    { label: "Hindi Poems", href: "/poems/unseen-poems-hindi" },
     { label: poem.title, href: `/poems/${poem.slug}` },
   ];
 

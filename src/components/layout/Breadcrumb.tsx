@@ -21,24 +21,33 @@ export function Breadcrumb({ items, className }: BreadcrumbProps) {
       : [{ label: "Home", href: "/" }, ...items];
 
   // Construct valid Schema.org BreadcrumbList JSON-LD with absolute URLs
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: allItems.map((item, index) => {
-      const hasValidUrl = item.href && item.href !== "#";
+  // In Google Rich Results, all BreadcrumbList ListItems require an 'item' URL.
+  // We strictly ensure every emitted ListItem contains a valid absolute URL.
+  const validSchemaItems = allItems
+    .map((item) => {
+      const hasValidUrl = Boolean(item.href && item.href !== "#" && item.href.trim() !== "");
       const absoluteUrl = hasValidUrl
         ? item.href.startsWith("http")
           ? item.href
           : `${SITE_CONFIG.url}${item.href.startsWith("/") ? item.href : `/${item.href}`}`
-        : undefined;
+        : null;
 
       return {
-        "@type": "ListItem",
-        position: index + 1,
         name: item.label,
-        ...(absoluteUrl ? { item: absoluteUrl } : {}),
+        url: absoluteUrl,
       };
-    }),
+    })
+    .filter((entry): entry is { name: string; url: string } => entry.url !== null);
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: validSchemaItems.map((entry, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: entry.name,
+      item: entry.url,
+    })),
   };
 
   return (
@@ -75,17 +84,25 @@ export function Breadcrumb({ items, className }: BreadcrumbProps) {
               );
             }
 
+            const hasValidHref = Boolean(item.href && item.href !== "#" && item.href.trim() !== "");
+
             return (
               <li
                 key={`${item.href}-${index}`}
                 className="flex items-center gap-1.5 sm:gap-2"
               >
-                <Link
-                  href={item.href}
-                  className="text-brand-gold hover:text-brand-gold-light hover:underline underline-offset-4 transition-colors duration-fast font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-brand-gold rounded-xs"
-                >
-                  {item.label}
-                </Link>
+                {hasValidHref ? (
+                  <Link
+                    href={item.href}
+                    className="text-brand-gold hover:text-brand-gold-light hover:underline underline-offset-4 transition-colors duration-fast font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-brand-gold rounded-xs"
+                  >
+                    {item.label}
+                  </Link>
+                ) : (
+                  <span className="text-text-secondary font-medium">
+                    {item.label}
+                  </span>
+                )}
                 <ChevronRight
                   className="w-3.5 h-3.5 text-text-muted shrink-0"
                   aria-hidden="true"

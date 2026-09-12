@@ -183,7 +183,6 @@ export default async function UniversityDetailPage({ params }: PageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Universities", href: "/university" },
-    { label: university.location.state, href: `/university/${university.slug}` },
     { label: university.name, href: `/university/${university.slug}` },
   ];
 
