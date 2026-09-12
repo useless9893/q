@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Search,
   Sparkles,
@@ -109,43 +110,72 @@ export default function Home() {
       grade: "Class 6",
       count: papers.filter((p) => p.class === "6").length,
       sampleHref: "/question-papers/class-6/science",
-      subjects: "Science (PDF Ready), Maths, English, Social",
       highlight: "Model Papers with PDF",
+      subjectLinks: [
+        { name: "Science", href: "/question-papers/class-6/science" },
+        { name: "Maths", href: "/question-papers/class-6/maths" },
+        { name: "Social", href: "/question-papers/class-6/social" },
+        { name: "English", href: "/question-papers/class-6/english" },
+      ],
     },
     {
       grade: "Class 7",
       count: papers.filter((p) => p.class === "7").length,
       sampleHref: "/question-papers/class-7/hindi",
-      subjects: "Hindi, English, Bengali, All Subjects",
       highlight: "Term & Annual",
+      subjectLinks: [
+        { name: "Hindi", href: "/question-papers/class-7/hindi" },
+        { name: "English", href: "/question-papers/class-7/english" },
+        { name: "All Subjects", href: "/question-papers/class-7/all-subjects" },
+      ],
     },
     {
       grade: "Class 8",
       count: papers.filter((p) => p.class === "8").length,
       sampleHref: "/question-papers/class-8/biology",
-      subjects: "Biology & Social (PDF Ready), Maths, Science",
       highlight: "Biology & Social Science PDFs",
+      subjectLinks: [
+        { name: "Biology", href: "/question-papers/class-8/biology" },
+        { name: "Social Science", href: "/question-papers/class-8/social" },
+        { name: "Maths", href: "/question-papers/class-8/maths" },
+        { name: "Hindi", href: "/question-papers/class-8/hindi" },
+        { name: "Physics", href: "/question-papers/class-8/physics" },
+      ],
     },
     {
       grade: "Class 9",
       count: papers.filter((p) => p.class === "9").length,
       sampleHref: "/question-papers/class-9/english",
-      subjects: "English, Maths, Social Science, Bengali",
       highlight: "Board Prep",
+      subjectLinks: [
+        { name: "Bengali", href: "/question-papers/class-9/bengali" },
+        { name: "English", href: "/question-papers/class-9/english" },
+        { name: "Maths", href: "/question-papers/class-9/maths" },
+      ],
     },
     {
       grade: "Class 10",
       count: papers.filter((p) => p.class === "10").length,
       sampleHref: "/question-papers/class-10/science",
-      subjects: "Science, SA1 Papers, Telugu, UP/BSEB Board",
       highlight: "Matric & Boards",
+      subjectLinks: [
+        { name: "Telugu", href: "/question-papers/class-10/telugu" },
+        { name: "UP Board 10th", href: "/board/up-board/class-10" },
+        { name: "Bihar Board Matric", href: "/board/bihar-board" },
+        { name: "Madhyamik 10th", href: "/board/madhyamik" },
+      ],
     },
     {
       grade: "Class 11 & 12",
       count: papers.filter((p) => p.class.includes("12") || p.class.includes("HS")).length + 2,
       sampleHref: "/question-papers/hs-papers",
-      subjects: "HS Bengali & Math, HPBOSE, HBSE Haryana",
       highlight: "Senior Secondary",
+      subjectLinks: [
+        { name: "HS Papers", href: "/question-papers/hs-papers" },
+        { name: "HP Board +1", href: "/board/hp-board/class-11" },
+        { name: "HBSE 12th", href: "/board/hbse" },
+        { name: "BSEB 12th", href: "/board/bihar-board" },
+      ],
     },
   ];
 
@@ -224,6 +254,19 @@ export default function Home() {
         />
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+          {/* Hero Branding Emblem (WebP, Priority LCP) */}
+          <div className="relative mb-4">
+            <Image
+              src="/sociobodh-logo.webp"
+              alt="QuestionBodh Portal"
+              width={60}
+              height={60}
+              priority
+              sizes="(max-width: 640px) 48px, 60px"
+              className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl shadow-xl border border-brand-gold/30 object-contain bg-brand-navy-light/90 p-2 ring-2 ring-brand-gold/15"
+            />
+          </div>
+
           {/* Eyebrow Launch Badge */}
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-brand-navy-light/90 text-brand-gold border border-border-subtle shadow-sm mb-6 select-none">
             <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
@@ -305,6 +348,41 @@ export default function Home() {
                 )}
               </div>
             )}
+          </div>
+
+          {/* Quick Trending Links for High-Priority Internal Linking */}
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-xs">
+            <span className="text-text-muted font-medium">Quick Access:</span>
+            <Link
+              href="/board/bihar-board"
+              className="px-3 py-1 rounded-full bg-brand-navy-light/80 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/40 transition-colors"
+            >
+              Bihar Board Objective
+            </Link>
+            <Link
+              href="/question-papers/class-9/bengali"
+              className="px-3 py-1 rounded-full bg-brand-navy-light/80 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/40 transition-colors"
+            >
+              Class 9 Bengali
+            </Link>
+            <Link
+              href="/gk/hindi"
+              className="px-3 py-1 rounded-full bg-brand-navy-light/80 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/40 transition-colors"
+            >
+              हिन्दी सामान्य ज्ञान
+            </Link>
+            <Link
+              href="/board/up-board/class-10"
+              className="px-3 py-1 rounded-full bg-brand-navy-light/80 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/40 transition-colors"
+            >
+              UP Board 10th
+            </Link>
+            <Link
+              href="/poems/unseen-poems-hindi"
+              className="px-3 py-1 rounded-full bg-brand-navy-light/80 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/40 transition-colors"
+            >
+              अपठित काव्यांश
+            </Link>
           </div>
 
           {/* Quick Metrics Bar */}
@@ -407,14 +485,13 @@ export default function Home() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {classBreakdown.map((item) => (
-            <Link
+            <div
               key={item.grade}
-              href={item.sampleHref}
-              className="group p-6 rounded-2xl bg-bg-card border border-border-subtle hover:border-brand-gold hover:shadow-glow transition-all duration-normal flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-bg-card border border-border-subtle hover:border-brand-gold/60 hover:shadow-glow transition-all duration-normal flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-navy-light/80 border border-border-subtle flex items-center justify-center text-brand-gold group-hover:scale-105 group-hover:border-brand-gold/50 transition-all">
+                  <div className="w-10 h-10 rounded-xl bg-brand-navy-light/80 border border-border-subtle flex items-center justify-center text-brand-gold">
                     <GraduationCap className="w-5 h-5" />
                   </div>
                   <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-gold/15 text-brand-gold border border-brand-gold/30">
@@ -422,23 +499,36 @@ export default function Home() {
                   </span>
                 </div>
 
-                <h3 className="font-heading text-xl font-bold text-text-primary group-hover:text-brand-gold transition-colors">
+                <h3 className="font-heading text-xl font-bold text-text-primary">
                   {item.grade}
                 </h3>
-                <p className="text-xs text-text-muted mt-1">
-                  Subjects: {item.subjects}
-                </p>
+                
+                {/* Clickable Subject Link Pills for Crawler Discovery */}
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {item.subjectLinks.map((sub) => (
+                    <Link
+                      key={sub.href}
+                      href={sub.href}
+                      className="text-xs px-2.5 py-1 rounded-lg bg-brand-navy-light/70 border border-border-subtle text-text-secondary hover:text-brand-gold hover:border-brand-gold/50 transition-colors"
+                    >
+                      {sub.name}
+                    </Link>
+                  ))}
+                </div>
               </div>
 
               <div className="mt-6 pt-4 border-t border-border-subtle flex items-center justify-between text-xs">
                 <span className="text-text-secondary font-medium">
-                  {item.count}+ Verified Papers Available
+                  {item.count}+ Verified Papers
                 </span>
-                <span className="inline-flex items-center gap-1 text-brand-gold font-semibold group-hover:translate-x-1 transition-transform">
-                  Explore <ChevronRight className="w-3.5 h-3.5" />
-                </span>
+                <Link
+                  href={item.sampleHref}
+                  className="inline-flex items-center gap-1 text-brand-gold font-semibold hover:translate-x-1 transition-transform"
+                >
+                  View All <ChevronRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
       </section>
@@ -670,7 +760,298 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 8. Honest Bookmark & Study Notice Section */}
+      {/* 8. Comprehensive Academic Directory & Deep Link Index (SEO Crawl Engine) */}
+      <section
+        aria-labelledby="academic-directory-heading"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 border-t border-border-subtle"
+      >
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4 border-b border-border-subtle pb-4">
+          <div>
+            <span className="text-xs uppercase tracking-wider font-semibold text-brand-gold block mb-1">
+              Complete Curriculum Index
+            </span>
+            <h2
+              id="academic-directory-heading"
+              className="font-heading text-2xl sm:text-3xl font-extrabold text-text-primary tracking-tight"
+            >
+              Academic Directory & Subject Index
+            </h2>
+          </div>
+          <p className="text-sm text-text-secondary max-w-md">
+            Direct access to all verified question paper repositories, state boards, entrance tests, and study guides.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+          {/* Column 1: School Classes */}
+          <div className="space-y-3 p-5 rounded-2xl bg-bg-card border border-border-subtle">
+            <h3 className="font-heading font-bold text-base text-brand-gold flex items-center gap-2">
+              <GraduationCap className="w-4 h-4" /> School Papers (6–10)
+            </h3>
+            <ul className="space-y-2 text-xs text-text-secondary" role="list">
+              <li>
+                <Link href="/question-papers/class-9/bengali" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • Class 9 Bengali Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-9/english" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 9 English Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-9/maths" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 9 Mathematics Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-8/biology" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • Class 8 Biology Paper (PDF)
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-8/social" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 8 Social Science Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-8/maths" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 8 Mathematics Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-8/physics" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 8 Physics Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-8/hindi" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 8 Hindi Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-7/hindi" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 7 Hindi Question Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-7/all-subjects" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 7 All Subjects Annual
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-6/science" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 6 Science Paper (PDF)
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-6/maths" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 6 Maths & Social
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-10/telugu" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 10 Telugu Question Paper
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/fa-question-papers" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Formative (FA) Assessment Sets
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 2: State Boards & Senior Secondary */}
+          <div className="space-y-3 p-5 rounded-2xl bg-bg-card border border-border-subtle">
+            <h3 className="font-heading font-bold text-base text-brand-gold flex items-center gap-2">
+              <Building2 className="w-4 h-4" /> State Boards & HS
+            </h3>
+            <ul className="space-y-2 text-xs text-text-secondary" role="list">
+              <li>
+                <Link href="/board/bihar-board" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • Bihar Board Objective (BSEB)
+                </Link>
+              </li>
+              <li>
+                <Link href="/board/up-board/class-10" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • UP Board Class 10 High School
+                </Link>
+              </li>
+              <li>
+                <Link href="/board/madhyamik" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • West Bengal Madhyamik (WBBSE)
+                </Link>
+              </li>
+              <li>
+                <Link href="/board/hp-board/class-11" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • HP Board Class 11 Chemistry & Physics
+                </Link>
+              </li>
+              <li>
+                <Link href="/board/hbse" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • HBSE Haryana Senior Secondary 12th
+                </Link>
+              </li>
+              <li>
+                <Link href="/board/odisha-board/class-10" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • BSE Odisha 10th High School
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/hs-papers" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Higher Secondary (HS) Model Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/board" className="hover:text-brand-gold transition-colors block py-0.5 text-brand-gold font-semibold">
+                  → View All State Board Portals
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3: Competitive Exams */}
+          <div className="space-y-3 p-5 rounded-2xl bg-bg-card border border-border-subtle">
+            <h3 className="font-heading font-bold text-base text-brand-gold flex items-center gap-2">
+              <Award className="w-4 h-4" /> Competitive Exams
+            </h3>
+            <ul className="space-y-2 text-xs text-text-secondary" role="list">
+              <li>
+                <Link href="/competitive-exams/upsc" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • UPSC Civil Services IAS Exam
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/ctet" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • CTET Paper 2 Solved Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/ktet" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • KTET Category 3 High School Teacher
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/waec" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • WAEC English & WASSCE Questions
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/polytechnic/english" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Polytechnic 1st Year English
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/iit-genius" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • IIT Genius Scholarship Test
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/bstc" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Rajasthan BSTC Pre D.El.Ed
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/mppsc" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • MPPSC State Service Prelims & CSAT
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/hindustan-olympiad" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Hindustan Olympiad Sample Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/jnv-class-9" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Navodaya JNV Class 9 Lateral Entry
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/police-bharti" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Police Bharti Constable Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/competitive-exams/dakshana" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Dakshana Selection Test (JDST/NDST)
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Quizzes, Literature & Universities */}
+          <div className="space-y-3 p-5 rounded-2xl bg-bg-card border border-border-subtle">
+            <h3 className="font-heading font-bold text-base text-brand-gold flex items-center gap-2">
+              <Brain className="w-4 h-4" /> Quizzes & Literature
+            </h3>
+            <ul className="space-y-2 text-xs text-text-secondary" role="list">
+              <li>
+                <Link href="/gk/hindi" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • सामान्य ज्ञान क्विज हिन्दी (10 MCQs)
+                </Link>
+              </li>
+              <li>
+                <Link href="/gk/english" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • General Knowledge Quiz English
+                </Link>
+              </li>
+              <li>
+                <Link href="/poems/unseen-poems-hindi" className="hover:text-brand-gold transition-colors block py-0.5 font-medium text-text-primary">
+                  • Hindi Unseen Poems (अपठित काव्यांश)
+                </Link>
+              </li>
+              <li>
+                <Link href="/chapter-questions/vibhu-kaka" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Vibhu Kaka Hindi Chapter Q&A
+                </Link>
+              </li>
+              <li>
+                <Link href="/chapter-questions/vinay-ke-pad" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Vinay Ke Pad (Tulsidas) Solutions
+                </Link>
+              </li>
+              <li>
+                <Link href="/chapter-questions/binda-hindi" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Binda Hindi Chapter Analysis
+                </Link>
+              </li>
+              <li>
+                <Link href="/chapter-questions/baat-athani-ki" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Baat Athani Ki Workbook Solutions
+                </Link>
+              </li>
+              <li>
+                <Link href="/chapter-questions/springtime-a-la-carte" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Springtime à la Carte Story Q&A
+                </Link>
+              </li>
+              <li>
+                <Link href="/university/tripura-university" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Tripura University Degree Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/university/thiruvalluvar-university" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Thiruvalluvar University Tamil Papers
+                </Link>
+              </li>
+              <li>
+                <Link href="/university/amu" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Aligarh Muslim University (AMU)
+                </Link>
+              </li>
+              <li>
+                <Link href="/university/lpu" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Lovely Professional University (LPU)
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 9. Honest Bookmark & Study Notice Section */}
       <section
         aria-label="Study repository update notice"
         className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14"
