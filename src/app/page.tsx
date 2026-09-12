@@ -123,8 +123,8 @@ export default function Home() {
       grade: "Class 8",
       count: papers.filter((p) => p.class === "8").length,
       sampleHref: "/question-papers/class-8/biology",
-      subjects: "Biology (PDF Ready), Maths, Science, Social",
-      highlight: "Model Papers with PDF",
+      subjects: "Biology & Social (PDF Ready), Maths, Science",
+      highlight: "Biology & Social Science PDFs",
     },
     {
       grade: "Class 9",

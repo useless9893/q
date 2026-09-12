@@ -190,6 +190,18 @@ export const PAPERS: Paper[] = [
         description:
           "Alternate full-length 80 marks biology question paper for Class 8 students. Ideal for mock tests, terminal preparation, and self-assessment.",
       },
+      {
+        title: "Class 8 Biology ICSE Question Paper (80 Marks)",
+        filename: "class-8-biology-icse-question-paper.pdf",
+        url: "/questions/class-8-biology-icse-question-paper.pdf",
+        size: "10.0 KB",
+        examType: "ICSE Board Pattern",
+        pattern: "ICSE Board Examination Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official ICSE board pattern Class 8 Biology question paper with 80 maximum marks. Includes objective, structural, and diagram-based questions.",
+      },
     ],
     relatedPaperIds: [
       "p4-class-8-maths",
@@ -440,6 +452,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 2076000,
     difficulty: 23,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 8 Social Science Question Paper 2018 SA1 (Government Model)",
+        filename: "class-8-social-science-question-paper-2018-sa1.pdf",
+        url: "/questions/class-8-social-science-question-paper-2018-sa1.pdf",
+        size: "8.4 KB",
+        examType: "SA1 (Summative Assessment 1)",
+        pattern: "State Board & Government Model",
+        marks: 80,
+        time: "2.5 Hours",
+        description:
+          "Official 8th class social science question paper 2018 SA1 covering History (Modern India), Geography (Resources & Agriculture), and Social & Political Life.",
+      },
+      {
+        title: "Class 8 Social Science Question Paper 2018 SA1 (DAV Model)",
+        filename: "class-8-social-science-question-paper-2018-sa1-dav-model.pdf",
+        url: "/questions/class-8-social-science-question-paper-2018-sa1-dav-model.pdf",
+        size: "9.0 KB",
+        examType: "SA1 Term Examination",
+        pattern: "DAV School Curriculum Model",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "DAV Board curriculum model paper for Class 8 Social Science SA1 exam with map work questions, source-based analysis, and comprehensive sectional answers.",
+      },
+    ],
     relatedPaperIds: [
       "p3-class-8-biology",
       "p4-class-8-maths",
