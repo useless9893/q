@@ -75,6 +75,7 @@ export async function generateMetadata({ params }: GKPageProps): Promise<Metadat
       languages: {
         en: `${SITE_CONFIG.url}/gk/english`,
         hi: `${SITE_CONFIG.url}/gk/hindi`,
+        "x-default": `${SITE_CONFIG.url}/gk`,
       },
     },
     openGraph: {

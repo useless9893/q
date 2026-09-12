@@ -68,7 +68,6 @@ export async function generateMetadata({ params }: PoemPageProps): Promise<Metad
     keywords: poem.keywords,
     alternates: {
       canonical: pageUrl,
-      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${poem.title} | QuestionBodh`,

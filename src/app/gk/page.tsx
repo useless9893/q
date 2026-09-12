@@ -13,6 +13,11 @@ export const metadata: Metadata = {
     "Practice top General Knowledge (GK) questions and interactive quizzes in English and Hindi. Covers Indian History, Geography, Science, Constitution, and Current Affairs.",
   alternates: {
     canonical: pageUrl,
+    languages: {
+      en: `${SITE_CONFIG.url}/gk/english`,
+      hi: `${SITE_CONFIG.url}/gk/hindi`,
+      "x-default": pageUrl,
+    },
   },
   openGraph: {
     title: "General Knowledge (GK) Questions & Online Quiz | QuestionBodh",

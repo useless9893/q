@@ -63,7 +63,6 @@ export async function generateMetadata({ params }: ChapterPageProps): Promise<Me
     keywords: chapter.keywords,
     alternates: {
       canonical: pageUrl,
-      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${chapter.chapterName} — Questions and Answers | QuestionBodh`,

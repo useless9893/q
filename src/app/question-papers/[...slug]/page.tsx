@@ -46,7 +46,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     keywords: paper.keywords,
     alternates: {
       canonical: pageUrl,
-      languages: isHindi ? { hi: pageUrl } : undefined,
     },
     openGraph: {
       title: `${paper.title} | QuestionBodh`,
