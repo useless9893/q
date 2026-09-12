@@ -164,6 +164,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 2850000,
     difficulty: 20,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 8 Science (Biology) Question Paper 2026-27 (Set 1 - 80 Marks)",
+        filename: "class-8-science-biology-question-paper.pdf",
+        url: "/questions/class-8-science-biology-question-paper.pdf",
+        size: "8.9 KB",
+        examType: "Annual / Summative Assessment",
+        pattern: "Standard 80 Marks Question Paper",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Comprehensive 8th class science and biology question paper with 80 maximum marks. Covers cell structure, microorganisms, reproduction in animals, and crop production.",
+      },
+      {
+        title: "Class 8 Science (Biology) Question Paper (Set 2 - 80 Marks)",
+        filename: "class-8-science-biology-question-paper-v2.pdf",
+        url: "/questions/class-8-science-biology-question-paper-v2.pdf",
+        size: "9.1 KB",
+        examType: "Annual / Model Examination (Version 2)",
+        pattern: "Alternate Model Paper Set 2",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Alternate full-length 80 marks biology question paper for Class 8 students. Ideal for mock tests, terminal preparation, and self-assessment.",
+      },
+    ],
     relatedPaperIds: [
       "p4-class-8-maths",
       "p10-class-8-social",
