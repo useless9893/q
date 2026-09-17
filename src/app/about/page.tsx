@@ -1,6 +1,7 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   BookOpen,
   CheckCircle2,
@@ -315,14 +316,12 @@ export default function AboutPage() {
               {/* Founder Avatar */}
               <div className="relative shrink-0">
                 <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-2 border-brand-gold/40 shadow-glow bg-brand-navy p-1">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <Image
                     src="/founder.webp"
                     alt="Mohd Aftab — Founder & Lead Academic Curator of QuestionBodh"
                     width={128}
                     height={128}
                     className="w-full h-full object-cover rounded-xl"
-                    loading="lazy"
                   />
                 </div>
                 <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-gold text-brand-navy border border-white/20 shadow-sm">

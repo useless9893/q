@@ -262,6 +262,7 @@ export default function Home() {
               width={60}
               height={60}
               priority
+              fetchPriority="high"
               sizes="(max-width: 640px) 48px, 60px"
               className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl shadow-xl border border-brand-gold/30 object-contain bg-brand-navy-light/90 p-2 ring-2 ring-brand-gold/15"
             />

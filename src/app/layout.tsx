@@ -97,6 +97,14 @@ export default function RootLayout({
       className={`${outfit.variable} ${inter.variable} scroll-smooth`}
     >
       <head>
+        {/* Preload critical LCP hero image */}
+        <link
+          rel="preload"
+          as="image"
+          href="/sociobodh-logo.webp"
+          type="image/webp"
+          fetchPriority="high"
+        />
         {/* Google tag (gtag.js) */}
         <Script
           strategy="afterInteractive"
