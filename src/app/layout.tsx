@@ -132,7 +132,7 @@ export default function RootLayout({
         {/* Google AdSense Auto Ads */}
         <Script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1221122895467043"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5797548449237897"
           crossOrigin="anonymous"
           strategy="lazyOnload"
         />
