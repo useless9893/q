@@ -98,6 +98,17 @@ export function Footer() {
           {/* Bottom Bar */}
           <div className="mt-8 lg:mt-12 pt-6 border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted">
             <p>© 2026 QuestionBodh. All rights reserved.</p>
+            <p>
+              Design and develop by{" "}
+              <a
+                href="https://www.cloudninjadev.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-ninja text-brand-gold hover:text-brand-gold-light hover:underline transition-colors tracking-wide"
+              >
+                Cloud ninja dev
+              </a>
+            </p>
             <p className="flex items-center gap-1">
               Made with <span className="text-error" aria-label="love">❤️</span> for students
             </p>
