@@ -169,7 +169,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 8 Science (Biology) Question Paper 2026-27 (Set 1 - 80 Marks)",
         filename: "class-8-science-biology-question-paper.pdf",
-        url: "/questions/class-8-science-biology-question-paper.pdf",
+        url: "/questions/8th/class-8-science-biology-question-paper.pdf",
         size: "8.9 KB",
         examType: "Annual / Summative Assessment",
         pattern: "Standard 80 Marks Question Paper",
@@ -181,7 +181,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 8 Science (Biology) Question Paper (Set 2 - 80 Marks)",
         filename: "class-8-science-biology-question-paper-v2.pdf",
-        url: "/questions/class-8-science-biology-question-paper-v2.pdf",
+        url: "/questions/8th/class-8-science-biology-question-paper-v2.pdf",
         size: "9.1 KB",
         examType: "Annual / Model Examination (Version 2)",
         pattern: "Alternate Model Paper Set 2",
@@ -193,7 +193,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 8 Biology ICSE Question Paper (80 Marks)",
         filename: "class-8-biology-icse-question-paper.pdf",
-        url: "/questions/class-8-biology-icse-question-paper.pdf",
+        url: "/questions/8th/class-8-biology-icse-question-paper.pdf",
         size: "10.0 KB",
         examType: "ICSE Board Pattern",
         pattern: "ICSE Board Examination Pattern",
@@ -399,7 +399,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 6 Science Annual Examination Question Paper 2026-27 (Government Model)",
         filename: "Class_6_Science_Question_Paper.pdf",
-        url: "/questions/Class_6_Science_Question_Paper.pdf",
+        url: "/questions/6th/Class_6_Science_Question_Paper.pdf",
         size: "21.6 KB",
         examType: "Annual Examination 2026-27",
         pattern: "Government Model / Latest Pattern",
@@ -410,7 +410,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 6 Science Annual Examination Question Paper (Old NCERT Pattern)",
         filename: "Class_6_Science_Question_Paper_old_ncert.pdf",
-        url: "/questions/Class_6_Science_Question_Paper_old_ncert.pdf",
+        url: "/questions/6th/Class_6_Science_Question_Paper_old_ncert.pdf",
         size: "20.0 KB",
         examType: "Annual Examination 2026-27",
         pattern: "Old NCERT Syllabus Pattern",
@@ -457,7 +457,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 8 Social Science Question Paper 2018 SA1 (Government Model)",
         filename: "class-8-social-science-question-paper-2018-sa1.pdf",
-        url: "/questions/class-8-social-science-question-paper-2018-sa1.pdf",
+        url: "/questions/8th/class-8-social-science-question-paper-2018-sa1.pdf",
         size: "8.4 KB",
         examType: "SA1 (Summative Assessment 1)",
         pattern: "State Board & Government Model",
@@ -469,7 +469,7 @@ export const PAPERS: Paper[] = [
       {
         title: "Class 8 Social Science Question Paper 2018 SA1 (DAV Model)",
         filename: "class-8-social-science-question-paper-2018-sa1-dav-model.pdf",
-        url: "/questions/class-8-social-science-question-paper-2018-sa1-dav-model.pdf",
+        url: "/questions/8th/class-8-social-science-question-paper-2018-sa1-dav-model.pdf",
         size: "9.0 KB",
         examType: "SA1 Term Examination",
         pattern: "DAV School Curriculum Model",
@@ -1064,8 +1064,24 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 381000,
     difficulty: 20,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Science Term-1 Question Paper 2026-27 (CBSE 086)",
+        filename: "Class_10_Science_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Science_Question_Paper_QuestionBodh.pdf",
+        size: "14.1 KB",
+        examType: "Term-1 Examination (2026-2027)",
+        pattern: "CBSE & State Board (80 Marks - Biology, Chemistry, Physics)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Science question paper (Subject Code 086). Includes 39 questions across Section A (Biology), Section B (Chemistry), and Section C (Physics).",
+      },
+    ],
     relatedPaperIds: [
       "p46-class-10-sa1",
+      "p56-class-10-maths",
       "p9-class-6-science",
       "p3-class-8-biology",
       "p4-class-8-maths",
@@ -1106,8 +1122,36 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 90000,
     difficulty: 18,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Mathematics Term-1 / SA1 Question Paper 2026-27",
+        filename: "Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
+        size: "13.2 KB",
+        examType: "Term-I / SA1 Examination",
+        pattern: "CBSE & State Board (80 Marks - 5 Sections)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Mathematics Term-1 examination paper with 38 questions across Sections A to E, including MCQs, Short Answers, Long Answers, and Case-Based questions.",
+      },
+      {
+        title: "Class 10 Science Term-1 / SA1 Question Paper 2026-27",
+        filename: "Class_10_Science_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Science_Question_Paper_QuestionBodh.pdf",
+        size: "14.1 KB",
+        examType: "Term-I / SA1 Examination",
+        pattern: "CBSE Code 086 (80 Marks - Bio, Chem, Phys)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Science Term-1 examination paper with 39 questions across Biology, Chemistry, and Physics.",
+      },
+    ],
     relatedPaperIds: [
       "p45-class-10-science",
+      "p56-class-10-maths",
       "p6-class-10-telugu",
       "p4-class-8-maths",
       "p3-class-8-biology",
@@ -1281,6 +1325,61 @@ export const PAPERS: Paper[] = [
       "p12-class-7-hindi",
       "p22-class-8-hindi",
       "p14-class-8-sanskrit",
+    ],
+  },
+
+  // =========================================================================
+  // P56: /question-papers/class-10/maths
+  // =========================================================================
+  {
+    id: "p56-class-10-maths",
+    slug: ["class-10", "maths"],
+    title: "10th Class Maths Question Paper (CBSE & State Board Important Questions)",
+    description:
+      "Download Class 10 Mathematics question papers and model test papers with solutions in PDF. Practice Algebra, Geometry, Trigonometry, and Statistics questions.",
+    class: "10",
+    subject: "Maths",
+    board: "CBSE / State Board",
+    years: ["2024", "2026", "2027"],
+    examTypes: ["Term 1", "Summative Assessment", "Annual Board Exam"],
+    language: "English",
+    primaryKeyword: "10th class maths question paper",
+    secondaryKeywords: [
+      "class 10 maths question paper",
+      "10th standard maths question paper",
+      "cbse class 10 maths model paper",
+      "class 10 maths term 1 question paper",
+    ],
+    keywords: [
+      "10th class maths question paper",
+      "class 10 maths question paper",
+      "10th standard maths question paper",
+      "cbse class 10 maths model paper",
+      "class 10 maths term 1 question paper",
+    ],
+    totalCombinedVolume: 240000,
+    difficulty: 22,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Mathematics Term-1 Question Paper 2026-27 (80 Marks)",
+        filename: "Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
+        size: "13.2 KB",
+        examType: "Term-1 Examination (2026-2027)",
+        pattern: "CBSE & State Board (80 Marks - Sections A to E)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Mathematics Term-1 question paper with 38 questions covering Real Numbers, Polynomials, Linear Equations, Quadratic Equations, Triangles, Coordinate Geometry, Trigonometry, and Statistics.",
+      },
+    ],
+    relatedPaperIds: [
+      "p45-class-10-science",
+      "p46-class-10-sa1",
+      "p4-class-8-maths",
+      "p18-class-9-maths",
     ],
   },
 ];

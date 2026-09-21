@@ -159,10 +159,11 @@ export default function Home() {
       sampleHref: "/question-papers/class-10/science",
       highlight: "Matric & Boards",
       subjectLinks: [
+        { name: "Science", href: "/question-papers/class-10/science" },
+        { name: "Maths", href: "/question-papers/class-10/maths" },
+        { name: "SA1 Papers", href: "/question-papers/class-10/sa1-papers" },
         { name: "Telugu", href: "/question-papers/class-10/telugu" },
         { name: "UP Board 10th", href: "/board/up-board/class-10" },
-        { name: "Bihar Board Matric", href: "/board/bihar-board" },
-        { name: "Madhyamik 10th", href: "/board/madhyamik" },
       ],
     },
     {
