@@ -113,6 +113,21 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 857000,
     difficulty: 11,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Bengali Model Question Paper (WBBSE)",
+        filename: "Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        size: "40 KB",
+        examType: "Summative Assessment / Model Evaluation",
+        pattern: "West Bengal Board (WBBSE)",
+        marks: 90,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official Class 9 Bengali First Language model question paper with comprehensive questions covering prose, poetry, grammar, and composition.",
+      },
+    ],
     relatedPaperIds: [
       "p11-class-9-english",
       "p18-class-9-maths",
@@ -305,6 +320,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 390000,
     difficulty: 17,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Telugu Summative Assessment I (SA-1) Question Paper",
+        filename: "Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        size: "64 KB",
+        examType: "Summative Assessment I (SA-1)",
+        pattern: "AP & TS SSC Board Pattern (100 Marks)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official Class 10 Telugu First Language SA-1 question paper with Part-A (Reading Comprehension, Poetry, Prose) and Part-B (Grammar and Vocabulary).",
+      },
+      {
+        title: "Class 10 Telugu Summative Assessment II (SA-2) Question Paper",
+        filename: "Class_10_Telugu_SA_II_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Telugu_SA_II_Question_Paper_QuestionBodh.pdf",
+        size: "65 KB",
+        examType: "Summative Assessment II (SA-2) / Pre-Public Examination",
+        pattern: "AP & TS SSC Board Pattern (100 Marks)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official Class 10 Telugu First Language SA-2 question paper covering complete SSC syllabus with essay questions, poetry appreciation, and objective grammar.",
+      },
+    ],
     relatedPaperIds: ["p7-fa-question-papers", "p14-thiruvalluvar-university", "p4-class-8-maths"],
   },
   {
@@ -1147,6 +1189,18 @@ export const PAPERS: Paper[] = [
         time: "3 Hours",
         description:
           "Official Class 10 Science Term-1 examination paper with 39 questions across Biology, Chemistry, and Physics.",
+      },
+      {
+        title: "Class 10 Telugu Summative Assessment I (SA-1) Question Paper",
+        filename: "Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        size: "64 KB",
+        examType: "Summative Assessment I (SA-1)",
+        pattern: "AP & TS SSC Board Pattern (100 Marks)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official Class 10 Telugu First Language SA-1 question paper with Part-A (Literature & Reading Comprehension) and Part-B (Objective & Grammar).",
       },
     ],
     relatedPaperIds: [
