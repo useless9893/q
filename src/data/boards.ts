@@ -150,7 +150,13 @@ export const BOARD_PAPERS: BoardPaper[] = [
           "Yes, UP Board Class 10 papers are provided in bilingual Hindi and English formats, reflecting the exact print layout issued by the Prayagraj headquarters.",
       },
     ],
-    relatedPaperIds: ["p26-bihar-board", "p38-odisha-board-class-10", "p37-madhyamik"],
+    relatedPaperIds: [
+      "p26-bihar-board",
+      "p38-odisha-board-class-10",
+      "p37-madhyamik",
+      "p57-class-10-hindi",
+      "p58-class-10-sanskrit",
+    ],
   },
 
   // =========================================================================

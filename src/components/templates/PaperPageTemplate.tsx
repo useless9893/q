@@ -61,7 +61,7 @@ function getPreparationTips(subject: string) {
     ];
   }
 
-  if (s.includes("poem") || s.includes("hindi") || s.includes("bengali") || s.includes("telugu") || s.includes("english")) {
+  if (s.includes("poem") || s.includes("hindi") || s.includes("bengali") || s.includes("telugu") || s.includes("english") || s.includes("sanskrit") || s.includes("urdu")) {
     return [
       "Read unseen comprehension passages and poems twice before looking at the questions to grasp the core theme.",
       "Highlight key keywords, poetic devices, metaphors, and tone in the text to answer reference-to-context questions.",

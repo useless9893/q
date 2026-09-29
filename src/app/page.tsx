@@ -44,7 +44,7 @@ function getPaperIcon(paper: Paper): IconComponent {
   if (combined.includes("math")) return Calculator;
   if (combined.includes("bio") || combined.includes("chem") || combined.includes("science")) return Microscope;
   if (combined.includes("social") || combined.includes("geography") || combined.includes("history")) return Globe;
-  if (combined.includes("poem") || combined.includes("hindi") || combined.includes("bengali") || combined.includes("english")) return BookOpen;
+  if (combined.includes("poem") || combined.includes("hindi") || combined.includes("bengali") || combined.includes("english") || combined.includes("sanskrit") || combined.includes("urdu") || combined.includes("telugu")) return BookOpen;
   return FileText;
 }
 
@@ -161,8 +161,11 @@ export default function Home() {
       subjectLinks: [
         { name: "Science", href: "/question-papers/class-10/science" },
         { name: "Maths", href: "/question-papers/class-10/maths" },
-        { name: "SA1 Papers", href: "/question-papers/class-10/sa1-papers" },
+        { name: "Hindi (A & B)", href: "/question-papers/class-10/hindi" },
+        { name: "Sanskrit", href: "/question-papers/class-10/sanskrit" },
+        { name: "Urdu", href: "/question-papers/class-10/urdu" },
         { name: "Telugu", href: "/question-papers/class-10/telugu" },
+        { name: "SA1 Papers", href: "/question-papers/class-10/sa1-papers" },
         { name: "UP Board 10th", href: "/board/up-board/class-10" },
       ],
     },
@@ -849,6 +852,21 @@ export default function Home() {
               <li>
                 <Link href="/question-papers/class-6/maths" className="hover:text-brand-gold transition-colors block py-0.5">
                   • Class 6 Maths & Social
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-10/hindi" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 10 Hindi Course A & B (PDF)
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-10/sanskrit" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 10 Sanskrit Core Paper (PDF)
+                </Link>
+              </li>
+              <li>
+                <Link href="/question-papers/class-10/urdu" className="hover:text-brand-gold transition-colors block py-0.5">
+                  • Class 10 Urdu Course A Paper (PDF)
                 </Link>
               </li>
               <li>

@@ -26,7 +26,7 @@ function getPaperIcon(paper: Paper): IconComponent {
   if (combined.includes("math")) return Calculator;
   if (combined.includes("bio") || combined.includes("chem") || combined.includes("science")) return Microscope;
   if (combined.includes("social") || combined.includes("geography") || combined.includes("history")) return Globe;
-  if (combined.includes("poem") || combined.includes("hindi") || combined.includes("bengali") || combined.includes("english")) return BookOpen;
+  if (combined.includes("poem") || combined.includes("hindi") || combined.includes("bengali") || combined.includes("english") || combined.includes("sanskrit") || combined.includes("urdu") || combined.includes("telugu")) return BookOpen;
   return FileText;
 }
 

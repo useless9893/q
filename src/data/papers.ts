@@ -79,6 +79,7 @@ export const PAPERS: Paper[] = [
       },
     ],
     relatedPaperIds: [
+      "p57-class-10-hindi",
       "p12-class-7-hindi",
       "p22-class-8-hindi",
       "p3-class-8-biology",
@@ -1124,6 +1125,7 @@ export const PAPERS: Paper[] = [
     relatedPaperIds: [
       "p46-class-10-sa1",
       "p56-class-10-maths",
+      "p57-class-10-hindi",
       "p9-class-6-science",
       "p3-class-8-biology",
       "p4-class-8-maths",
@@ -1202,10 +1204,61 @@ export const PAPERS: Paper[] = [
         description:
           "Official Class 10 Telugu First Language SA-1 question paper with Part-A (Literature & Reading Comprehension) and Part-B (Objective & Grammar).",
       },
+      {
+        title: "Class 10 Hindi Course A Model Question Paper (हिंदी पाठ्यक्रम 'अ')",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "79 KB",
+        examType: "Term-1 / Model Assessment",
+        pattern: "CBSE & State Board Course A (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Course A model question paper with unseen comprehension (अपठित गद्यांश व काव्यांश), grammar, and literature.",
+      },
+      {
+        title: "Class 10 Hindi Course B Model Question Paper (हिंदी पाठ्यक्रम 'ब')",
+        filename: "10th-Hindi-B-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-B-Model-Paper.pdf",
+        size: "101 KB",
+        examType: "Term-1 / Model Assessment",
+        pattern: "CBSE & State Board Course B (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Course B model question paper with reading comprehension, practical grammar, textbook questions, and composition.",
+      },
+      {
+        title: "Class 10 Sanskrit Core (केन्द्रिकम्) Model Question Paper",
+        filename: "10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        url: "/questions/10th/10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        size: "93 KB",
+        examType: "Term-1 / Model Assessment",
+        pattern: "CBSE Sanskrit Core Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Sanskrit Core (संस्कृतम् केन्द्रिकम्) model paper covering अपठित-अवबोधनम्, रचनात्मक-कार्यम्, अनुप्रयुक्त-व्याकरणम्, and पठित-अवबोधनम्.",
+      },
+      {
+        title: "Class 10 Urdu Course A Model Question Paper (اردو کورس 'اے')",
+        filename: "10th-Urdu-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Urdu-A-Model-Paper.pdf",
+        size: "559 KB",
+        examType: "Term-1 / Model Assessment",
+        pattern: "CBSE Urdu Course A Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Urdu Course A model question paper covering unseen comprehension passages, writing skills, grammar, and textbook literature.",
+      },
     ],
     relatedPaperIds: [
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p57-class-10-hindi",
+      "p58-class-10-sanskrit",
+      "p59-class-10-urdu",
       "p6-class-10-telugu",
       "p4-class-8-maths",
       "p3-class-8-biology",
@@ -1432,8 +1485,203 @@ export const PAPERS: Paper[] = [
     relatedPaperIds: [
       "p45-class-10-science",
       "p46-class-10-sa1",
+      "p57-class-10-hindi",
+      "p58-class-10-sanskrit",
+      "p59-class-10-urdu",
       "p4-class-8-maths",
       "p18-class-9-maths",
+    ],
+  },
+
+  // =========================================================================
+  // P57: /question-papers/class-10/hindi
+  // Primary Keyword: "10th class hindi question paper" (280K vol)
+  // =========================================================================
+  {
+    id: "p57-class-10-hindi",
+    slug: ["class-10", "hindi"],
+    fullPath: "/question-papers/class-10/hindi",
+    title: "10th Class Hindi Question Paper & Model Papers (Course A & Course B)",
+    description:
+      "Download Class 10 Hindi model question papers in PDF for Course A and Course B. Access official board practice papers with grammar, reading comprehension passages, literature questions, and solutions.",
+    class: "10",
+    subject: "Hindi",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Annual Board Exam", "Pre-Board", "Model Paper", "Term Assessment"],
+    language: "Hindi",
+    primaryKeyword: "10th class hindi question paper",
+    secondaryKeywords: [
+      "class 10 hindi model paper",
+      "10th hindi course a question paper",
+      "class 10 hindi course b question paper",
+      "cbse class 10 hindi sample paper",
+    ],
+    keywords: [
+      "10th class hindi question paper",
+      "class 10 hindi model paper",
+      "10th hindi course a question paper",
+      "class 10 hindi course b question paper",
+      "cbse class 10 hindi sample paper",
+      "class 10 hindi previous year question paper",
+      "10th hindi question paper 2026",
+    ],
+    totalCombinedVolume: 280000,
+    difficulty: 16,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Hindi Course A Model Question Paper (हिंदी पाठ्यक्रम 'अ')",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "79 KB",
+        examType: "Model Paper / Pre-Board Examination",
+        pattern: "CBSE & State Board Course A Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Course-A model question paper featuring reading comprehension (अपठित गद्यांश व काव्यांश), practical Hindi grammar (व्यावहारिक व्याकरण - रचना के आधार पर वाक्य भेद, वाच्य, पद परिचय, रस/अलंकार), textbook literature (क्षितिज व कृतिका), and creative writing (अनुच्छेद, पत्र, ई-मेल/संदेश लेखन).",
+      },
+      {
+        title: "Class 10 Hindi Course B Model Question Paper (हिंदी पाठ्यक्रम 'ब')",
+        filename: "10th-Hindi-B-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-B-Model-Paper.pdf",
+        size: "101 KB",
+        examType: "Model Paper / Pre-Board Examination",
+        pattern: "CBSE & State Board Course B Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Course-B model question paper with comprehensive sections covering unseen comprehension (अपठित गद्यांश), grammar (पदबंध, वाक्य रूपांतरण, समास, मुहावरे), literature (स्पर्श व संचयन), and formal composition (अनुच्छेद, पत्र लेखन, सूचना लेखन, विज्ञापन लेखन).",
+      },
+    ],
+    relatedPaperIds: [
+      "p45-class-10-science",
+      "p56-class-10-maths",
+      "p58-class-10-sanskrit",
+      "p59-class-10-urdu",
+      "p46-class-10-sa1",
+      "p1-unseen-poems-hindi",
+      "p22-class-8-hindi",
+    ],
+  },
+
+  // =========================================================================
+  // P58: /question-papers/class-10/sanskrit
+  // Primary Keyword: "10th class sanskrit question paper" (165K vol)
+  // =========================================================================
+  {
+    id: "p58-class-10-sanskrit",
+    slug: ["class-10", "sanskrit"],
+    fullPath: "/question-papers/class-10/sanskrit",
+    title: "10th Class Sanskrit Model Question Paper (Sanskrit Core / केन्द्रिकम्)",
+    description:
+      "Download Class 10 Sanskrit model question paper in PDF (आदर्श-प्रश्नपत्रम् संस्कृतम् केन्द्रिकम्). Access solved sample paper covering unseen passage, letter writing, चित्रवर्णन, grammar, and textbook literature.",
+    class: "10",
+    subject: "Sanskrit",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Annual Board Exam", "Pre-Board", "Model Paper"],
+    language: "Sanskrit & Hindi",
+    primaryKeyword: "10th class sanskrit question paper",
+    secondaryKeywords: [
+      "class 10 sanskrit model paper",
+      "sanskrit kendrikam class 10 paper",
+      "cbse class 10 sanskrit sample paper",
+      "10th sanskrit board paper",
+    ],
+    keywords: [
+      "10th class sanskrit question paper",
+      "class 10 sanskrit model paper",
+      "sanskrit kendrikam class 10 paper",
+      "cbse class 10 sanskrit sample paper",
+      "10th sanskrit board paper",
+      "class 10 sanskrit previous year paper",
+    ],
+    totalCombinedVolume: 165000,
+    difficulty: 15,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Sanskrit Core (केन्द्रिकम्) Model Question Paper",
+        filename: "10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        url: "/questions/10th/10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        size: "93 KB",
+        examType: "Model Paper / Pre-Board Examination",
+        pattern: "CBSE & State Board Sanskrit Core Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Sanskrit Core (संस्कृतम् केन्द्रिकम्) model paper (आदर्श-प्रश्नपत्रम्). Covers Khand-Ka (अपठित-अवबोधनम्), Khand-Kha (रचनात्मक-कार्यम्: पत्रलेखनम्, चित्रवर्णनम्, संस्कृतानुवादः), Khand-Ga (अनुप्रयुक्त-व्याकरणम्: सन्धि, समास, प्रत्यय, अव्यय, समय-लेखन), and Khand-Gha (पठित-अवबोधनम् - शेमुषी).",
+      },
+    ],
+    relatedPaperIds: [
+      "p57-class-10-hindi",
+      "p45-class-10-science",
+      "p56-class-10-maths",
+      "p46-class-10-sa1",
+      "p1-unseen-poems-hindi",
+    ],
+  },
+
+  // =========================================================================
+  // P59: /question-papers/class-10/urdu
+  // Primary Keyword: "10th class urdu question paper" (125K vol)
+  // =========================================================================
+  {
+    id: "p59-class-10-urdu",
+    slug: ["class-10", "urdu"],
+    fullPath: "/question-papers/class-10/urdu",
+    title: "10th Class Urdu Question Paper (Urdu Course A Model Paper)",
+    description:
+      "Download Class 10 Urdu Course A model question paper in PDF with complete marking pattern. Practice reading comprehension passages, grammar, poetry appreciation, and essay writing.",
+    class: "10",
+    subject: "Urdu",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Annual Board Exam", "Pre-Board", "Model Paper"],
+    language: "Urdu",
+    primaryKeyword: "10th class urdu question paper",
+    secondaryKeywords: [
+      "class 10 urdu model paper",
+      "urdu course a class 10 paper",
+      "cbse class 10 urdu question paper",
+      "10th urdu board paper pdf",
+    ],
+    keywords: [
+      "10th class urdu question paper",
+      "class 10 urdu model paper",
+      "urdu course a class 10 paper",
+      "cbse class 10 urdu question paper",
+      "10th urdu board paper pdf",
+      "class 10 urdu previous year paper",
+    ],
+    totalCombinedVolume: 125000,
+    difficulty: 14,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Urdu Course A Model Question Paper (اردو کورس 'اے')",
+        filename: "10th-Urdu-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Urdu-A-Model-Paper.pdf",
+        size: "559 KB",
+        examType: "Model Paper / Pre-Board Examination",
+        pattern: "CBSE & State Board Urdu Course A (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Urdu Course A (اردو کورس 'اے') model question paper. Covers unseen reading passages (غیر درسی اقتباسات و اشعار), writing skills & applied grammar (خطوط نویسی، مضمون، قواعد), and textbook literature questions (درسی کتاب - جان پہچان).",
+      },
+    ],
+    relatedPaperIds: [
+      "p57-class-10-hindi",
+      "p45-class-10-science",
+      "p56-class-10-maths",
+      "p46-class-10-sa1",
+      "p6-class-10-telugu",
     ],
   },
 ];
