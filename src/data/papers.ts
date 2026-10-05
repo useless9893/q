@@ -1110,6 +1110,18 @@ export const PAPERS: Paper[] = [
     hasPdf: true,
     downloads: [
       {
+        title: "CBSE Class 10 Science Sample Question Paper 2026-27 (Code 086)",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 086 (80 Marks - 39 Questions)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Science sample question paper (Code 086) with 39 questions across Sections A to E covering Biology, Chemistry, and Physics with MCQs, Assertion-Reason, Short Answer, Long Answer, and Case-Based questions.",
+      },
+      {
         title: "Class 10 Science Term-1 Question Paper 2026-27 (CBSE 086)",
         filename: "Class_10_Science_Question_Paper_QuestionBodh.pdf",
         url: "/questions/10th/Class_10_Science_Question_Paper_QuestionBodh.pdf",
@@ -1125,6 +1137,7 @@ export const PAPERS: Paper[] = [
     relatedPaperIds: [
       "p46-class-10-sa1",
       "p56-class-10-maths",
+      "p60-class-10-social",
       "p57-class-10-hindi",
       "p9-class-6-science",
       "p3-class-8-biology",
@@ -1168,6 +1181,78 @@ export const PAPERS: Paper[] = [
     content: null,
     hasPdf: true,
     downloads: [
+      {
+        title: "CBSE Class 10 Science Sample Question Paper 2026-27 (Code 086)",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 086 (80 Marks - 39 Questions)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Science sample question paper with 39 questions across Sections A to E (Biology, Chemistry, and Physics).",
+      },
+      {
+        title: "CBSE Class 10 Mathematics Standard Sample Question Paper 2026-27 (Code 041)",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 041 (80 Marks - Standard Pattern)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Mathematics Standard sample paper with 38 questions across Sections A through E.",
+      },
+      {
+        title: "CBSE Class 10 Mathematics Basic Sample Question Paper 2026-27 (Code 241)",
+        filename: "10th-MathsBasic-SQP.pdf",
+        url: "/questions/10th/10th-MathsBasic-SQP.pdf",
+        size: "1.1 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 241 (80 Marks - Basic Pattern)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Mathematics Basic sample question paper for foundational algebraic and numerical problem sets.",
+      },
+      {
+        title: "CBSE Class 10 Social Science Sample Question Paper 2026-27 (Code 087)",
+        filename: "10th-SocialScience-SQP.pdf",
+        url: "/questions/10th/10th-SocialScience-SQP.pdf",
+        size: "410 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 087 (80 Marks - 37 Questions)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Social Science sample paper covering History, Geography, Political Science, Economics, and Map Skill.",
+      },
+      {
+        title: "CBSE Class 10 Hindi Course A Sample Question Paper 2026-27 (Code 002)",
+        filename: "10th-HindiCourseA-SQP.pdf",
+        url: "/questions/10th/10th-HindiCourseA-SQP.pdf",
+        size: "460 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 002 (80 Marks - Course A)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Hindi Course-A sample paper covering reading comprehension, grammar, literature, and creative writing.",
+      },
+      {
+        title: "CBSE Class 10 Hindi Course B Sample Question Paper 2026-27 (Code 085)",
+        filename: "10th-HindiCourseB-SQP.pdf",
+        url: "/questions/10th/10th-HindiCourseB-SQP.pdf",
+        size: "564 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 085 (80 Marks - Course B)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Hindi Course-B sample paper covering unseen passages, practical grammar, literature, and composition.",
+      },
       {
         title: "Class 10 Mathematics Term-1 / SA1 Question Paper 2026-27",
         filename: "Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
@@ -1256,6 +1341,7 @@ export const PAPERS: Paper[] = [
     relatedPaperIds: [
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p60-class-10-social",
       "p57-class-10-hindi",
       "p58-class-10-sanskrit",
       "p59-class-10-urdu",
@@ -1470,6 +1556,30 @@ export const PAPERS: Paper[] = [
     hasPdf: true,
     downloads: [
       {
+        title: "CBSE Class 10 Mathematics Standard Sample Question Paper 2026-27 (Code 041)",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 041 (80 Marks - Standard Pattern)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Mathematics Standard sample paper with 38 questions across Sections A through E. Covers higher-order thinking, geometric proofs, trigonometric applications, and case-based quantitative assessment.",
+      },
+      {
+        title: "CBSE Class 10 Mathematics Basic Sample Question Paper 2026-27 (Code 241)",
+        filename: "10th-MathsBasic-SQP.pdf",
+        url: "/questions/10th/10th-MathsBasic-SQP.pdf",
+        size: "1.1 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 241 (80 Marks - Basic Pattern)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Mathematics Basic sample question paper designed for standard formula application, direct algebraic methods, and core foundational problem sets.",
+      },
+      {
         title: "Class 10 Mathematics Term-1 Question Paper 2026-27 (80 Marks)",
         filename: "Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
         url: "/questions/10th/Class_10_Mathematics_Question_Paper_QuestionBodh.pdf",
@@ -1484,6 +1594,7 @@ export const PAPERS: Paper[] = [
     ],
     relatedPaperIds: [
       "p45-class-10-science",
+      "p60-class-10-social",
       "p46-class-10-sa1",
       "p57-class-10-hindi",
       "p58-class-10-sanskrit",
@@ -1532,6 +1643,30 @@ export const PAPERS: Paper[] = [
     hasPdf: true,
     downloads: [
       {
+        title: "CBSE Class 10 Hindi Course A Sample Question Paper 2026-27 (Code 002)",
+        filename: "10th-HindiCourseA-SQP.pdf",
+        url: "/questions/10th/10th-HindiCourseA-SQP.pdf",
+        size: "460 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 002 (80 Marks - Course A)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Hindi Course-A sample paper covering खंड 'अ' (वस्तुपरक प्रश्न: अपठित गद्यांश, व्यावहारिक व्याकरण) एवं खंड 'ब' (वर्णनात्मक प्रश्न: पाठ्यपुस्तक क्षितिज भाग-2, कृतिका भाग-2, रचनात्मक लेखन).",
+      },
+      {
+        title: "CBSE Class 10 Hindi Course B Sample Question Paper 2026-27 (Code 085)",
+        filename: "10th-HindiCourseB-SQP.pdf",
+        url: "/questions/10th/10th-HindiCourseB-SQP.pdf",
+        size: "564 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 085 (80 Marks - Course B)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Hindi Course-B sample paper covering खंड 'अ' (अपठित बोध, व्यावहारिक व्याकरण - पदबंध, रचना के आधार पर वाक्य रूपांतरण, समास, मुहावरे) एवं खंड 'ब' (स्पर्श भाग-2, संचयन भाग-2, पत्र/विज्ञापन/सूचना लेखन).",
+      },
+      {
         title: "Class 10 Hindi Course A Model Question Paper (हिंदी पाठ्यक्रम 'अ')",
         filename: "10th-Hindi-A-Model-Paper.pdf",
         url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
@@ -1559,6 +1694,7 @@ export const PAPERS: Paper[] = [
     relatedPaperIds: [
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p60-class-10-social",
       "p58-class-10-sanskrit",
       "p59-class-10-urdu",
       "p46-class-10-sa1",
@@ -1621,6 +1757,7 @@ export const PAPERS: Paper[] = [
       "p57-class-10-hindi",
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p60-class-10-social",
       "p46-class-10-sa1",
       "p1-unseen-poems-hindi",
     ],
@@ -1680,8 +1817,72 @@ export const PAPERS: Paper[] = [
       "p57-class-10-hindi",
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p60-class-10-social",
       "p46-class-10-sa1",
       "p6-class-10-telugu",
+    ],
+  },
+
+  // =========================================================================
+  // P60: /question-papers/class-10/social
+  // Primary Keyword: "10th class social science question paper" (310K vol)
+  // =========================================================================
+  {
+    id: "p60-class-10-social",
+    slug: ["class-10", "social"],
+    fullPath: "/question-papers/class-10/social",
+    title: "10th Class Social Science Question Paper & CBSE Sample Paper (SST)",
+    description:
+      "Download CBSE Class 10 Social Science (SST) sample question paper 2026-27 in PDF. Practice History, Geography, Political Science, Economics questions, and map skills with official marking scheme.",
+    class: "10",
+    subject: "Social Science (SST)",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Annual Board Exam", "Pre-Board", "Sample Question Paper (SQP)", "Mid-Term"],
+    language: "English & Hindi",
+    primaryKeyword: "10th class social science question paper",
+    secondaryKeywords: [
+      "class 10 sst question paper",
+      "cbse class 10 social science sample paper 2026",
+      "10th standard social science question paper",
+      "class 10 social science board paper",
+      "sst model paper class 10",
+    ],
+    keywords: [
+      "10th class social science question paper",
+      "class 10 sst question paper",
+      "cbse class 10 social science sample paper 2026",
+      "10th standard social science question paper",
+      "class 10 social science board paper",
+      "sst model paper class 10",
+      "class 10 social science important questions with answers",
+    ],
+    totalCombinedVolume: 310000,
+    difficulty: 19,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "CBSE Class 10 Social Science Sample Question Paper 2026-27 (Code 087)",
+        filename: "10th-SocialScience-SQP.pdf",
+        url: "/questions/10th/10th-SocialScience-SQP.pdf",
+        size: "410 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 087 (80 Marks - 37 Questions)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Social Science sample question paper (Subject Code 087) comprising 37 compulsory questions divided into 6 sections (Section A to F) covering History (India and the Contemporary World II), Geography (Contemporary India II), Political Science (Democratic Politics II), Economics (Understanding Economic Development), and Map Skills.",
+      },
+    ],
+    relatedPaperIds: [
+      "p45-class-10-science",
+      "p56-class-10-maths",
+      "p57-class-10-hindi",
+      "p46-class-10-sa1",
+      "p52-class-9-social",
+      "p10-class-8-social",
+      "p17-class-6-social",
     ],
   },
 ];
