@@ -58,14 +58,14 @@ export async function generateMetadata({ params }: ChapterPageProps): Promise<Me
   const isHindi = chapter.language.toLowerCase() === "hindi";
 
   return {
-    title: `${chapter.chapterName} — Questions and Answers | Summary & Solutions`,
+    title: `${chapter.chapterName} Question Answers & Solutions | Summary`,
     description: chapter.description,
     keywords: chapter.keywords,
     alternates: {
       canonical: pageUrl,
     },
     openGraph: {
-      title: `${chapter.chapterName} — Questions and Answers | QuestionBodh`,
+      title: `${chapter.chapterName} Question Answers & Solutions | QuestionBodh`,
       description: chapter.description,
       url: pageUrl,
       siteName: SITE_CONFIG.name,
@@ -74,7 +74,7 @@ export async function generateMetadata({ params }: ChapterPageProps): Promise<Me
     },
     twitter: {
       card: "summary_large_image",
-      title: `${chapter.chapterName} — Questions and Answers | QuestionBodh`,
+      title: `${chapter.chapterName} Question Answers & Solutions | QuestionBodh`,
       description: chapter.description,
     },
     other: isHindi
@@ -218,7 +218,7 @@ export default async function ChapterDetailPage({ params }: ChapterPageProps) {
             </div>
 
             <h1 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
-              {chapter.chapterName} — Questions and Answers
+              {chapter.chapterName} Question Answers & Solutions
             </h1>
 
             <p className="text-text-secondary text-sm sm:text-base max-w-3xl leading-relaxed">
