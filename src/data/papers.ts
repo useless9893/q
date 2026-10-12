@@ -568,9 +568,26 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 3260000,
     difficulty: 23,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 English Half Yearly Examination Question Paper",
+        filename: "half yearly exam english class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20english%20class%209.pdf",
+        size: "4.3 MB",
+        examType: "Half Yearly Examination / Mid-Term Assessment",
+        pattern: "CBSE & State Board (80 Marks - Reading, Writing, Grammar, Literature)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 English Half Yearly examination paper covering Section A (Reading Skills & Comprehension), Section B (Writing Skills & Grammar), and Section C (Language through Literature - Beehive & Moments).",
+      },
+    ],
     relatedPaperIds: [
       "p2-class-9-bengali",
       "p18-class-9-maths",
+      "p52-class-9-social",
+      "p64-class-9-half-yearly",
       "p4-class-8-maths",
       "p20-class-6-english",
     ],
@@ -827,11 +844,28 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 611000,
     difficulty: 22,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Mathematics Half Yearly Examination Question Paper",
+        filename: "half yearly exam maths class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20maths%20class%209.pdf",
+        size: "2.2 MB",
+        examType: "Half Yearly Examination / Mid-Term Assessment",
+        pattern: "CBSE & State Board (80 Marks - 5 Sections)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Mathematics Half Yearly examination question paper with complete question set covering Number Systems, Polynomials, Coordinate Geometry, Lines and Angles, and Triangles.",
+      },
+    ],
     relatedPaperIds: [
       "p11-class-9-english",
+      "p52-class-9-social",
+      "p62-class-9-it",
+      "p64-class-9-half-yearly",
       "p2-class-9-bengali",
       "p4-class-8-maths",
-      "p16-class-6-maths",
     ],
   },
   {
@@ -1133,6 +1167,18 @@ export const PAPERS: Paper[] = [
         description:
           "Official Class 10 Science question paper (Subject Code 086). Includes 39 questions across Section A (Biology), Section B (Chemistry), and Section C (Physics).",
       },
+      {
+        title: "Class 10 Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam science class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20science%20class%2010.pdf",
+        size: "5.3 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - Science)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Science Half Yearly examination question paper covering Physics (Light, Electricity), Chemistry (Chemical Reactions, Acids Bases Salts, Metals), and Biology (Life Processes, Control and Coordination).",
+      },
     ],
     relatedPaperIds: [
       "p46-class-10-sa1",
@@ -1337,11 +1383,133 @@ export const PAPERS: Paper[] = [
         description:
           "Official Class 10 Urdu Course A model question paper covering unseen comprehension passages, writing skills, grammar, and textbook literature.",
       },
+      {
+        title: "CBSE Class 10 English Language and Literature Sample Question Paper 2026-27 (Code 184)",
+        filename: "10th-EnglishL-SQP.pdf",
+        url: "/questions/10th/10th-EnglishL-SQP.pdf",
+        size: "358 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 184 (80 Marks - Reading, Writing, Literature)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 English Language and Literature sample question paper covering Section A (Reading Skills), Section B (Grammar & Creative Writing Skills), and Section C (Literature).",
+      },
+      {
+        title: "CBSE Class 10 English Communicative Sample Question Paper 2026-27 (Code 101)",
+        filename: "10th-EnglishComm-SQP.pdf",
+        url: "/questions/10th/10th-EnglishComm-SQP.pdf",
+        size: "254 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 101 (80 Marks - Communicative)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 English Communicative sample question paper with comprehensive reading, writing, and grammar exercises.",
+      },
+      {
+        title: "CBSE Class 10 Urdu Course A Sample Question Paper 2026-27 (Code 003)",
+        filename: "10th-UrduA-SQP.pdf",
+        url: "/questions/10th/10th-UrduA-SQP.pdf",
+        size: "3.5 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 003 (80 Marks - Urdu Course A)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Urdu Course A (اردو کورس 'اے') sample question paper featuring comprehension passages, poetry, grammar, and prose literature.",
+      },
+      {
+        title: "CBSE Class 10 Urdu Course B Sample Question Paper 2026-27 (Code 303)",
+        filename: "10th-UrduB-SQP.pdf",
+        url: "/questions/10th/10th-UrduB-SQP.pdf",
+        size: "5.0 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 303 (80 Marks - Urdu Course B)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Urdu Course B (اردو کورس 'بی') sample question paper covering reading comprehension, essay writing, grammar, and textbook literature.",
+      },
+      {
+        title: "Class 10 Mathematics Half Yearly Examination Question Paper",
+        filename: "half yearly exam maths class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20maths%20class%2010.pdf",
+        size: "3.4 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Mathematics Half Yearly examination question paper covering Real Numbers, Polynomials, Linear Equations, Quadratic Equations, Triangles, and Trigonometry.",
+      },
+      {
+        title: "Class 10 Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam science class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20science%20class%2010.pdf",
+        size: "5.3 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Science Half Yearly examination question paper covering Physics, Chemistry, and Biology.",
+      },
+      {
+        title: "Class 10 English Half Yearly Examination Question Paper",
+        filename: "half yearly exam english class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20english%20class%2010.pdf",
+        size: "4.0 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 English Half Yearly examination question paper covering Reading, Writing, Grammar, and Literature.",
+      },
+      {
+        title: "Class 10 Hindi Half Yearly Examination Question Paper",
+        filename: "half yearly exam hindi class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20hindi%20class%2010.pdf",
+        size: "3.4 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Half Yearly examination question paper covering अपठित बोध, व्यावहारिक व्याकरण, पाठ्यपुस्तक प्रश्न, एवं रचनात्मक लेखन।",
+      },
+      {
+        title: "Class 10 Social Studies (SST) Half Yearly Examination Question Paper",
+        filename: "half yearly exam social studies class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20social%20studies%20class%2010.pdf",
+        size: "3.5 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Social Studies (SST) Half Yearly examination question paper covering History, Geography, Political Science, and Economics.",
+      },
+      {
+        title: "Class 10 Artificial Intelligence (AI 417) Half Yearly Examination Question Paper",
+        filename: "half yearly exam artificial intelligence class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20artificial%20intelligence%20class%2010.pdf",
+        size: "2.1 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE Skill Subject Code 417 (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 10 Artificial Intelligence (AI) Half Yearly examination question paper covering Employability Skills and AI Project Cycle, Python, and Computer Vision.",
+      },
     ],
     relatedPaperIds: [
       "p45-class-10-science",
       "p56-class-10-maths",
       "p60-class-10-social",
+      "p61-class-10-english",
+      "p65-class-10-ai",
       "p57-class-10-hindi",
       "p58-class-10-sanskrit",
       "p59-class-10-urdu",
@@ -1428,11 +1596,27 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 246000,
     difficulty: 19,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Social Science (SST) Half Yearly Examination Question Paper",
+        filename: "half yearly exam social science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20social%20science%20class%209.pdf",
+        size: "3.1 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - History, Geography, Civics, Economics)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Social Science (SST) Half Yearly examination question paper covering History (French Revolution, Socialism in Europe), Geography (India Size and Location, Physical Features), Civics (What is Democracy, Constitutional Design), and Economics (Story of Village Palampur, People as Resource).",
+      },
+    ],
     relatedPaperIds: [
+      "p18-class-9-maths",
+      "p64-class-9-half-yearly",
+      "p62-class-9-it",
       "p11-class-9-english",
-      "p16-class-6-social",
-      "p19-class-7-all-subjects",
-      "p2-class-9-bengali",
+      "p60-class-10-social",
     ],
   },
 
@@ -1591,6 +1775,18 @@ export const PAPERS: Paper[] = [
         description:
           "Official Class 10 Mathematics Term-1 question paper with 38 questions covering Real Numbers, Polynomials, Linear Equations, Quadratic Equations, Triangles, Coordinate Geometry, Trigonometry, and Statistics.",
       },
+      {
+        title: "Class 10 Mathematics Half Yearly Examination Question Paper",
+        filename: "half yearly exam maths class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20maths%20class%2010.pdf",
+        size: "3.4 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Mathematics Half Yearly examination question paper covering Real Numbers, Polynomials, Pair of Linear Equations, Quadratic Equations, Arithmetic Progressions, Triangles, and Coordinate Geometry.",
+      },
     ],
     relatedPaperIds: [
       "p45-class-10-science",
@@ -1689,6 +1885,18 @@ export const PAPERS: Paper[] = [
         time: "3 Hours",
         description:
           "Official Class 10 Hindi Course-B model question paper with comprehensive sections covering unseen comprehension (अपठित गद्यांश), grammar (पदबंध, वाक्य रूपांतरण, समास, मुहावरे), literature (स्पर्श व संचयन), and formal composition (अनुच्छेद, पत्र लेखन, सूचना लेखन, विज्ञापन लेखन).",
+      },
+      {
+        title: "Class 10 Hindi Half Yearly Examination Question Paper",
+        filename: "half yearly exam hindi class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20hindi%20class%2010.pdf",
+        size: "3.4 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Hindi Half Yearly examination paper covering अपठित गद्यांश व काव्यांश, व्यावहारिक व्याकरण, पाठ्यपुस्तक गद्य एवं पद्य खंड, तथा रचनात्मक लेखन।",
       },
     ],
     relatedPaperIds: [
@@ -1812,12 +2020,37 @@ export const PAPERS: Paper[] = [
         description:
           "Official Class 10 Urdu Course A (اردو کورس 'اے') model question paper. Covers unseen reading passages (غیر درسی اقتباسات و اشعار), writing skills & applied grammar (خطوط نویسی، مضمون، قواعد), and textbook literature questions (درسی کتاب - جان پہچان).",
       },
+      {
+        title: "CBSE Class 10 Urdu Course A Sample Question Paper 2026-27 (Code 003)",
+        filename: "10th-UrduA-SQP.pdf",
+        url: "/questions/10th/10th-UrduA-SQP.pdf",
+        size: "3.5 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 003 (80 Marks - Urdu Course A)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Urdu Course A (اردو کورس 'اے') sample question paper featuring comprehension passages, poetry, grammar, and prose literature.",
+      },
+      {
+        title: "CBSE Class 10 Urdu Course B Sample Question Paper 2026-27 (Code 303)",
+        filename: "10th-UrduB-SQP.pdf",
+        url: "/questions/10th/10th-UrduB-SQP.pdf",
+        size: "5.0 MB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 303 (80 Marks - Urdu Course B)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 Urdu Course B (اردو کورس 'بی') sample question paper covering reading comprehension, essay writing, grammar, and textbook literature.",
+      },
     ],
     relatedPaperIds: [
       "p57-class-10-hindi",
       "p45-class-10-science",
       "p56-class-10-maths",
       "p60-class-10-social",
+      "p61-class-10-english",
       "p46-class-10-sa1",
       "p6-class-10-telugu",
     ],
@@ -1874,15 +2107,463 @@ export const PAPERS: Paper[] = [
         description:
           "Official CBSE Class 10 Social Science sample question paper (Subject Code 087) comprising 37 compulsory questions divided into 6 sections (Section A to F) covering History (India and the Contemporary World II), Geography (Contemporary India II), Political Science (Democratic Politics II), Economics (Understanding Economic Development), and Map Skills.",
       },
+      {
+        title: "Class 10 Social Studies (SST) Half Yearly Examination Question Paper",
+        filename: "half yearly exam social studies class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20social%20studies%20class%2010.pdf",
+        size: "3.5 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - History, Geography, Civics, Economics)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 Social Studies (SST) Half Yearly examination question paper covering History (Rise of Nationalism in Europe, Nationalism in India), Geography (Resources and Development, Forest & Wildlife, Water Resources), Political Science (Power Sharing, Federalism), and Economics (Development, Sectors of the Indian Economy).",
+      },
     ],
     relatedPaperIds: [
       "p45-class-10-science",
       "p56-class-10-maths",
+      "p61-class-10-english",
       "p57-class-10-hindi",
       "p46-class-10-sa1",
       "p52-class-9-social",
       "p10-class-8-social",
       "p17-class-6-social",
+    ],
+  },
+
+  // =========================================================================
+  // P61: /question-papers/class-10/english
+  // Primary Keyword: "10th class english question paper" (285K vol)
+  // =========================================================================
+  {
+    id: "p61-class-10-english",
+    slug: ["class-10", "english"],
+    fullPath: "/question-papers/class-10/english",
+    title: "10th Class English Question Paper & CBSE Sample Papers (Language & Communicative)",
+    description:
+      "Download Class 10 English question paper and official CBSE sample papers with solutions. Access English Language & Literature (Code 184) and English Communicative (Code 101) PDFs.",
+    class: "10",
+    subject: "English",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Annual Board Exam", "Pre-Board", "Sample Question Paper (SQP)"],
+    language: "English",
+    primaryKeyword: "10th class english question paper",
+    secondaryKeywords: [
+      "cbse class 10 english sample paper",
+      "class 10 english communicative question paper",
+      "class 10 english language and literature question paper",
+      "10th english board paper pdf",
+    ],
+    keywords: [
+      "10th class english question paper",
+      "cbse class 10 english sample paper",
+      "class 10 english communicative question paper",
+      "class 10 english language and literature question paper",
+      "10th english board paper pdf",
+      "class 10 english model question paper",
+    ],
+    totalCombinedVolume: 285000,
+    difficulty: 16,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "CBSE Class 10 English Language and Literature Sample Question Paper 2026-27 (Code 184)",
+        filename: "10th-EnglishL-SQP.pdf",
+        url: "/questions/10th/10th-EnglishL-SQP.pdf",
+        size: "358 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 184 (80 Marks - Reading, Writing, Literature)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 English Language and Literature sample question paper covering Section A (Reading Skills), Section B (Grammar & Creative Writing Skills), and Section C (Literature).",
+      },
+      {
+        title: "CBSE Class 10 English Communicative Sample Question Paper 2026-27 (Code 101)",
+        filename: "10th-EnglishComm-SQP.pdf",
+        url: "/questions/10th/10th-EnglishComm-SQP.pdf",
+        size: "254 KB",
+        examType: "Official CBSE Sample Question Paper (SQP 2026-27)",
+        pattern: "CBSE Subject Code 101 (80 Marks - Communicative)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official CBSE Class 10 English Communicative sample question paper with comprehensive reading, writing, and grammar exercises.",
+      },
+      {
+        title: "Class 10 English Half Yearly Examination Question Paper",
+        filename: "half yearly exam english class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20english%20class%2010.pdf",
+        size: "4.0 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 10 English Half Yearly examination paper covering unseen reading comprehension, analytical paragraph writing, formal letters, integrated grammar, and First Flight & Footprints without Feet literature questions.",
+      },
+    ],
+    relatedPaperIds: [
+      "p46-class-10-sa1",
+      "p56-class-10-maths",
+      "p45-class-10-science",
+      "p60-class-10-social",
+      "p57-class-10-hindi",
+      "p11-class-9-english",
+    ],
+  },
+
+  // =========================================================================
+  // P62: /question-papers/class-9/it
+  // Primary Keyword: "class 9 it question paper half yearly" (185K vol)
+  // =========================================================================
+  {
+    id: "p62-class-9-it",
+    slug: ["class-9", "it"],
+    fullPath: "/question-papers/class-9/it",
+    title: "Class 9 Information Technology (IT 402) Question Paper (Half Yearly Exam)",
+    description:
+      "Download Class 9 Information Technology (IT Code 402) half yearly examination question paper in PDF. Access Employability Skills and Subject Specific Skills questions.",
+    class: "9",
+    subject: "Information Technology (IT)",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Half Yearly", "Mid-Term", "Periodic Test"],
+    language: "English",
+    primaryKeyword: "class 9 it question paper half yearly",
+    secondaryKeywords: [
+      "class 9 it 402 question paper",
+      "class 9 information technology half yearly paper",
+      "it question paper class 9 with solutions",
+      "cbse class 9 it model paper",
+    ],
+    keywords: [
+      "class 9 it question paper half yearly",
+      "class 9 it 402 question paper",
+      "class 9 information technology half yearly paper",
+      "it question paper class 9 with solutions",
+      "cbse class 9 it model paper",
+    ],
+    totalCombinedVolume: 185000,
+    difficulty: 14,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Information Technology (IT Code 402) Half Yearly Question Paper",
+        filename: "half yearly exam IT class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20IT%20class%209.pdf",
+        size: "1.6 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE Skill Subject Code 402 (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 9 Information Technology (IT) Half Yearly examination question paper covering Part A (Employability Skills: Communication, Self-Management, ICT Skills) and Part B (Subject Specific Skills: Digital Documentation, Electronic Spreadsheet).",
+      },
+    ],
+    relatedPaperIds: [
+      "p18-class-9-maths",
+      "p11-class-9-english",
+      "p52-class-9-social",
+      "p63-class-9-value-education",
+      "p64-class-9-half-yearly",
+    ],
+  },
+
+  // =========================================================================
+  // P63: /question-papers/class-9/value-education
+  // Primary Keyword: "class 9 value education question paper" (92K vol)
+  // =========================================================================
+  {
+    id: "p63-class-9-value-education",
+    slug: ["class-9", "value-education"],
+    fullPath: "/question-papers/class-9/value-education",
+    title: "Class 9 Value Education Question Paper (Moral Science Half Yearly Exam)",
+    description:
+      "Download Class 9 Value Education and Moral Science half yearly question paper in PDF. Access ethical scenarios, moral reasoning, and personality development test questions.",
+    class: "9",
+    subject: "Value Education",
+    board: "School / CBSE",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Half Yearly", "Terminal Assessment", "Mid-Term"],
+    language: "English",
+    primaryKeyword: "class 9 value education question paper",
+    secondaryKeywords: [
+      "class 9 moral science question paper",
+      "value education half yearly question paper class 9",
+      "class 9 value education question paper with answers",
+      "moral science exam paper for class 9",
+    ],
+    keywords: [
+      "class 9 value education question paper",
+      "class 9 moral science question paper",
+      "value education half yearly question paper class 9",
+      "class 9 value education question paper with answers",
+      "moral science exam paper for class 9",
+    ],
+    totalCombinedVolume: 92000,
+    difficulty: 10,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Value Education / Moral Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam value education class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20value%20education%20class%209.pdf",
+        size: "616 KB",
+        examType: "Half Yearly / Terminal Examination",
+        pattern: "School Terminal Assessment (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 9 Value Education (Moral Science) examination paper featuring case scenarios, reflective moral questions, ethics, and character-building assessments.",
+      },
+    ],
+    relatedPaperIds: [
+      "p18-class-9-maths",
+      "p62-class-9-it",
+      "p11-class-9-english",
+      "p52-class-9-social",
+      "p64-class-9-half-yearly",
+    ],
+  },
+
+  // =========================================================================
+  // P64: /question-papers/class-9/half-yearly
+  // Primary Keyword: "class 9 half yearly question paper" (310K vol)
+  // =========================================================================
+  {
+    id: "p64-class-9-half-yearly",
+    slug: ["class-9", "half-yearly"],
+    fullPath: "/question-papers/class-9/half-yearly",
+    title: "Class 9 Half Yearly Question Papers (Maths, IT, Value Education & SST)",
+    description:
+      "Download Class 9 Half Yearly examination question papers in PDF. Access Mathematics, Information Technology (IT 402), Value Education, and Social Science mid-term test papers with solutions.",
+    class: "9",
+    subject: "All Subjects (Half Yearly)",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Half Yearly", "Mid-Term", "Periodic Assessment"],
+    language: "English",
+    primaryKeyword: "class 9 half yearly question paper",
+    secondaryKeywords: [
+      "class 9 half yearly exam paper pdf",
+      "9th class half yearly question paper 2024",
+      "class 9 half yearly question paper with answers",
+      "cbse class 9 mid term question paper",
+    ],
+    keywords: [
+      "class 9 half yearly question paper",
+      "class 9 half yearly exam paper pdf",
+      "9th class half yearly question paper 2024",
+      "class 9 half yearly question paper with answers",
+      "cbse class 9 mid term question paper",
+    ],
+    totalCombinedVolume: 310000,
+    difficulty: 17,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Mathematics Half Yearly Examination Question Paper",
+        filename: "half yearly exam maths class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20maths%20class%209.pdf",
+        size: "2.2 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - 5 Sections)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Mathematics Half Yearly examination question paper covering Number Systems, Polynomials, Coordinate Geometry, Lines and Angles, and Triangles.",
+      },
+      {
+        title: "Class 9 Information Technology (IT Code 402) Half Yearly Question Paper",
+        filename: "half yearly exam IT class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20IT%20class%209.pdf",
+        size: "1.6 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE Skill Subject Code 402 (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 9 Information Technology (IT 402) Half Yearly paper covering Employability Skills and Subject Specific Skills.",
+      },
+      {
+        title: "Class 9 Value Education / Moral Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam value education class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20value%20education%20class%209.pdf",
+        size: "616 KB",
+        examType: "Half Yearly / Terminal Examination",
+        pattern: "School Terminal Assessment (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 9 Value Education examination paper featuring case scenarios, reflective moral questions, ethics, and character assessment.",
+      },
+      {
+        title: "Class 9 Social Science (SST) Half Yearly Examination Question Paper",
+        filename: "half yearly exam social science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20social%20science%20class%209.pdf",
+        size: "3.1 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - History, Geography, Civics, Economics)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Social Science (SST) Half Yearly examination question paper covering History, Geography, Civics, and Economics.",
+      },
+      {
+        title: "Class 9 English Half Yearly Examination Question Paper",
+        filename: "half yearly exam english class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20english%20class%209.pdf",
+        size: "4.3 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - Reading, Writing, Grammar, Literature)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 English Half Yearly examination paper covering Reading comprehension, writing skills, grammar, and literature (Beehive & Moments).",
+      },
+      {
+        title: "Class 9 Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20science%20class%209.pdf",
+        size: "3.9 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - Physics, Chemistry, Biology)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Science Half Yearly examination question paper covering Matter in Our Surroundings, Is Matter Around Us Pure, The Fundamental Unit of Life, Tissues, Motion, and Force & Laws of Motion.",
+      },
+    ],
+    relatedPaperIds: [
+      "p18-class-9-maths",
+      "p66-class-9-science",
+      "p62-class-9-it",
+      "p63-class-9-value-education",
+      "p52-class-9-social",
+      "p11-class-9-english",
+    ],
+  },
+
+  // =========================================================================
+  // P65: /question-papers/class-10/ai
+  // Primary Keyword: "class 10 ai question paper half yearly" (140K vol)
+  // =========================================================================
+  {
+    id: "p65-class-10-ai",
+    slug: ["class-10", "ai"],
+    fullPath: "/question-papers/class-10/ai",
+    title: "Class 10 Artificial Intelligence (AI 417) Question Paper (Half Yearly & CBSE SQP)",
+    description:
+      "Download Class 10 Artificial Intelligence (AI Code 417) half yearly and board sample question papers in PDF. Access Employability Skills and AI Domain question sets.",
+    class: "10",
+    subject: "Artificial Intelligence (AI)",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Half Yearly", "Mid-Term", "CBSE Board Exam"],
+    language: "English",
+    primaryKeyword: "class 10 ai question paper half yearly",
+    secondaryKeywords: [
+      "class 10 artificial intelligence question paper",
+      "class 10 ai code 417 sample paper",
+      "cbse class 10 ai half yearly paper",
+      "ai question paper class 10 with solutions",
+    ],
+    keywords: [
+      "class 10 ai question paper half yearly",
+      "class 10 artificial intelligence question paper",
+      "class 10 ai code 417 sample paper",
+      "cbse class 10 ai half yearly paper",
+      "ai question paper class 10 with solutions",
+    ],
+    totalCombinedVolume: 140000,
+    difficulty: 12,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 10 Artificial Intelligence (AI Code 417) Half Yearly Question Paper",
+        filename: "half yearly exam artificial intelligence class 10.pdf",
+        url: "/questions/10th/half%20yearly%20exam%20artificial%20intelligence%20class%2010.pdf",
+        size: "2.1 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE Skill Subject Code 417 (50 Marks)",
+        marks: 50,
+        time: "2 Hours",
+        description:
+          "Official Class 10 Artificial Intelligence (AI) Half Yearly examination question paper covering Part A (Employability Skills) and Part B (Subject Specific Skills: Introduction to AI, AI Project Cycle, Computer Vision, and Natural Language Processing).",
+      },
+    ],
+    relatedPaperIds: [
+      "p46-class-10-sa1",
+      "p45-class-10-science",
+      "p56-class-10-maths",
+      "p61-class-10-english",
+      "p62-class-9-it",
+    ],
+  },
+
+  // =========================================================================
+  // P66: /question-papers/class-9/science
+  // Primary Keyword: "class 9 science half yearly question paper" (380K vol)
+  // =========================================================================
+  {
+    id: "p66-class-9-science",
+    slug: ["class-9", "science"],
+    fullPath: "/question-papers/class-9/science",
+    title: "Class 9 Science Question Paper (Half Yearly & Annual Exam Papers)",
+    description:
+      "Download Class 9 Science half yearly and annual question papers in PDF. Access Physics, Chemistry, and Biology mid-term examination papers with marking schemes and solutions.",
+    class: "9",
+    subject: "Science",
+    board: "CBSE / State Board",
+    years: ["2024", "2025", "2026"],
+    examTypes: ["Half Yearly", "Mid-Term", "Annual Exam"],
+    language: "English",
+    primaryKeyword: "class 9 science half yearly question paper",
+    secondaryKeywords: [
+      "class 9 science question paper half yearly",
+      "cbse class 9 science half yearly question paper",
+      "9th class science question paper with answers",
+      "class 9 science mid term paper",
+    ],
+    keywords: [
+      "class 9 science half yearly question paper",
+      "class 9 science question paper half yearly",
+      "cbse class 9 science half yearly question paper",
+      "9th class science question paper with answers",
+      "class 9 science mid term paper",
+    ],
+    totalCombinedVolume: 380000,
+    difficulty: 18,
+    content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 9 Science Half Yearly Examination Question Paper",
+        filename: "half yearly exam science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20science%20class%209.pdf",
+        size: "3.9 MB",
+        examType: "Half Yearly / Mid-Term Examination",
+        pattern: "CBSE & State Board (80 Marks - 5 Sections)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official Class 9 Science Half Yearly examination question paper covering Physics (Motion, Force & Laws of Motion), Chemistry (Matter in Our Surroundings, Is Matter Around Us Pure), and Biology (Cell - The Fundamental Unit of Life, Tissues).",
+      },
+    ],
+    relatedPaperIds: [
+      "p18-class-9-maths",
+      "p64-class-9-half-yearly",
+      "p11-class-9-english",
+      "p52-class-9-social",
+      "p45-class-10-science",
     ],
   },
 ];
