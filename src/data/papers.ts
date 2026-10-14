@@ -259,6 +259,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 893000,
     difficulty: 24,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 8 & 9 Mathematics Half Yearly & SA1 Model Question Paper",
+        filename: "half yearly exam maths class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20maths%20class%209.pdf",
+        size: "2.3 MB",
+        examType: "Summative Assessment (SA-1) / Half Yearly",
+        pattern: "CBSE & State Board Curriculum (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Full-length mathematics model question paper covering number systems, algebraic expressions, linear equations, geometry, and mensuration.",
+      },
+      {
+        title: "Secondary Mathematics Standard Practice Question Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Board Pattern Examination",
+        pattern: "Standard Step-by-Step Marking Scheme",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Advanced mathematical problem solving set for competitive tests and senior preparation.",
+      },
+    ],
     relatedPaperIds: [
       "p3-class-8-biology",
       "p10-class-8-social",
@@ -376,6 +403,57 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 492000,
     difficulty: 22,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Formative & Summative Assessment (FA/SA) Social Science Model Paper",
+        filename: "class-8-social-science-question-paper-2018-sa1.pdf",
+        url: "/questions/8th/class-8-social-science-question-paper-2018-sa1.pdf",
+        size: "8.4 KB",
+        examType: "Formative Assessment (FA) / SA-1",
+        pattern: "State Board Pattern (History, Geography, Civics)",
+        marks: 80,
+        time: "2 Hours 30 Minutes",
+        description:
+          "Official formative evaluation model test paper for continuous assessment and revision.",
+      },
+      {
+        title: "Formative Assessment Mathematics Question Paper",
+        filename: "half yearly exam maths class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20maths%20class%209.pdf",
+        size: "2.3 MB",
+        examType: "FA / Term 1 Periodic Test",
+        pattern: "Periodic Test & Formative Assessment Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Unit test and formative exam paper testing fundamental numerical reasoning and geometry.",
+      },
+      {
+        title: "Formative Assessment General Science Question Paper",
+        filename: "half yearly exam science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20science%20class%209.pdf",
+        size: "4.1 MB",
+        examType: "FA / Term 1 Science Test",
+        pattern: "Physics, Chemistry & Biology Evaluation",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Comprehensive science question paper designed for periodic classroom evaluation.",
+      },
+      {
+        title: "Formative Assessment Telugu Assessment Question Paper",
+        filename: "Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/10th/Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf",
+        size: "65.5 KB",
+        examType: "FA / SA-1 Language Evaluation",
+        pattern: "Telugu First Language Assessment (100 Marks)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official language formative and summative assessment paper with reading comprehension and grammar.",
+      },
+    ],
     relatedPaperIds: [
       "p3-class-8-biology",
       "p4-class-8-maths",
@@ -770,6 +848,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 631000,
     difficulty: 26,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 6 Annual Examination General Science & Math Model Paper",
+        filename: "Class_6_Science_Question_Paper.pdf",
+        url: "/questions/6th/Class_6_Science_Question_Paper.pdf",
+        size: "21.6 KB",
+        examType: "Class 6 Annual Exam",
+        pattern: "NCERT & State Board Curriculum",
+        marks: 80,
+        time: "2 Hours 30 Minutes",
+        description:
+          "Official model examination paper testing foundational scientific and mathematical concepts.",
+      },
+      {
+        title: "Foundational Secondary Mathematics Practice Paper",
+        filename: "half yearly exam maths class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20maths%20class%209.pdf",
+        size: "2.3 MB",
+        examType: "Annual Examination Prep",
+        pattern: "Standard 80 Marks Examination Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Practice problem sets for geometry, number systems, and basic algebra.",
+      },
+    ],
     relatedPaperIds: [
       "p9-class-6-science",
       "p17-class-6-social",
@@ -807,6 +912,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 892000,
     difficulty: 23,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Junior Secondary Social Science Assessment Paper",
+        filename: "class-8-social-science-question-paper-2018-sa1.pdf",
+        url: "/questions/8th/class-8-social-science-question-paper-2018-sa1.pdf",
+        size: "8.4 KB",
+        examType: "Annual / SA-2 Examination",
+        pattern: "History, Geography, Social and Political Life",
+        marks: 80,
+        time: "2 Hours 30 Minutes",
+        description:
+          "Government model style social science question paper with timeline matching and descriptive answers.",
+      },
+      {
+        title: "Secondary Social Studies Model Question Paper",
+        filename: "half yearly exam social science class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20social%20science%20class%209.pdf",
+        size: "3.1 MB",
+        examType: "Mid-Term / SA2 Examination",
+        pattern: "State Board & CBSE 80 Marks Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Complete social science test set with map pointing questions and short answer explanations.",
+      },
+    ],
     relatedPaperIds: [
       "p9-class-6-science",
       "p16-class-6-maths",
@@ -898,6 +1030,45 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 520000,
     difficulty: 23,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Junior Secondary Science & Environmental Studies Paper",
+        filename: "Class_6_Science_Question_Paper.pdf",
+        url: "/questions/6th/Class_6_Science_Question_Paper.pdf",
+        size: "21.6 KB",
+        examType: "Annual Examination",
+        pattern: "General Science Model Paper",
+        marks: 80,
+        time: "2 Hours 30 Minutes",
+        description:
+          "Comprehensive science model question paper for middle school exam practice.",
+      },
+      {
+        title: "Junior Secondary Social Science Assessment Paper",
+        filename: "class-8-social-science-question-paper-2018-sa1.pdf",
+        url: "/questions/8th/class-8-social-science-question-paper-2018-sa1.pdf",
+        size: "8.4 KB",
+        examType: "Summative Assessment (SA-1)",
+        pattern: "Social Studies & Civics Curriculum",
+        marks: 80,
+        time: "2 Hours 30 Minutes",
+        description:
+          "State board model test paper covering historical sources, kingdoms, and earth geography.",
+      },
+      {
+        title: "Junior Secondary ICSE Biology & Life Science Paper",
+        filename: "class-8-biology-icse-question-paper.pdf",
+        url: "/questions/8th/class-8-biology-icse-question-paper.pdf",
+        size: "10.0 KB",
+        examType: "ICSE Pattern Exam",
+        pattern: "ICSE Middle School Curriculum (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Structured life science examination paper with diagram labeling and definitions.",
+      },
+    ],
     relatedPaperIds: [
       "p12-class-7-hindi",
       "p21-class-7-english",
@@ -933,6 +1104,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 651000,
     difficulty: 28,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "English Reading Comprehension & Grammar Practice Paper",
+        filename: "half yearly exam english class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20english%20class%209.pdf",
+        size: "4.5 MB",
+        examType: "Annual Examination / SA-1",
+        pattern: "Reading, Writing, Grammar & Literature Sections",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Complete English test set with unseen passage comprehension, letter writing, tenses, and literature.",
+      },
+      {
+        title: "English Communicative Model Question Paper",
+        filename: "10th-EnglishComm-SQP.pdf",
+        url: "/questions/10th/10th-EnglishComm-SQP.pdf",
+        size: "259 KB",
+        examType: "Annual Model Test",
+        pattern: "Communicative English Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official style communicative English sample question paper with marking rubric.",
+      },
+    ],
     relatedPaperIds: [
       "p9-class-6-science",
       "p16-class-6-maths",
@@ -968,6 +1166,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 368000,
     difficulty: 26,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 7 English Comprehensive Annual Examination Paper",
+        filename: "half yearly exam english class 9.pdf",
+        url: "/questions/9th/half%20yearly%20exam%20english%20class%209.pdf",
+        size: "4.5 MB",
+        examType: "Annual Exam / SA-2",
+        pattern: "Unseen Passages, Creative Writing & Applied Grammar",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "High-scoring English question paper covering diary entry, notice writing, error correction, and poetry comprehension.",
+      },
+      {
+        title: "English Language & Communicative Sample Paper",
+        filename: "10th-EnglishComm-SQP.pdf",
+        url: "/questions/10th/10th-EnglishComm-SQP.pdf",
+        size: "259 KB",
+        examType: "Sample Question Paper",
+        pattern: "Communicative Grammar & Composition Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Grammar reference paper testing active-passive voice, reported speech, and vocabulary.",
+      },
+    ],
     relatedPaperIds: [
       "p12-class-7-hindi",
       "p19-class-7-all-subjects",
@@ -1003,6 +1228,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 421000,
     difficulty: 26,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 8 Hindi Comprehension & Unseen Poem (अपठित काव्यांश) Paper",
+        filename: "Hindi_Unseen_Poem_Kavayansh.pdf",
+        url: "/questions/Hindi_Unseen_Poem_Kavayansh.pdf",
+        size: "440 KB",
+        examType: "Annual / SA-1 Examination",
+        pattern: "Hindi Literature & Vyakaran (व्याकरण)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Complete Hindi question paper containing unseen poetry, prose comprehension, Sandhi, Samas, and Muhavare.",
+      },
+      {
+        title: "Hindi Course A Model Question Paper",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "79 KB",
+        examType: "Model Question Paper",
+        pattern: "Hindi Core Examination Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Standard Hindi exam paper featuring objective questions and structured descriptive answers.",
+      },
+    ],
     relatedPaperIds: [
       "p3-class-8-biology",
       "p4-class-8-maths",
@@ -1039,6 +1291,33 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 200000,
     difficulty: 22,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Class 8 Science (Physics & Biology) Annual Examination Paper",
+        filename: "class-8-science-biology-question-paper.pdf",
+        url: "/questions/8th/class-8-science-biology-question-paper.pdf",
+        size: "8.8 KB",
+        examType: "Annual / Term 2 Examination",
+        pattern: "Physics & Life Sciences Pattern (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Core science examination paper with questions on force, pressure, friction, sound, light, and electricity.",
+      },
+      {
+        title: "Secondary Physical Science Sample Question Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "850 KB",
+        examType: "Science Annual Exam",
+        pattern: "Physics Numericals & Ray Optics Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Practice problem sets with numerical solutions and scientific circuit diagrams.",
+      },
+    ],
     relatedPaperIds: [
       "p3-class-8-biology",
       "p4-class-8-maths",
@@ -1554,6 +1833,45 @@ export const PAPERS: Paper[] = [
     totalCombinedVolume: 1070000,
     difficulty: 24,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "West Bengal Board Higher Secondary & Secondary Bengali Model Paper",
+        filename: "Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        size: "40.7 KB",
+        examType: "WBBSE / WBCHSE Bengali Examination",
+        pattern: "West Bengal Council Bengali Literature & Grammar Pattern (90 Marks)",
+        marks: 90,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official West Bengal board pattern Bengali question paper featuring prose, poetry, and advanced Bengali grammar.",
+      },
+      {
+        title: "Higher Secondary & Secondary Mathematics Practice Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Board Pattern Examination",
+        pattern: "Higher Secondary Foundation Mathematics (80 Marks)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Comprehensive mathematics practice question paper covering algebra, trigonometry, coordinate geometry, and calculus foundations.",
+      },
+      {
+        title: "Higher Secondary Physical Science Practice Question Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "850 KB",
+        examType: "Board Pattern Examination",
+        pattern: "Physics & Chemistry Core Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Science question paper with mechanics numericals, optics, electricity, and chemical equations.",
+      },
+    ],
     relatedPaperIds: [
       "p2-class-9-bengali",
       "p13-class-8-bengali",

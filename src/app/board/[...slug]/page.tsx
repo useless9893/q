@@ -17,6 +17,9 @@ import {
   ArrowRight,
   ShieldCheck,
   MapPin,
+  Download,
+  Eye,
+  FileDown,
 } from "lucide-react";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { Badge } from "@/components/ui/Badge";
@@ -235,6 +238,22 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
                 Years: {boardPaper.years.join(", ")}
               </span>
             </div>
+
+            {/* Direct Download Hero Action Bar */}
+            {boardPaper.downloads && boardPaper.downloads.length > 0 && (
+              <div className="pt-3 flex flex-wrap items-center gap-3">
+                <a
+                  href="#download-papers"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-gold text-brand-navy-dark font-semibold text-sm shadow-md hover:brightness-110 active:scale-[0.98] transition-all"
+                >
+                  <FileDown className="w-4 h-4" />
+                  Download Verified Question Paper ({boardPaper.downloads.length} Set{boardPaper.downloads.length > 1 ? "s" : ""} Available)
+                </a>
+                <span className="text-xs text-text-secondary flex items-center gap-1.5">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Free PDF • Instant Download • No Sign-up
+                </span>
+              </div>
+            )}
           </div>
         </header>
 
@@ -248,46 +267,168 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Left Column (Main, 70% / 8 of 12 cols) */}
             <div className="lg:col-span-8 space-y-8">
-              {/* Paper Content Area: Content Coming Soon State */}
-              <section
-                aria-labelledby="board-content-heading"
-                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
-              >
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
-                    <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+              {/* Paper Content Area: Active Download Section OR Coming Soon State */}
+              {boardPaper.downloads && boardPaper.downloads.length > 0 ? (
+                <section
+                  id="download-papers"
+                  aria-labelledby="board-content-heading"
+                  className="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-brand-navy-light/40 to-bg-card border border-brand-gold/30 shadow-md space-y-6"
+                >
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border-subtle/80 pb-5">
+                    <div className="flex items-start gap-3.5">
+                      <div className="w-12 h-12 rounded-xl bg-brand-gold/20 border border-brand-gold/40 flex items-center justify-center shrink-0">
+                        <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <div className="flex items-center gap-2 mb-1">
+                          <span className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                            Verified Download Ready
+                          </span>
+                          <span className="text-xs text-text-muted">
+                            {boardPaper.downloads.length} Paper{boardPaper.downloads.length > 1 ? "s" : ""} Available
+                          </span>
+                        </div>
+                        <h2
+                          id="board-content-heading"
+                          className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
+                        >
+                          Official & Model Board Question Papers (PDF)
+                        </h2>
+                      </div>
+                    </div>
                   </div>
-                  <div>
-                    <h2
-                      id="board-content-heading"
-                      className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
-                    >
-                      Question Paper & Objective Key are being prepared
-                    </h2>
-                    <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
-                      Our board examination faculty panel is digitizing the verified past papers,
-                      OMR objective question solutions, and descriptive marking rubrics for {boardPaper.boardName}.
+
+                  <p className="text-sm text-text-secondary leading-relaxed">
+                    Download verified previous year and government model question papers for {boardPaper.title}.
+                    Includes standard sectional divisions, marking criteria, and practice question sets.
+                  </p>
+
+                  <div className="space-y-4">
+                    {boardPaper.downloads.map((item, idx) => (
+                      <div
+                        key={idx}
+                        className="p-5 sm:p-6 rounded-xl bg-bg-card border border-border-subtle hover:border-brand-gold/50 transition-all duration-200 flex flex-col md:flex-row md:items-center justify-between gap-5"
+                      >
+                        <div className="space-y-2 max-w-xl">
+                          <div className="flex flex-wrap items-center gap-2">
+                            {item.pattern && (
+                              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-brand-navy-light text-brand-gold border border-brand-gold/20">
+                                {item.pattern}
+                              </span>
+                            )}
+                            {item.examType && (
+                              <span className="text-[11px] text-text-muted">
+                                {item.examType}
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="font-heading text-base sm:text-lg font-semibold text-text-primary">
+                            {item.title}
+                          </h3>
+                          {item.description && (
+                            <p className="text-xs sm:text-sm text-text-secondary leading-relaxed">
+                              {item.description}
+                            </p>
+                          )}
+                          <div className="flex flex-wrap items-center gap-4 text-xs text-text-muted pt-1">
+                            <span>Format: <strong className="text-text-primary">PDF</strong></span>
+                            <span>Size: <strong className="text-text-primary">{item.size}</strong></span>
+                            {item.marks && <span>Max Marks: <strong className="text-text-primary">{item.marks}</strong></span>}
+                            {item.time && <span>Time: <strong className="text-text-primary">{item.time}</strong></span>}
+                          </div>
+                        </div>
+
+                        <div className="flex sm:flex-row md:flex-col lg:flex-row items-center gap-2.5 shrink-0">
+                          <a
+                            href={item.url}
+                            download={item.filename}
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-gold text-brand-navy-dark font-semibold text-sm hover:brightness-110 active:scale-[0.98] transition-all shadow-sm"
+                          >
+                            <Download className="w-4 h-4" />
+                            <span>Download PDF</span>
+                          </a>
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-border-subtle bg-bg-card/70 hover:border-brand-gold/50 text-text-primary text-sm font-medium transition-colors"
+                          >
+                            <Eye className="w-4 h-4" />
+                            <span>View Online</span>
+                          </a>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* In-Browser PDF Interactive Preview */}
+                  <div className="mt-8 pt-6 border-t border-border-subtle space-y-4">
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <Eye className="w-4 h-4 text-brand-gold" />
+                        <h3 className="font-heading text-base font-semibold text-text-primary">
+                          Preview Question Paper Online
+                        </h3>
+                      </div>
+                      <a
+                        href={boardPaper.downloads[0].url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-brand-gold hover:underline font-medium"
+                      >
+                        Open Fullscreen ↗
+                      </a>
+                    </div>
+                    <div className="w-full rounded-xl overflow-hidden border border-border-subtle bg-bg-card/90 shadow-inner">
+                      <iframe
+                        src={`${boardPaper.downloads[0].url}#toolbar=0`}
+                        title={boardPaper.downloads[0].title}
+                        className="w-full h-[550px] sm:h-[650px] border-none"
+                      />
+                    </div>
+                  </div>
+                </section>
+              ) : (
+                <section
+                  aria-labelledby="board-content-heading"
+                  className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+                >
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
+                      <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+                    </div>
+                    <div>
+                      <h2
+                        id="board-content-heading"
+                        className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
+                      >
+                        Question Paper & Objective Key are being prepared
+                      </h2>
+                      <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
+                        Our board examination faculty panel is digitizing the verified past papers,
+                        OMR objective question solutions, and descriptive marking rubrics for {boardPaper.boardName}.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Bookmark Prompt Card */}
+                  <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
+                    <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
+                    <p className="text-text-secondary">
+                      <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
+                      Press{" "}
+                      <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                        Ctrl + D
+                      </kbd>{" "}
+                      (or{" "}
+                      <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
+                        ⌘ + D
+                      </kbd>{" "}
+                      on Mac) to easily access these verified board papers once full solutions are published.
                     </p>
                   </div>
-                </div>
-
-                {/* Bookmark Prompt Card */}
-                <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
-                  <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
-                  <p className="text-text-secondary">
-                    <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
-                    Press{" "}
-                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
-                      Ctrl + D
-                    </kbd>{" "}
-                    (or{" "}
-                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
-                      ⌘ + D
-                    </kbd>{" "}
-                    on Mac) to easily access these verified board papers once full solutions are published.
-                  </p>
-                </div>
-              </section>
+                </section>
+              )}
 
               {/* In-Content Ad 1 */}
               <AdPlaceholder position="in-content-1" />

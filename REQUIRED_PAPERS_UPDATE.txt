@@ -1,0 +1,253 @@
+================================================================================
+QUESTIONBODH.COM - QUESTION PAPERS & CONTENT UPDATE CHECKLIST
+Generated from Live Google Search Console Data
+================================================================================
+
+--------------------------------------------------------------------------------
+PRIORITY 1: CRITICAL DE-INDEXED PAGES (HIGHEST TRAFFIC LOSS)
+--------------------------------------------------------------------------------
+
+[1] PAGE: https://www.questionbodh.com/question-papers/hs-papers
+    File: src/data/papers.ts (id: "p47-hs-papers")
+    Live GSC: 647 Impressions | 46 Clicks | Pos: 6.9 | Status: Crawled - not indexed
+    User Searches:
+      - "hs question paper"
+      - "wbchse class 12 previous year question paper pdf"
+      - "west bengal board hs question papers"
+      - "hs previous year question paper pdf"
+      - "last year hs question paper"
+      - "2019 bengali question hs"
+      - "2019 hs math question"
+      - "hs geography practical question paper 2019"
+      - "hs geography practical question paper 2020"
+    Papers to Add:
+      1. WBCHSE HS Class 12 Bengali (বাংলা) Question Paper (2019, 2022, 2023)
+         Suggested file: public/questions/12th/wbchse-hs-bengali-question-paper-2019.pdf
+      2. WBCHSE HS Class 12 Mathematics Question Paper (2019, 2023)
+         Suggested file: public/questions/12th/wbchse-hs-maths-question-paper-2019.pdf
+      3. WBCHSE HS Class 12 Geography Practical & Theory Question Paper (2019, 2020)
+         Suggested file: public/questions/12th/wbchse-hs-geography-practical-2019.pdf
+      4. WBCHSE HS Class 12 Physics & Chemistry Annual Exam Model Paper
+         Suggested file: public/questions/12th/wbchse-hs-physics-chemistry-model-paper.pdf
+
+[2] PAGE: https://www.questionbodh.com/poems/unseen-poems-hindi
+    File: src/data/poems.ts (id: "p1-unseen-poems-hindi")
+    Live GSC: 513 Impressions | 11 Clicks | Pos: 7.5 | Status: Crawled - not indexed
+    User Searches:
+      - "unseen poem in hindi"
+      - "unseen poem in hindi with questions and answers"
+      - "unseen poems with questions and answers in hindi"
+      - "unseen poem in hindi for class 6"
+      - "apathit kavyansh class 12"
+      - "hindi poem with questions and answers"
+    Content to Add:
+      1. अपठित काव्यांश सेट १ (Classes 6-8):
+         - Poem text on page + 5 multiple choice & short descriptive questions with solutions.
+      2. अपठित काव्यांश सेट २ (Classes 9-10):
+         - Board standard unseen poem + reference-to-context questions and answer key.
+      3. अपठित काव्यांश सेट ३ (Class 12 Board Standard):
+         - Advanced literary poem with questions on poetic devices (अलंकार, रस, भाव-सौंदर्य).
+      (Note: Keep the PDF download linked, but embed readable text directly on the page HTML).
+
+[3] PAGE: https://www.questionbodh.com/board/hp-board/class-11
+    File: src/data/boards.ts (id: "p28-hp-board-class-11")
+    Live GSC: 309 Impressions | 8 Clicks | Pos: 8.6 | Status: Crawled - not indexed
+    User Searches:
+      - "hp board class 11 previous year question papers with solutions"
+      - "hp board 11th class chemistry question paper 2017"
+      - "model question paper class 11 chemistry hp board"
+      - "sample paper of chemistry class 11 hp board 2026"
+      - "hp board question paper 11th physics"
+    Papers to Add:
+      1. HPBOSE Class 11 Chemistry Annual Question Paper (2017 & 2018)
+         Suggested file: public/questions/11th/hp-board-11th-chemistry-question-paper-2017.pdf
+      2. HP Board Class 11 Chemistry Term 1 & Term 2 Model Question Paper with Solutions
+         Suggested file: public/questions/11th/hp-board-class-11-chemistry-model-paper.pdf
+      3. HP Board Class 11 Physics Model Question Paper
+         Suggested file: public/questions/11th/hp-board-class-11-physics-question-paper.pdf
+      4. HPBOSE Class 11 Chemistry Blueprint & Chapter-wise Marks Distribution Guide.
+
+[4] PAGE: https://www.questionbodh.com/chapter-questions/vinay-ke-pad
+    File: src/data/chapters.ts (id: "p41-vinay-ke-pad")
+    Live GSC: 249 Impressions | 13 Clicks | Pos: 7.1 | Status: Crawled - not indexed
+    User Searches:
+      - "vinay ke pad question answer"
+      - "vinay ke pad question answers"
+      - "vinay ke pad class 10 icse question answer"
+      - "vinay ke pad workbook answers"
+      - "vinay ke pad class 10 icse workbook answers"
+      - "tulsidas vinay ke pad bhavarth"
+    Content to Add:
+      1. Full Verse Text & Bhavarth:
+         - पद १: "ऐसो को उदार जग माहीं"
+         - पद २: "जाके प्रिय न राम बैदेही"
+      2. ICSE Sahitya Sagar Class 10 Workbook Solved Questions:
+         - अवतरण आधारित प्रश्नोत्तर (Extracts with 3-4 questions & complete answers each).
+      3. Word Meanings (कठिन शब्दार्थ) & Central Message (केंद्रीय भाव).
+      4. Solved Printable Worksheet / PDF.
+
+--------------------------------------------------------------------------------
+PRIORITY 2: HIGH-IMPRESSION SCHOOL & BOARD EXAMINATION PAGES
+--------------------------------------------------------------------------------
+
+[5] PAGE: https://www.questionbodh.com/question-papers/fa-question-papers
+    File: src/data/papers.ts (id: "p7-fa-question-papers")
+    Live GSC: 174 Impressions | 4 Clicks | Pos: 8.2
+    User Searches:
+      - "formative assessment 1"
+      - "fa 1 question paper"
+      - "fa question paper"
+      - "fa model question paper"
+      - "fa1 question paper"
+    Papers to Add:
+      1. Formative Assessment 1 (FA-1) Mathematics Question Paper (Classes 6-10)
+         Suggested file: public/questions/fa/fa1-mathematics-model-paper.pdf
+      2. FA-1 General Science / Physical Science Question Paper
+         Suggested file: public/questions/fa/fa1-science-question-paper.pdf
+      3. FA-1 English & Social Studies Assessment Model Paper
+         Suggested file: public/questions/fa/fa1-english-social-model-paper.pdf
+
+[6] PAGE: https://www.questionbodh.com/board/hbse
+    File: src/data/boards.ts (id: "p29-hbse")
+    Live GSC: 158 Impressions | 3 Clicks | Pos: 10.3
+    User Searches:
+      - "hbse 12th question papers"
+      - "class 12 hbse previous year question papers"
+      - "hbse class 12 previous year question papers with solutions pdf"
+      - "bseh old question paper"
+    Papers to Add:
+      1. HBSE Class 12 Hindi Core Previous Year Question Paper
+         Suggested file: public/questions/hbse/hbse-class-12-hindi-paper.pdf
+      2. HBSE Class 12 English Core Model Question Paper
+         Suggested file: public/questions/hbse/hbse-class-12-english-paper.pdf
+      3. HBSE Class 12 Physics & Chemistry Question Papers with Solutions
+         Suggested file: public/questions/hbse/hbse-class-12-physics-chemistry-paper.pdf
+      4. HBSE Class 12 Mathematics Previous Year Solved Paper
+         Suggested file: public/questions/hbse/hbse-class-12-maths-paper.pdf
+
+[7] PAGE: https://www.questionbodh.com/board/up-board/class-10
+    File: src/data/boards.ts (id: "p27-up-board-class-10")
+    Live GSC: 72 Impressions | 2 Clicks | Pos: 15.3
+    User Searches:
+      - "upmsp previous year question papers class 10"
+      - "up board paper 2018 class 10"
+      - "10th class up board paper"
+      - "class 10 previous year question paper up board"
+    Papers to Add:
+      1. UPMSP Class 10 Hindi (हिंदी) Previous Year Question Paper (2018 & 2023)
+         Suggested file: public/questions/10th/up-board-class-10-hindi-2018.pdf
+      2. UPMSP Class 10 Mathematics (गणित) Model Paper with Solutions
+         Suggested file: public/questions/10th/up-board-class-10-maths-model-paper.pdf
+      3. UPMSP Class 10 Science (विज्ञान) & Social Science (सामाजिक विज्ञान) Papers
+         Suggested file: public/questions/10th/up-board-class-10-science-social-paper.pdf
+
+[8] PAGE: https://www.questionbodh.com/question-papers/class-7/all-subjects
+    File: src/data/papers.ts (id: "p19-class-7-all-subjects")
+    Live GSC: 26 Impressions | 0 Clicks | Pos: 16.4
+    User Searches:
+      - "2019 7th question paper"
+      - "7 class question paper 2019"
+      - "7th class question paper 2019"
+    Papers to Add:
+      1. Class 7 Mathematics Annual Examination Paper (2019)
+         Suggested file: public/questions/7th/class-7-maths-question-paper-2019.pdf
+      2. Class 7 General Science & Social Studies Model Paper
+         Suggested file: public/questions/7th/class-7-science-social-paper.pdf
+      3. Class 7 English & Hindi Annual Examination Question Paper
+         Suggested file: public/questions/7th/class-7-english-hindi-paper.pdf
+
+--------------------------------------------------------------------------------
+PRIORITY 3: COLLEGE, UNIVERSITY & COMPETITIVE EXAM PAGES
+--------------------------------------------------------------------------------
+
+[9] PAGE: https://www.questionbodh.com/competitive-exams/waec
+    File: src/data/exams.ts or src/data/papers.ts
+    Live GSC: 147 Impressions | 0 Clicks | Pos: 6.4
+    User Searches:
+      - "wassce past questions and answers"
+      - "2018 waec english question"
+    Papers to Add:
+      1. WASSCE English Language Past Questions and Answers (2018, 2022)
+         Suggested file: public/questions/waec/waec-wassce-english-past-questions-2018.pdf
+      2. WAEC Core Mathematics Past Papers with Step-by-Step Solutions
+         Suggested file: public/questions/waec/waec-core-mathematics-past-paper.pdf
+
+[10] PAGE: https://www.questionbodh.com/university/tripura-university
+     File: src/data/universities.ts (slug: "tripura-university")
+     Live GSC: 131 Impressions | 4 Clicks | Pos: 8.4
+     User Searches:
+       - "tripura university question paper 2018 pdf"
+       - "tripura university previous year question paper"
+       - "tripura university previous year question paper pdf download 1st semester"
+       - "tripura university question paper 2019 pdf"
+       - "tripura university question paper 2017"
+     Papers to Add:
+       1. Tripura University 1st Semester Foundation Course Question Paper (2018, 2019)
+          Suggested file: public/questions/university/tripura-university-1st-sem-2018.pdf
+       2. Tripura University B.A / B.Sc / B.Com Previous Year Degree Exam Papers
+          Suggested file: public/questions/university/tripura-university-degree-papers.pdf
+
+[11] PAGE: https://www.questionbodh.com/question-papers/degree-1st-year-maths
+     File: src/data/papers.ts (id: "p54-degree-1st-year-maths")
+     Live GSC: 127 Impressions | 1 Click | Pos: 8.4
+     User Searches:
+       - "degree 1st year 1st sem maths important questions"
+       - "degree 1st year chemistry important questions"
+     Papers to Add:
+       1. Degree 1st Year (Semester 1) Differential Equations Solved Important Questions
+          Suggested file: public/questions/degree/degree-1st-year-maths-sem1-important-questions.pdf
+       2. Degree 1st Year Semester 1 Chemistry Important Questions with Model Answers
+          Suggested file: public/questions/degree/degree-1st-year-chemistry-sem1-questions.pdf
+
+[12] PAGE: https://www.questionbodh.com/question-papers/visharad-madhyama
+     File: src/data/papers.ts (id: "p55-visharad-madhyama")
+     Live GSC: 116 Impressions | 3 Clicks | Pos: 6.9
+     User Searches:
+       - "visharad poorvardh exam"
+       - "visharad poorvardh how many papers"
+       - "madhyama question paper 2019 august"
+       - "visharad poorvardh model question papers 2019 august"
+       - "visharad poorvardh model question papers 2018 august"
+     Papers to Add:
+       1. DBHPS Visharad Poorvardh Paper 1 & Paper 2 (August 2018, August 2019)
+          Suggested file: public/questions/dbhps/visharad-poorvardh-paper-august-2019.pdf
+       2. DBHPS Madhyama Question Paper (August 2019)
+          Suggested file: public/questions/dbhps/dbhps-madhyama-question-paper-august-2019.pdf
+       3. Visharad Poorvardh Exam Pattern Guide (Explaining number of papers, syllabus & marks).
+
+[13] PAGE: https://www.questionbodh.com/competitive-exams/mppsc
+     File: src/data/exams.ts or src/data/papers.ts
+     Live GSC: 115 Impressions | 2 Clicks | Pos: 20.4
+     User Searches:
+       - "mppsc previous year question papers"
+       - "mppsc previous year question papers with answers in hindi pdf"
+       - "mppsc csat qualifying marks"
+       - "mp psc old question paper"
+     Papers to Add:
+       1. MPPSC State Service Prelims Paper 1 (General Studies) Past 5-Year Papers in Hindi & English
+          Suggested file: public/questions/mppsc/mppsc-prelims-gs-paper-1-solved.pdf
+       2. MPPSC Prelims Paper 2 (CSAT / General Aptitude) with Qualifying Criteria & Solutions
+          Suggested file: public/questions/mppsc/mppsc-prelims-csat-paper-2.pdf
+
+[14] PAGE: https://www.questionbodh.com/chapter-questions/baat-athani-ki
+     File: src/data/chapters.ts (id: "p42-baat-athani-ki" or "baat-athani-ki")
+     Live GSC: 80 Impressions | 5 Clicks | Pos: 6.6
+     User Searches:
+       - "baat athani ki class 9 icse"
+       - "baat athani ki question answer"
+       - "baat athani ki workbook answers"
+       - "sudarshan baat athani ki"
+     Content to Add:
+       1. Sudarshan's 'Baat Athani Ki' (बात अठन्नी की) ICSE Class 9 Workbook Solved Questions.
+       2. Character Sketches: रसीला, रमज़ान, बाबू जगत सिंह, शेख सलीमुद्दीन.
+       3. अवतरण आधारित प्रश्नोत्तर (Context extracts with complete answers).
+
+[15] PAGE: https://www.questionbodh.com/chapter-questions/springtime-a-la-carte
+     File: src/data/chapters.ts (slug: "springtime-a-la-carte")
+     Live GSC: 35 Impressions | 0 Clicks | Pos: 5.8
+     User Searches:
+       - "springtime a la carte questions and answers"
+       - "springtime a la carte summary"
+     Content to Add:
+       1. O. Henry's 'Springtime à la Carte' Solved Comprehension Questions and Answers.
+       2. Plot Summary, Theme Analysis, Character Study of Sarah & Walter.

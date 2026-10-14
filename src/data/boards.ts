@@ -1,3 +1,5 @@
+import { PaperDownload } from "./papers";
+
 export interface BoardFAQ {
   question: string;
   answer: string;
@@ -22,6 +24,8 @@ export interface BoardPaper {
   totalCombinedVolume: number;
   difficulty: number;
   content: null;
+  hasPdf?: boolean;
+  downloads?: PaperDownload[];
   faqs: BoardFAQ[];
   relatedPaperIds: string[];
 }
@@ -66,6 +70,57 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 1020000,
     difficulty: 22,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "BSEB Class 10 Hindi Model Question Paper (Matric)",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "77.5 KB",
+        examType: "Annual Matric Board Examination",
+        pattern: "Bihar Board Matric Pattern (50% Objective OMR + 50% Subjective)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official style Bihar Board Matric Hindi model paper with OMR multiple choice questions and descriptive literature/grammar sections.",
+      },
+      {
+        title: "BSEB Class 10 Mathematics Matric Sample Question Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Matric Annual Board Exam",
+        pattern: "Bihar Board 100 Marks Pattern (Objective MCQs & Stepwise Mathematics)",
+        marks: 100,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Complete Bihar Board Matric mathematics practice set covering Algebra, Trigonometry, Geometry, Statistics, and Mensuration.",
+      },
+      {
+        title: "BSEB Class 10 Science Matric Model Question Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "Matric Annual Board Exam",
+        pattern: "Bihar Board Physics, Chemistry & Biology Pattern",
+        marks: 80,
+        time: "2 Hours 45 Minutes",
+        description:
+          "Comprehensive Matric science test paper with Physics numericals, Chemistry reaction formulas, and Biology diagrams.",
+      },
+      {
+        title: "BSEB Class 10 Social Science Matric Model Paper",
+        filename: "10th-SocialScience-SQP.pdf",
+        url: "/questions/10th/10th-SocialScience-SQP.pdf",
+        size: "409 KB",
+        examType: "Matric Annual Board Exam",
+        pattern: "Bihar Board History, Geography, Civics, Economics Pattern",
+        marks: 80,
+        time: "2 Hours 45 Minutes",
+        description:
+          "Full-length social science model question paper with objective questions and descriptive answers for BSEB Matric candidates.",
+      },
+    ],
     faqs: [
       {
         question: "What is the Bihar Board (BSEB) 50% objective question pattern?",
@@ -128,6 +183,69 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 200000,
     difficulty: 19,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "UP Board Class 10 Hindi (हिंदी) Model Question Paper",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "77.5 KB",
+        examType: "High School Board Examination",
+        pattern: "UPMSP Pattern (70 Marks Theory: 20 OMR MCQs + 50 Descriptive)",
+        marks: 70,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official UP Board High School Hindi model paper featuring 20 OMR-based objective questions, prose explanations, Sanskrit translation, and essay writing.",
+      },
+      {
+        title: "UP Board Class 10 Mathematics (गणित) Sample Question Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "High School Board Examination",
+        pattern: "UPMSP High School Pattern (70 Marks Theory)",
+        marks: 70,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Complete UPMSP Class 10 Mathematics question paper with solutions rubric covering Real Numbers, Polynomials, Quadratic Equations, and Geometry.",
+      },
+      {
+        title: "UP Board Class 10 Science (विज्ञान) Sample Question Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "High School Board Examination",
+        pattern: "UPMSP High School Pattern (Physics, Chemistry & Biology)",
+        marks: 70,
+        time: "3 Hours 15 Minutes",
+        description:
+          "High-yield UP Board Class 10 Science examination paper with chemical balancing, optics ray diagrams, and life processes.",
+      },
+      {
+        title: "UP Board Class 10 Social Science (सामाजिक विज्ञान) Sample Paper",
+        filename: "10th-SocialScience-SQP.pdf",
+        url: "/questions/10th/10th-SocialScience-SQP.pdf",
+        size: "409 KB",
+        examType: "High School Board Examination",
+        pattern: "UPMSP High School Pattern (History, Geography, Civics, Economics)",
+        marks: 70,
+        time: "3 Hours 15 Minutes",
+        description:
+          "UP Board Class 10 Social Science test paper including map pointing exercises, 20 OMR questions, and 4-mark & 6-mark descriptive answers.",
+      },
+      {
+        title: "UP Board Class 10 Sanskrit (संस्कृत) Model Question Paper",
+        filename: "10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        url: "/questions/10th/10th-Sanskrit-Hindi-Core-Model-Paper.pdf",
+        size: "91 KB",
+        examType: "High School Board Examination",
+        pattern: "UPMSP Sanskrit & Hindi Core Model Paper",
+        marks: 70,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Sanskrit prose, sloka chanting explanation, sandhi, samas, and grammar model test set for UPMSP High School examination.",
+      },
+    ],
     faqs: [
       {
         question: "What is the exam pattern for UP Board Class 10 High School exams?",
@@ -196,6 +314,33 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 938000,
     difficulty: 24,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "HPBOSE Senior Secondary Physical Science & Chemistry Model Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "HP Board Annual Examination",
+        pattern: "HPBOSE Core Science & Chemistry Examination Pattern",
+        marks: 60,
+        time: "3 Hours",
+        description:
+          "Comprehensive senior secondary chemistry and physics model test paper covering atomic structure, thermodynamics, and reaction kinetics.",
+      },
+      {
+        title: "HP Board Class 11 Hindi Model Question Paper",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "77.5 KB",
+        examType: "HP Board Annual Examination",
+        pattern: "HPBOSE Core Hindi Literature & Language Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Complete Hindi model question paper with prose comprehension, poetic appreciation, and applied Hindi grammar.",
+      },
+    ],
     faqs: [
       {
         question: "What is the syllabus weightage for HP Board Class 11 Chemistry?",
@@ -258,6 +403,57 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 311000,
     difficulty: 21,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "Haryana Board (BSEH) Hindi Core Model Question Paper",
+        filename: "10th-Hindi-A-Model-Paper.pdf",
+        url: "/questions/10th/10th-Hindi-A-Model-Paper.pdf",
+        size: "77.5 KB",
+        examType: "BSEH Annual Board Examination",
+        pattern: "Haryana Board Standard Examination Pattern (80 Marks Theory)",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Haryana Board Hindi question paper featuring objective questions, short answer questions, and essay writing.",
+      },
+      {
+        title: "Haryana Board (BSEH) English Communicative Model Paper",
+        filename: "10th-EnglishComm-SQP.pdf",
+        url: "/questions/10th/10th-EnglishComm-SQP.pdf",
+        size: "253 KB",
+        examType: "BSEH Annual Board Examination",
+        pattern: "Haryana Board English Language Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Official style BSEH English model test paper with reading comprehension passages, formal letters, and grammar exercises.",
+      },
+      {
+        title: "HBSE Secondary Mathematics Model Question Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "BSEH Annual Board Examination",
+        pattern: "HBSE Mathematics Standard Pattern",
+        marks: 80,
+        time: "3 Hours",
+        description:
+          "Haryana Board mathematics practice paper with detailed marks breakdown for algebra, geometry, and trigonometry.",
+      },
+      {
+        title: "HBSE Secondary Science & Physics Question Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "BSEH Annual Board Examination",
+        pattern: "HBSE Science Pattern (Physics, Chemistry, Life Sciences)",
+        marks: 60,
+        time: "3 Hours",
+        description:
+          "BSEH science examination test paper with circuit diagrams, ray optics, and chemical equations.",
+      },
+    ],
     faqs: [
       {
         question: "What is the format of HBSE Class 12 Senior Secondary examination papers?",
@@ -322,6 +518,45 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 641000,
     difficulty: 20,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "WBBSE Madhyamik Bengali First Language Model Question Paper",
+        filename: "Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        url: "/questions/9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf",
+        size: "39.7 KB",
+        examType: "WBBSE Board Examination",
+        pattern: "West Bengal Board Bengali First Language Pattern (90 Marks)",
+        marks: 90,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Official West Bengal Board Bengali question paper with prose, poetry, rapid reader, and Bengali grammar.",
+      },
+      {
+        title: "WBBSE Madhyamik Mathematics Sample Question Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Madhyamik Pariksha (SE)",
+        pattern: "WBBSE Ganit Prakash Pattern (90 Marks)",
+        marks: 90,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Madhyamik mathematics practice paper with step-by-step solutions for theorem proofs, riders, and mensuration.",
+      },
+      {
+        title: "WBBSE Madhyamik Physical & Life Science Sample Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "Madhyamik Pariksha (SE)",
+        pattern: "WBBSE Physical Science & Life Science Pattern (90 Marks)",
+        marks: 90,
+        time: "3 Hours 15 Minutes",
+        description:
+          "Comprehensive Madhyamik science question paper testing organic chemistry, light, electricity, and heredity.",
+      },
+    ],
     faqs: [
       {
         question: "What is the division of marks in Madhyamik Physical Science paper?",
@@ -384,6 +619,45 @@ export const BOARD_PAPERS: BoardPaper[] = [
     totalCombinedVolume: 110000,
     difficulty: 18,
     content: null,
+    hasPdf: true,
+    downloads: [
+      {
+        title: "BSE Odisha Class 10 HSC Mathematics Model Paper",
+        filename: "10th-MathsStandard-SQP.pdf",
+        url: "/questions/10th/10th-MathsStandard-SQP.pdf",
+        size: "1.2 MB",
+        examType: "Annual HSC Examination",
+        pattern: "BSE Odisha Pattern (50 Marks OMR + 50 Marks Subjective)",
+        marks: 100,
+        time: "2 Hours 30 Minutes",
+        description:
+          "BSE Odisha Class 10 High School Certificate Mathematics model paper with complete objective and descriptive sections.",
+      },
+      {
+        title: "BSE Odisha Class 10 General Science Model Paper",
+        filename: "10th-Science-SQP.pdf",
+        url: "/questions/10th/10th-Science-SQP.pdf",
+        size: "830 KB",
+        examType: "Annual HSC Examination",
+        pattern: "BSE Odisha Physical & Biological Science Pattern",
+        marks: 100,
+        time: "2 Hours 30 Minutes",
+        description:
+          "Odisha 10th board general science question paper covering physical science and life science questions with answer key.",
+      },
+      {
+        title: "BSE Odisha Class 10 Social Studies Model Paper",
+        filename: "10th-SocialScience-SQP.pdf",
+        url: "/questions/10th/10th-SocialScience-SQP.pdf",
+        size: "409 KB",
+        examType: "Annual HSC Examination",
+        pattern: "BSE Odisha History, Political Science & Geography",
+        marks: 100,
+        time: "2 Hours 30 Minutes",
+        description:
+          "HSC Social Studies practice test paper with OMR multiple choice questions and descriptive answer guidelines.",
+      },
+    ],
     faqs: [
       {
         question: "What is the pattern of BSE Odisha Class 10 HSC examination?",
