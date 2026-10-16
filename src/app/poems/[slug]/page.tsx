@@ -600,9 +600,18 @@ export default async function PoemDetailPage({ params }: PoemPageProps) {
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-text-secondary py-2">
-                    More papers coming soon.
-                  </p>
+                  <div className="py-2 space-y-2">
+                    <p className="text-xs text-text-secondary">
+                      Explore literature chapter solutions, poetry questions, and school study materials.
+                    </p>
+                    <Link
+                      href="/chapter-questions"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-gold hover:underline"
+                    >
+                      <span>Browse Literature & Chapters</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
 

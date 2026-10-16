@@ -8,6 +8,10 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
+        userAgent: ["Mediapartners-Google", "Googlebot"],
+        allow: ["/"],
+      },
+      {
         userAgent: "*",
         allow: ["/", "/api/og"],
         disallow: ["/test-components/", "/offline"],

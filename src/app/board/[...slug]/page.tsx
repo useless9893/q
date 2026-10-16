@@ -660,9 +660,18 @@ export default async function BoardPaperDetailPage({ params }: PageProps) {
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-text-secondary py-2">
-                    More papers coming soon.
-                  </p>
+                  <div className="py-2 space-y-2">
+                    <p className="text-xs text-text-secondary">
+                      Explore our complete collection of state board and central board exam papers.
+                    </p>
+                    <Link
+                      href="/board"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-gold hover:underline"
+                    >
+                      <span>Browse All Board Papers</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
 

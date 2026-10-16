@@ -621,9 +621,18 @@ export default async function CompetitiveExamDetailPage({ params }: PageProps) {
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-text-secondary py-2">
-                    More papers coming soon.
-                  </p>
+                  <div className="py-2 space-y-2">
+                    <p className="text-xs text-text-secondary">
+                      Explore our complete collection of national and state competitive exam papers.
+                    </p>
+                    <Link
+                      href="/competitive-exams"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-gold hover:underline"
+                    >
+                      <span>Browse All Competitive Exams</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
 

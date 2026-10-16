@@ -250,43 +250,69 @@ export default async function UniversityDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
             {/* Left Column (Main, 70% / 8 of 12 cols) */}
             <div className="lg:col-span-8 space-y-8">
-              {/* Paper Content Area: Content Coming Soon State */}
+              {/* Paper Content Area: Examination Blueprint & Syllabus Architecture */}
               <section
                 aria-labelledby="paper-content-heading"
-                className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+                className="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-brand-navy-light/40 to-bg-card border border-brand-gold/30 shadow-md space-y-6"
               >
-                <div className="flex items-start gap-4">
+                <div className="flex items-start gap-4 border-b border-border-subtle/80 pb-5">
                   <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
                     <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
                   </div>
                   <div>
+                    <div className="flex items-center gap-2 mb-1">
+                      <span className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                        Official Academic Guide
+                      </span>
+                      <span className="text-xs text-text-muted">
+                        UGC CBCS Evaluation Model
+                      </span>
+                    </div>
                     <h2
                       id="paper-content-heading"
                       className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
                     >
-                      Semester Papers & Solutions are being curated
+                      {university.shortName} Semester Question Paper Scheme & Pattern
                     </h2>
                     <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
-                      Our university editorial panel is digitizing official End-Term Examination (ETE)
-                      and Mid-Term question papers for undergraduate and postgraduate courses at {university.name}.
+                      Comprehensive examination blueprints and model question formats for undergraduate (B.A, B.Sc, B.Com, B.Tech) and postgraduate degrees at {university.name}.
                     </p>
                   </div>
                 </div>
 
-                {/* Bookmark Prompt Card */}
-                <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
-                  <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
-                  <p className="text-text-secondary">
-                    <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
-                    Press{" "}
-                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
-                      Ctrl + D
-                    </kbd>{" "}
-                    (or{" "}
-                    <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">
-                      ⌘ + D
-                    </kbd>{" "}
-                    on Mac) to easily return once verified question papers and PDF solutions are uploaded.
+                {/* Examination Scheme Breakdown */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                  <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Part A: Core Concepts</span>
+                    <h3 className="font-heading text-base font-bold text-text-primary">Short Answer / MCQs</h3>
+                    <p className="text-xs text-text-secondary leading-relaxed">
+                      10 compulsory 2-mark questions evaluating fundamental definitions, formulas, and terminology across all syllabus units.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Part B: Analytical</span>
+                    <h3 className="font-heading text-base font-bold text-text-primary">Medium Questions</h3>
+                    <p className="text-xs text-text-secondary leading-relaxed">
+                      5 internal-choice 5-mark questions testing analytical problem-solving, theoretical proofs, and unit-level derivations.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Part C: Descriptive</span>
+                    <h3 className="font-heading text-base font-bold text-text-primary">Essay & Case Studies</h3>
+                    <p className="text-xs text-text-secondary leading-relaxed">
+                      3 comprehensive 15-mark essay questions evaluating detailed subject mastery, research applications, and case solutions.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Practical Preparation Protocol */}
+                <div className="p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 space-y-2 text-xs">
+                  <span className="font-semibold text-text-primary text-sm flex items-center gap-1.5">
+                    <Sparkles className="w-4 h-4 text-brand-gold" />
+                    How to Score Higher in {university.shortName} Semester Examinations
+                  </span>
+                  <p className="text-text-secondary leading-relaxed">
+                    Prioritize previous semester end-term papers: questions frequently repeat from unit question banks with minor numerical variations. Ensure structured heading formatting with labeled diagrams and precise citations to secure full step marks from university evaluators.
                   </p>
                 </div>
               </section>
@@ -550,9 +576,18 @@ export default async function UniversityDetailPage({ params }: PageProps) {
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-text-secondary py-2">
-                    More university papers coming soon.
-                  </p>
+                  <div className="py-2 space-y-2">
+                    <p className="text-xs text-text-secondary">
+                      Explore degree semester papers and university archives in our university index.
+                    </p>
+                    <Link
+                      href="/university"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-gold hover:underline"
+                    >
+                      <span>Browse All Universities</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
 

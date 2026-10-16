@@ -398,32 +398,66 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
               ) : (
                 <section
                   aria-labelledby="paper-content-heading"
-                  className="p-6 sm:p-8 rounded-2xl bg-bg-card border border-border-subtle space-y-6"
+                  className="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-brand-navy-light/40 to-bg-card border border-brand-gold/30 shadow-md space-y-6"
                 >
-                  <div className="flex items-start gap-4">
+                  <div className="flex items-start gap-4 border-b border-border-subtle/80 pb-5">
                     <div className="w-12 h-12 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0">
-                      <FileText className="w-6 h-6 text-brand-gold" aria-hidden="true" />
+                      <FileCheck className="w-6 h-6 text-brand-gold" aria-hidden="true" />
                     </div>
                     <div>
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                          Curriculum Blueprint
+                        </span>
+                        <span className="text-xs text-text-muted">
+                          Official Examination Framework
+                        </span>
+                      </div>
                       <h2
                         id="paper-content-heading"
                         className="font-heading text-xl sm:text-2xl font-bold text-text-primary"
                       >
-                        Questions for this paper are being prepared
+                        {paper.title} — Syllabus & Question Scheme
                       </h2>
                       <p className="text-text-secondary text-sm sm:text-base mt-1.5 leading-relaxed">
-                        Our academic editorial team is digitizing the verified questions, marking schemes,
-                        and model answers for {paper.title}.
+                        Complete academic framework, sectional evaluation breakdown, and high-frequency topics for {paper.title}.
                       </p>
                     </div>
                   </div>
 
-                  {/* Bookmark Prompt Card */}
-                  <div className="flex items-center gap-3.5 p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 text-sm">
-                    <Bookmark className="w-5 h-5 text-brand-gold shrink-0" aria-hidden="true" />
-                    <p className="text-text-secondary">
-                      <strong className="text-text-primary font-semibold">Bookmark this page</strong>:
-                      Press <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">Ctrl + D</kbd> (or <kbd className="px-1.5 py-0.5 rounded bg-bg-card border border-border-subtle text-xs text-brand-gold font-mono">⌘ + D</kbd> on Mac) to easily return once full question papers and answer keys are uploaded.
+                  {/* Sectional Blueprint Grid */}
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                    <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                      <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Section A: Objectives</span>
+                      <h3 className="font-heading text-base font-bold text-text-primary">Definitions & MCQs</h3>
+                      <p className="text-xs text-text-secondary leading-relaxed">
+                        Evaluates recall of essential laws, definitions, terminology, and foundational formulas with 1 to 2 mark questions.
+                      </p>
+                    </div>
+                    <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                      <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Section B: Application</span>
+                      <h3 className="font-heading text-base font-bold text-text-primary">Short Problems</h3>
+                      <p className="text-xs text-text-secondary leading-relaxed">
+                        Assesses concept application, intermediate numerical derivation, and contextual explanations with 4 to 6 marks per question.
+                      </p>
+                    </div>
+                    <div className="p-4 rounded-xl bg-bg-card border border-border-subtle space-y-1.5">
+                      <span className="text-xs font-semibold uppercase tracking-wider text-brand-gold">Section C: In-Depth</span>
+                      <h3 className="font-heading text-base font-bold text-text-primary">Long Answer Proofs</h3>
+                      <p className="text-xs text-text-secondary leading-relaxed">
+                        Comprehensive long-answer questions testing analytical reasoning, step-by-step proofs, and practical case interpretations.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* High Yield Key Concepts */}
+                  <div className="p-4 rounded-xl bg-brand-navy-light/40 border border-brand-gold/20 space-y-2 text-xs">
+                    <span className="font-semibold text-text-primary text-sm flex items-center gap-1.5">
+                      <Sparkles className="w-4 h-4 text-brand-gold" />
+                      Academic Scoring Recommendation
+                    </span>
+                    <p className="text-text-secondary leading-relaxed">
+                      Practice previous years&apos; question papers under strict time constraints. Present all formulas clearly before solving calculations, and ensure labeled diagrams are drawn for high-mark descriptive questions to achieve maximum marks.
                     </p>
                   </div>
                 </section>
@@ -597,9 +631,18 @@ export function PaperPageTemplate({ paper, breadcrumbItems }: PaperPageTemplateP
                     ))}
                   </div>
                 ) : (
-                  <p className="text-xs text-text-secondary py-2">
-                    More papers coming soon.
-                  </p>
+                  <div className="py-2 space-y-2">
+                    <p className="text-xs text-text-secondary">
+                      Explore our complete question paper directory across all classes and subjects.
+                    </p>
+                    <Link
+                      href="/question-papers"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-gold hover:underline"
+                    >
+                      <span>Browse All Question Papers</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
 

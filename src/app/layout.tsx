@@ -83,6 +83,9 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: ["/questionbodh-og.webp"],
   },
+  other: {
+    "google-adsense-account": "ca-pub-1846137430180625",
+  },
 };
 
 export default function RootLayout({
@@ -102,6 +105,13 @@ export default function RootLayout({
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+
+        {/* Google AdSense Meta & Script (SSR verified in head) */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
+          crossOrigin="anonymous"
+        />
 
         {/* Google tag (gtag.js) */}
         <Script
@@ -134,12 +144,6 @@ export default function RootLayout({
               })(window, document, "clarity", "script", "yfgtr7gsbd");
             `,
           }}
-        />
-        {/* Google AdSense Auto Ads */}
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
-          crossOrigin="anonymous"
         />
       </head>
       <body className="min-h-screen flex flex-col bg-bg-body text-text-primary font-inter antialiased">
