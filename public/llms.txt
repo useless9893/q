@@ -1,45 +1,28 @@
 # QuestionBodh (https://www.questionbodh.com)
-> India's premier academic repository for school classes (6-12), state education boards, university degree semesters, and competitive examination question papers.
+> Premier academic resource repository for Indian secondary and middle school boards (CBSE, ICSE, DAV, and State Boards), providing syllabus-aligned study guides, examination blueprints, and verified past question paper PDF downloads with zero sign-up required.
 
-## Core Academic Repositories
+## Published Academic Guides & Question Papers
 
-### 1. State Education Boards (/board)
-Verified previous year question papers, OMR objective question banks, and official blueprints:
-- [Bihar Board BSEB](https://www.questionbodh.com/board/bihar-board): Matric (10th) and Inter (12th) objective sets & model papers.
-- [UP Board UPMSP](https://www.questionbodh.com/board/up-board/class-10): High School Class 10 examination papers & marking patterns.
-- [Madhyamik WBBSE](https://www.questionbodh.com/board/madhyamik): West Bengal Class 10 Physical Science and Mathematics papers.
-- [HBSE Haryana](https://www.questionbodh.com/board/hbse): Senior Secondary Class 12 question sets.
-- [HP Board HPBOSE](https://www.questionbodh.com/board/hp-board/class-11): +1 Chemistry and Physics papers.
-- [Odisha Board](https://www.questionbodh.com/board/odisha-board/class-10): BSE Odisha High School MIL Odia and exam sets.
+- [Class 8 Social Science Question Paper Guide: Mastering SA1, DAV & Govt Model Exams](https://www.questionbodh.com/blog/class-8-social-science-question-paper-guide-mastering-sa1-dav-and-government-model-exams): Comprehensive preparation guide for Class 8 Social Science covering DAV board 80-mark blueprints, SA1 exams, Assertion-Reasoning strategies, map work, and verified PDF downloads.
+- [Class 9 English Question Paper & Annual Model Papers: The Definitive Resource](https://www.questionbodh.com/blog/class-9-english-question-paper-annual-model-papers): Complete guide to Class 9 English annual examination model papers, 80-mark theory paper structure, competency-based question analysis, and free question paper PDF downloads.
+- [Mastering Apathit Kavyansh: The Definitive Guide to Unseen Hindi Poetry for Board Exams](https://www.questionbodh.com/blog/mastering-apathit-kavyansh-the-definitive-guide-to-unseen-hindi-poetry-for-board-exams): In-depth guide to scoring full marks in Hindi Reading Section (Apathit Bodh), Rasa, Shabd-Shakti, Kendriya Bhav analysis, and verified practice question paper PDF.
+- [Class 8 Biology & Science Question Papers: The Definitive Hub for ICSE & State Board Prep](https://www.questionbodh.com/blog/class-8-biology-and-science-question-papers-the-definitive-hub-for-icse-and-state-board-prep): Expert guide for Class 8 Science covering ICSE biology diagram labeling, State Board SA1 and SA2 assessment blueprints, and downloadable PDF papers.
+- [Mastering the Class 6 Science Exam: The Definitive Resource for Question Papers](https://www.questionbodh.com/blog/mastering-the-class-6-science-exam-the-definitive-resource-for-question-papers-and-study-strategies): Comprehensive guide for Class 6 Science based on the updated 12-chapter NCERT Curiosity textbook, high-value diagrams, physics measurement numericals, and verified PDFs.
 
-### 2. National & State Competitive Exams (/competitive-exams)
-Solved past examination papers and answer keys:
-- [UPSC Civil Services](https://www.questionbodh.com/competitive-exams/upsc): IAS Prelims General Studies Paper 1 and CSAT past papers.
-- [CTET](https://www.questionbodh.com/competitive-exams/ctet): Central Teacher Eligibility Test Paper 2 questions with solutions.
-- [KTET](https://www.questionbodh.com/competitive-exams/ktet): Kerala High School Teacher Eligibility Test (Category 3).
-- [MPPSC](https://www.questionbodh.com/competitive-exams/mppsc): Madhya Pradesh State Service Prelims GS papers.
-- [Polytechnic](https://www.questionbodh.com/competitive-exams/polytechnic/english): 1st year diploma communication English papers.
-- [Olympiads & Scholarships](https://www.questionbodh.com/competitive-exams/iit-genius): IIT Genius, Hindustan Olympiad, and Dakshana selection tests.
+## Essential Pages & Compliance
 
-### 3. University Degree Semesters (/university)
-Semester question papers for B.A, B.Sc, B.Com, and B.Tech under CBCS:
-- [Aligarh Muslim University](https://www.questionbodh.com/university/amu): Class 11 entrance and semester papers.
-- [Tripura University](https://www.questionbodh.com/university/tripura-university): CBCS semester question papers for undergraduate degrees.
-- [RTMNU Nagpur University](https://www.questionbodh.com/university/nagpur-university): Summer and winter B.Sc/B.Com degree papers.
-- [Lovely Professional University](https://www.questionbodh.com/university/lpu): Engineering MTH 165, ECE 213 end-term exams.
-- [Thiruvalluvar University](https://www.questionbodh.com/university/thiruvalluvar-university): Foundation Tamil and degree examination sets.
+- [About QuestionBodh](https://www.questionbodh.com/about): Editorial mission, academic curation standards, and leadership by Mohd Aftab.
+- [Contact Us](https://www.questionbodh.com/contact): Direct editorial contact for academic corrections, inquiries, and contributions.
+- [Privacy Policy](https://www.questionbodh.com/privacy-policy): Transparent data handling, Google AdSense compliance, and cookie disclosures.
+- [Terms of Service](https://www.questionbodh.com/terms-of-service): Terms governing academic use of educational resources and practice materials.
+- [Disclaimer](https://www.questionbodh.com/disclaimer): Educational disclaimer regarding board affiliations and examination resource accuracy.
 
-### 4. School Classes 6 to 12 (/question-papers)
-- Formative Assessments (FA1, FA3) and Summative Assessments (SA1, SA2).
-- Complete subject coverage: Mathematics, Science, Biology, Social Science, Hindi, English, Sanskrit, and regional languages.
+## Key Academic Facts & Entity Information
 
-### 5. Interactive Practice & Literature
-- [General Knowledge Quiz](https://www.questionbodh.com/gk/english): 4-category test engine with verified explanations.
-- [GK in Hindi](https://www.questionbodh.com/gk/hindi): 10-question practice sets in Hindi.
-- [Hindi Unseen Poems](https://www.questionbodh.com/poems/unseen-poems-hindi): Apathit Kavyansh with solved multiple choice answers.
-- [Chapter Q&A](https://www.questionbodh.com/chapter-questions): Textbook workbook solutions (Suvira Story, Vibhu Kaka, Vinay Ke Pad, Binda, Baat Athani Ki).
-
-## Editorial Leadership
-QuestionBodh is curated under the editorial leadership of **Mohd Aftab** (Founder & Lead Academic Curator). All papers and solutions are verified against official board publications and curriculum blueprints.
-Contact: contact@questionbodh.com
-About: https://www.questionbodh.com/about
+- Canonical Domain: https://www.questionbodh.com
+- Organization: QuestionBodh
+- Founder & Lead Academic Curator: Mohd Aftab
+- Primary Offerings: Full-length syllabus study guides, blueprint analysis, and verified authentic question paper PDFs.
+- Target Boards & Levels: CBSE, ICSE, DAV Education Board, and State Boards across Classes 6 through 10.
+- Access Model: Free, open academic access without paywalls or mandatory account creation.
+- Direct Contact: contact@questionbodh.com

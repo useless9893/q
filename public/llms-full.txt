@@ -1,50 +1,59 @@
 # QuestionBodh (Full Specification & Academic Manifest)
 Canonical Domain: https://www.questionbodh.com
 Founder & Lead Academic Curator: Mohd Aftab
-
-QuestionBodh is an educational resource platform offering open, ad-supported access to authentic previous years' question papers, model examination blueprints, OMR practice banks, and verified step-by-step solutions for students across India.
-
-## Category 1: State Education Boards
-- BSEB Bihar School Examination Board: Matric (Class 10) & Intermediate (Class 12) objective sets in Hindi, English, Math, Science, and Social Science.
-- UPMSP Uttar Pradesh Madhyamik Shiksha Parishad: Class 10 High School Hindi, Science, and Mathematics previous years papers.
-- WBBSE West Bengal Board of Secondary Education: Madhyamik Class 10 Physical Science, Life Science, and Math papers.
-- HBSE Board of School Education Haryana: Class 11 and Class 12 Physics, Chemistry, and Mathematics annual papers.
-- HPBOSE Himachal Pradesh Board of School Education: Class 11 Chemistry and Physics papers.
-- BSE Odisha: Class 10 High School MIL Odia and annual exam sets.
-
-## Category 2: Competitive Entrance & Recruitment Examinations
-- UPSC (Union Public Service Commission): Civil Services Preliminary Examination (GS Paper 1 & CSAT).
-- CTET (Central Teacher Eligibility Test): Paper 2 Elementary Stage with verified answer keys.
-- KTET (Kerala Teacher Eligibility Test): Category 3 High School Physical Science.
-- MPPSC (Madhya Pradesh Public Service Commission): State Service Prelims GS.
-- Polytechnic: SBTET / BTE Diploma 1st Year Technical Communication & English papers.
-- JNVST: Jawahar Navodaya Vidyalaya Class 9 Lateral Entry Selection Test.
-- State Police Recruitment: Mumbai & Pune Police Constable written examinations.
-- Talent Search & Olympiads: IIT Genius STEM Foundation, Hindustan Olympiad, Dakshana Foundation JDST/NDST tests.
-
-## Category 3: Central & State Universities
-- Aligarh Muslim University (AMU): Class 11 Senior Secondary School Entrance and university semester exams.
-- Tripura University: Undergraduate B.A, B.Sc, B.Com, and B.Tech CBCS semester examination papers.
-- RTMNU Rashtrasant Tukadoji Maharaj Nagpur University: Bachelor of Science and Commerce summer/winter papers.
-- Lovely Professional University (LPU): Engineering MTH 165 (Calculus), ECE 213, ECE 131 ETE exams.
-- Thiruvalluvar University: Tamil Literature foundation and B.A/B.Sc semester degree papers.
-
-## Category 4: School Classes (6 through 12)
-- Class 6: Mathematics, Science, Social Science, English.
-- Class 7: Hindi, English, Bengali, All Subjects.
-- Class 8: Biology (SA1, SA2, FA3), Mathematics (2017, 2018), Social Studies, Hindi, Physics, Sanskrit.
-- Class 9: English (Annual & State Board), Mathematics, Bengali (Madhyamik prep).
-- Class 10: Science (Objective & Subjective), SA1 Sets, Telugu.
-- Higher Secondary (11-12): Chemistry, Physics, Bengali HS, Math HS.
-
-## Category 5: Interactive General Knowledge & Literature Q&A
-- Interactive GK Quiz (English): Multiple-choice questions across Indian History, Physical Geography, General Science, and Current Affairs.
-- सामान्य ज्ञान प्रश्नोत्तरी (हिन्दी): Devanagari GK test with conceptual explanations.
-- Hindi Unseen Poems (अपठित काव्यांश): High-yield comprehension poems with objective questions.
-- Chapter Q&A: In-depth workbook answers for Suvira Story, Vibhu Kaka, Vinay Ke Pad (Tulsidas), Binda (Mahadevi Verma), Baat Athani Ki (Sudarshan), and Springtime à la Carte (O. Henry).
-
-## Editorial & Quality Standards
-All examination papers and questions published on QuestionBodh are collected from official board publications, university portals, and authorized educational repositories.
-Transcriptions, marking schemes, and answer options are verified by our academic curator Mohd Aftab.
 Contact Email: contact@questionbodh.com
-Website: https://www.questionbodh.com
+
+QuestionBodh is an educational platform providing open, accessible, and syllabus-aligned academic study guides, examination blueprints, and authentic past question paper PDF downloads for secondary and middle school students in India.
+
+## Published Academic Hubs & Study Guides
+
+### 1. Class 8 Social Science
+- Canonical URL: https://www.questionbodh.com/blog/class-8-social-science-question-paper-guide-mastering-sa1-dav-and-government-model-exams
+- Target Keywords: 8th class social question paper 2018 sa1 government, class 8 social science question paper sa1, dav class 8 social science question paper
+- Curricular Coverage: History (Our Pasts), Geography (Resources and Development), and Civics (Social and Political Life).
+- Blueprint Breakdown: 80 marks written examination (35 questions) + 20 marks internal assessment.
+- Verified Downloads:
+  - Class 8 Social Science Question Paper (2018 SA1 DAV Model) PDF (/questions/8th/class-8-social-science-question-paper-2018-sa1-dav-model.pdf)
+  - Class 8 Social Science Question Paper (2018 SA1 Govt Model) PDF (/questions/8th/class-8-social-science-question-paper-2018-sa1.pdf)
+
+### 2. Class 9 English
+- Canonical URL: https://www.questionbodh.com/blog/class-9-english-question-paper-annual-model-papers
+- Target Keywords: 9th 2019 english question paper, class 9 english question paper, english question paper 2019 class 9 state board
+- Curricular Coverage: Section A (Reading Comprehension - 20 marks), Section B (Writing Skills & Grammar - 20 marks), Section C (Literature Textbooks - 40 marks).
+- Blueprint Breakdown: Standard 80-mark annual examination theory structure aligned with CBSE and State Board requirements.
+- Verified Downloads:
+  - Class 9 English Half Yearly Examination Question Paper PDF (/questions/9th/half-yearly-exam-english-class-9.pdf)
+
+### 3. Hindi Literature & Reading Section (Apathit Kavyansh)
+- Canonical URL: https://www.questionbodh.com/blog/mastering-apathit-kavyansh-the-definitive-guide-to-unseen-hindi-poetry-for-board-exams
+- Target Keywords: unseen poem in hindi with questions and answers, apathit kavyansh with questions and answers, hindi poem with questions and answers
+- Curricular Coverage: Hindi Course A & B Apathit Bodh (Reading Skills). Detailed analysis of Kendriya Bhav, Rasa, Sthayi Bhav, Bimb, Prateek, and the three pillars of Shabd-Shakti (Abhidha, Lakshana, Vyanjana).
+- Verified Downloads:
+  - Apathit Kavyansh (Hindi Unseen Poetry) Question Paper & Solved Answers PDF (/questions/Hindi_Unseen_Poem_Kavayansh.pdf)
+
+### 4. Class 8 Biology & Science
+- Canonical URL: https://www.questionbodh.com/blog/class-8-biology-and-science-question-papers-the-definitive-hub-for-icse-and-state-board-prep
+- Target Keywords: 8th class biology question paper, 8th standard biology question paper, 8th class sa2 biology question paper
+- Curricular Coverage: Transport of Food and Minerals, Reproduction in Plants and Animals, Ecosystems, Endocrine System, and Human Body Systems.
+- Blueprint Breakdown: ICSE Term Examinations and State Board Summative Assessments (SA1 and SA2).
+- Verified Downloads:
+  - Class 8 Biology ICSE Question Paper PDF (/questions/8th/class-8-biology-icse-question-paper.pdf)
+  - Class 8 Science & Biology Question Paper (Set 1) PDF (/questions/8th/class-8-science-biology-question-paper.pdf)
+  - Class 8 Science & Biology Question Paper (Set 2) PDF (/questions/8th/class-8-science-biology-question-paper-v2.pdf)
+
+### 5. Class 6 Science
+- Canonical URL: https://www.questionbodh.com/blog/mastering-the-class-6-science-exam-the-definitive-resource-for-question-papers-and-study-strategies
+- Target Keywords: 6th standard science question paper 2018, 6th class science government question papers
+- Curricular Coverage: NCERT 12-chapter Curiosity curriculum (The Wonderful World of Science, Diversity in the Living World, Mindful Eating, Exploring Magnets, Beyond Earth).
+- Blueprint Breakdown: Objective MCQs, Give Reason questions, high-value diagram labeling, and physics broken-ruler measurement numericals.
+- Verified Downloads:
+  - Class 6 Science Annual Examination Question Paper PDF (/questions/6th/Class_6_Science_Question_Paper.pdf)
+  - Class 6 Science Model Question Paper (Classic Curriculum) PDF (/questions/6th/Class_6_Science_Question_Paper_old_ncert.pdf)
+
+## Trust, Authority, and Editorial Leadership
+- All examination papers and blueprints on QuestionBodh are collected from official board publications and verified educational archives.
+- Editorial oversight is led by Mohd Aftab (Founder & Lead Academic Curator).
+- Questions, solutions, and marking schemes undergo manual accuracy reviews before publication.
+- Platform provides transparent AdSense compliance disclosures, DART cookie policies, and CCPA/GDPR clauses.
+- Website: https://www.questionbodh.com
+- Contact: contact@questionbodh.com

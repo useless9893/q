@@ -5,16 +5,39 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
-        userAgent: ["Googlebot", "Mediapartners-Google"],
+        userAgent: [
+          "Googlebot",
+          "Mediapartners-Google",
+          "Google-Extended",
+          "Google-CloudVertexBot",
+          "Bingbot",
+        ],
         allow: ["/"],
+        disallow: ["/api/indexnow"],
+      },
+      {
+        // AI Search & Generative Engine Crawlers (ChatGPT, Claude, Perplexity)
+        userAgent: [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "PerplexityBot",
+          "ClaudeBot",
+          "anthropic-ai",
+          "cohere-ai",
+        ],
+        allow: ["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml"],
+        disallow: ["/api/indexnow"],
+      },
+      {
+        // Restrict aggressive generic scrapers without search visibility
+        userAgent: ["CCBot"],
+        disallow: ["/"],
       },
       {
         userAgent: "*",
         allow: ["/"],
-      },
-      {
-        userAgent: ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "anthropic-ai"],
-        allow: ["/", "/llms.txt", "/llms-full.txt"],
+        disallow: ["/api/indexnow"],
       },
     ],
     sitemap: `${SITE_CONFIG.url}/sitemap.xml`,
