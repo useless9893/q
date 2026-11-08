@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
+import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { ServiceWorkerRegister } from "@/components/pwa/ServiceWorkerRegister";
 import "./globals.css";
 import Script from "next/script";
-
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -25,7 +22,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "QuestionBodh — Your Question Paper Hub",
+    default: "QuestionBodh — Academic Question Papers & Study Guides",
     template: "%s | QuestionBodh",
   },
   description: SITE_CONFIG.description,
@@ -52,106 +49,118 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_CONFIG.url,
     siteName: SITE_CONFIG.name,
-    title: "QuestionBodh — Your Question Paper Hub",
+    title: "QuestionBodh — Academic Question Papers & Study Guides",
     description: SITE_CONFIG.description,
     images: [
       {
         url: "/questionbodh-og.webp",
         width: 1200,
         height: 630,
-        alt: "QuestionBodh — Your Question Paper Hub",
+        alt: "QuestionBodh Exam Papers and Guides",
       },
     ],
   },
-  icons: {
-    icon: [
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-    ],
-    apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
-      { url: "/icon.svg" },
-    ],
-  },
-  manifest: "/site.webmanifest",
   twitter: {
     card: "summary_large_image",
-    title: "QuestionBodh — Your Question Paper Hub",
+    title: "QuestionBodh — Academic Question Papers & Study Guides",
     description: SITE_CONFIG.description,
     images: ["/questionbodh-og.webp"],
-  },
-  other: {
-    "google-adsense-account": "ca-pub-1846137430180625",
   },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html
-      lang="en"
-      data-scroll-behavior="smooth"
-      className={`${outfit.variable} ${inter.variable} scroll-smooth`}
-    >
+    <html lang="en" className={`${outfit.variable} ${inter.variable} scroll-smooth`}>
       <head>
-        {/* Preconnect to external third-party origins */}
-        <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
-        <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-
-        {/* Google AdSense Meta & Script (SSR verified in head) */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1846137430180625"
-          crossOrigin="anonymous"
-        />
-
-        {/* Google tag (gtag.js) */}
         <Script
           strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtag/js?id=G-WRKN6NVYR2"
+          src="https://www.googletagmanager.com/gtag/js?id=G-1C9C8X70M8"
         />
         <Script
-          id="google-tag-analytics"
+          id="google-analytics"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              gtag('config', 'G-WRKN6NVYR2');
-            `,
-          }}
-        />
-
-        {/* Microsoft Clarity */}
-        <Script
-          id="microsoft-clarity"
-          strategy="lazyOnload"
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-              })(window, document, "clarity", "script", "yfgtr7gsbd");
+              gtag('config', 'G-1C9C8X70M8', {
+                page_path: window.location.pathname,
+              });
             `,
           }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-bg-body text-text-primary font-inter antialiased">
-        <ServiceWorkerRegister />
-        <Header />
+      <body className="font-sans antialiased bg-bg-body text-text-primary min-h-screen flex flex-col justify-between selection:bg-brand-gold selection:text-text-on-gold">
+        {/* Header with older brand theme */}
+        <header className="border-b border-border-subtle bg-bg-card/90 backdrop-blur-md sticky top-0 z-40">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <Link href="/" className="flex items-center gap-2.5">
+              <div className="w-9 h-9 rounded-xl bg-brand-gold text-text-on-gold flex items-center justify-center font-bold text-lg shadow-sm">
+                Q
+              </div>
+              <div className="flex flex-col">
+                <span className="font-bold text-lg tracking-tight text-text-primary leading-none">
+                  QuestionBodh
+                </span>
+                <span className="text-[10px] text-text-muted tracking-wider font-medium uppercase mt-0.5">
+                  Academic Exam Hub
+                </span>
+              </div>
+            </Link>
+
+            <nav className="flex items-center gap-5 text-sm font-medium text-text-secondary">
+              <Link href="/" className="hover:text-brand-gold transition-colors">
+                Home
+              </Link>
+              <Link href="/about" className="hover:text-brand-gold transition-colors">
+                About
+              </Link>
+              <Link href="/contact" className="hover:text-brand-gold transition-colors">
+                Contact
+              </Link>
+            </nav>
+          </div>
+        </header>
+
+        {/* Main Content */}
         <main className="flex-1">{children}</main>
-        {/* <!-- ADSENSE: Footer ad placeholder --> */}
-        <Footer />
+
+        {/* Footer with older brand theme */}
+        <footer className="border-t border-border-subtle bg-bg-card py-10 text-xs text-text-muted mt-16">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border-subtle pb-6">
+              <div className="flex flex-wrap items-center gap-6">
+                <Link href="/about" className="hover:text-brand-gold transition-colors">
+                  About Us
+                </Link>
+                <Link href="/contact" className="hover:text-brand-gold transition-colors">
+                  Contact Us
+                </Link>
+                <Link href="/privacy-policy" className="hover:text-brand-gold transition-colors font-medium">
+                  Privacy Policy & Ads Policy
+                </Link>
+                <Link href="/terms-of-service" className="hover:text-brand-gold transition-colors">
+                  Terms of Service
+                </Link>
+                <Link href="/disclaimer" className="hover:text-brand-gold transition-colors">
+                  Disclaimer
+                </Link>
+              </div>
+              <p className="text-text-muted">Curated by Mohd Aftab • All rights reserved.</p>
+            </div>
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-text-muted text-[11px]">
+              <p>© {new Date().getFullYear()} QuestionBodh. Free academic question papers and exam preparation guides.</p>
+              <p>Independent educational resource • Not affiliated with any official government board.</p>
+            </div>
+          </div>
+        </footer>
       </body>
     </html>
   );
