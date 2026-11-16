@@ -2,8 +2,8 @@
 
 > **Summary:**  
 > - **Total Planned Blogs:** 20  
-> - **Completed (Live & Built):** 5 (25%)  
-> - **Remaining (Pending Frase.io):** 15 (75%)  
+> - **Completed (Live & Built):** 6 (30%)  
+> - **Remaining (Pending Frase.io):** 14 (70%)  
 > - **Total Attached Question Paper PDFs:** 39 verified files in `public/questions/`  
 > - **Combined Search Volume Potential:** 9,500,000+ monthly searches  
 
@@ -13,13 +13,13 @@
 
 | Status | Count | Percentage |
 | :--- | :--- | :--- |
-| **DONE (Live on Site)** | **5** | **25%** |
-| **PENDING (Left to Write)** | **15** | **75%** |
+| **DONE (Live on Site)** | **6** | **30%** |
+| **PENDING (Left to Write)** | **14** | **70%** |
 | **Total** | **20** | **100%** |
 
 ---
 
-## 2. Completed Blogs (5 Done)
+## 2. Completed Blogs (6 Done)
 
 | # | Article Title & Live URL | Primary Keyword | Volume | KD % | Attached Public PDFs | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -28,16 +28,16 @@
 | **3** | [Class 8 Social Science Question Paper Guide: SA1, DAV & Govt Model](https://www.questionbodh.com/blog/class-8-social-science-question-paper-guide-mastering-sa1-dav-and-government-model-exams)<br>`/blog/class-8-social-science-question-paper-guide-mastering-sa1-dav-and-government-model-exams` | `8th class social question paper 2018 sa1 government` | 1,830,000 | 28% | `class-8-social-science-question-paper-2018-sa1-dav-model.pdf`<br>`class-8-social-science-question-paper-2018-sa1.pdf` | **DONE** |
 | **4** | [Mastering Apathit Kavyansh: Unseen Hindi Poetry with Questions and Answers](https://www.questionbodh.com/blog/mastering-apathit-kavyansh-the-definitive-guide-to-unseen-hindi-poetry-for-board-exams)<br>`/blog/mastering-apathit-kavyansh-the-definitive-guide-to-unseen-hindi-poetry-for-board-exams` | `unseen poem in hindi with questions and answers` | 823,000 | 11% | `Hindi_Unseen_Poem_Kavayansh.pdf` (430.6 KB) | **DONE** |
 | **5** | [Class 6 Science Question Paper: Annual Model Papers & Study Guide](https://www.questionbodh.com/blog/mastering-the-class-6-science-exam-the-definitive-resource-for-question-papers-and-study-strategies)<br>`/blog/mastering-the-class-6-science-exam-the-definitive-resource-for-question-papers-and-study-strategies` | `6th standard science question paper 2018` | 673,000 | 24% | `Class_6_Science_Question_Paper.pdf`<br>`Class_6_Science_Question_Paper_old_ncert.pdf` | **DONE** |
+| **6** | [Class 9 Bengali Question Paper & Madhyamik Preparatory Model Papers](https://www.questionbodh.com/blog/class-9-bengali-question-paper-madhyamik-preparatory-model-papers-the-definitive-resource)<br>`/blog/class-9-bengali-question-paper-madhyamik-preparatory-model-papers-the-definitive-resource` | `2019 bengali question hs` | 550,000 | 23% | `9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf` (40.7 KB) | **DONE** |
 
 ---
 
-## 3. Pending Blogs (15 Left to Write)
+## 3. Pending Blogs (14 Left to Write)
 
 Ranked by search volume priority and matched to exact PDFs waiting in `public/questions/`:
 
 | # | Proposed Blog Title & Suggested Slug | Target Keyword | Search Volume | KD % | Ready Attached PDFs in `public/questions/` | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **6** | **Class 9 Bengali Question Paper & Madhyamik Preparatory Model Papers**<br>`/blog/class-9-bengali-question-paper-madhyamik-model-papers` | `2019 bengali question hs` | 550,000 | 23% | `9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf` (40.7 KB) | **PENDING** |
 | **7** | **Class 9 Science Half Yearly Question Paper & Model Solutions**<br>`/blog/class-9-science-half-yearly-question-paper-model-solutions` | `question paper 9th class 2019` | 673,000 | 16% | `9th/half yearly exam science class 9.pdf` (4.1 MB) | **PENDING** |
 | **8** | **Class 9 Information Technology (IT 402) Half Yearly Exam Paper**<br>`/blog/class-9-it-402-half-yearly-question-paper` | `question paper 9th class 2019` | 673,000 | 16% | `9th/half yearly exam IT class 9.pdf` (1.7 MB) | **PENDING** |
 | **9** | **Class 9 Value Education Half Yearly Question Paper**<br>`/blog/class-9-value-education-half-yearly-question-paper` | `question paper 9th class 2019` | 673,000 | 16% | `9th/half yearly exam value education class 9.pdf` (630 KB) | **PENDING** |

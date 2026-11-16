@@ -50,6 +50,14 @@ QuestionBodh is an educational platform providing open, accessible, and syllabus
   - Class 6 Science Annual Examination Question Paper PDF (/questions/6th/Class_6_Science_Question_Paper.pdf)
   - Class 6 Science Model Question Paper (Classic Curriculum) PDF (/questions/6th/Class_6_Science_Question_Paper_old_ncert.pdf)
 
+### 6. Class 9 Bengali (WBBSE & Madhyamik Preparatory)
+- Canonical URL: https://www.questionbodh.com/blog/class-9-bengali-question-paper-madhyamik-preparatory-model-papers-the-definitive-resource
+- Target Keywords: 2019 bengali question hs, class 9 bengali question 2019, bengali question of madhyamik 2019, 2019 bengali question paper
+- Curricular Coverage: Prose (গদ্য), Poetry (পদ্য), Drama, Grammar (ব্যাকরণ), and Composition (নির্মিতি).
+- Blueprint Breakdown: WBBSE 3 Summative Evaluations staged assessment cycle and 80-mark annual theory structure.
+- Verified Downloads:
+  - Class 9 Bengali Model Question Paper (WBBSE & Madhyamik Prep) PDF (/questions/9th/Class_IX_Bengali_Model_Question_Paper_QuestionBodh.pdf)
+
 ## Trust, Authority, and Editorial Leadership
 - All examination papers and blueprints on QuestionBodh are collected from official board publications and verified educational archives.
 - Editorial oversight is led by Mohd Aftab (Founder & Lead Academic Curator).
