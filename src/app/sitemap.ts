@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: post.mtime,
     changeFrequency: "weekly",
     priority: 0.8,
+    images: post.images.map((img) => `${SITE_CONFIG.url}${img.src}`),
   }));
 
   const staticPages: MetadataRoute.Sitemap = [

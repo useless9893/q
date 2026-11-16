@@ -9,6 +9,12 @@ export interface PostDownload {
   examType?: string;
 }
 
+export interface PostImage {
+  src: string;
+  alt: string;
+  title?: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -20,6 +26,7 @@ export interface BlogPost {
   subject?: string;
   keywords: string[];
   downloads: PostDownload[];
+  images: PostImage[];
   content: string;
   htmlContent: string;
   mtime: Date;
@@ -37,6 +44,7 @@ export function markdownToHtml(md: string): string {
   let inList: "ul" | "ol" | null = null;
   let inBlockquote = false;
   let inTable = false;
+  let imageCount = 0;
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
@@ -100,14 +108,18 @@ export function markdownToHtml(md: string): string {
     if (imgMatch) {
       const alt = imgMatch[1];
       const src = imgMatch[2];
+      const isFirstImage = imageCount === 0;
+      imageCount++;
+
       htmlLines.push(`
         <figure class="my-8">
           <img
             src="${src}"
             alt="${alt}"
+            width="1200"
+            height="669"
             class="rounded-2xl border border-border-subtle w-full object-cover shadow-lg max-h-[500px]"
-            loading="lazy"
-            decoding="async"
+            ${isFirstImage ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"'}
           />
           ${alt ? `<figcaption class="text-xs text-text-muted text-center mt-2 italic">${alt}</figcaption>` : ""}
         </figure>
@@ -212,6 +224,18 @@ export function getAllPosts(): BlogPost[] {
 
     const slug = filename.replace(/\.md$/, "");
 
+    // Extract all images embedded in markdown
+    const images: PostImage[] = [];
+    const imgRegex = /!\[([^\]]*)\]\(([^)]+)\)/g;
+    let imgMatch: RegExpExecArray | null;
+    while ((imgMatch = imgRegex.exec(content)) !== null) {
+      images.push({
+        alt: imgMatch[1],
+        src: imgMatch[2],
+        title: data.title || slug,
+      });
+    }
+
     posts.push({
       slug: data.slug || slug,
       title: data.title || slug,
@@ -223,6 +247,7 @@ export function getAllPosts(): BlogPost[] {
       subject: data.subject || "",
       keywords: Array.isArray(data.keywords) ? data.keywords : [],
       downloads: Array.isArray(data.downloads) ? data.downloads : [],
+      images,
       content,
       htmlContent: markdownToHtml(content),
       mtime: stat.mtime,

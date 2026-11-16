@@ -30,6 +30,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const pageUrl = `${SITE_CONFIG.url}/blog/${post.slug}`;
+  const heroImage = post.images[0]?.src
+    ? `${SITE_CONFIG.url}${post.images[0].src}`
+    : `${SITE_CONFIG.url}/opengraph-image`;
 
   return {
     title: `${post.title} | QuestionBodh`,
@@ -46,11 +49,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
       publishedTime: post.date,
       authors: [post.author],
+      images: [
+        {
+          url: heroImage,
+          width: 1200,
+          height: 669,
+          alt: post.images[0]?.alt || post.title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
+      images: [heroImage],
     },
   };
 }
@@ -76,6 +88,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         url: pageUrl,
         datePublished: post.date,
         dateModified: post.mtime.toISOString(),
+        image: post.images.map((img) => `${SITE_CONFIG.url}${img.src}`),
         author: {
           "@type": "Person",
           name: post.author,

@@ -26,7 +26,7 @@ export default function robots(): MetadataRoute.Robots {
           "anthropic-ai",
           "cohere-ai",
         ],
-        allow: ["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml"],
+        allow: ["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml", "/sitemap-images.xml"],
         disallow: ["/api/indexnow"],
       },
       {
@@ -40,6 +40,9 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/indexnow"],
       },
     ],
-    sitemap: `${SITE_CONFIG.url}/sitemap.xml`,
+    sitemap: [
+      `${SITE_CONFIG.url}/sitemap.xml`,
+      `${SITE_CONFIG.url}/sitemap-images.xml`,
+    ],
   };
 }
