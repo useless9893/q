@@ -222,6 +222,9 @@ export function getAllPosts(): BlogPost[] {
     const stat = fs.statSync(fullPath);
     const { data, content } = matter(fileContent);
 
+    // Skip drafts or un-frontmattered markdown files
+    if (!data.title) continue;
+
     const slug = filename.replace(/\.md$/, "");
 
     // Extract all images embedded in markdown
