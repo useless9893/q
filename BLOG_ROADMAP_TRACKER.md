@@ -2,8 +2,8 @@
 
 > **Summary:**  
 > - **Total Planned Blogs:** 20  
-> - **Completed (Live & Built):** 14 (70%)  
-> - **Remaining (Pending Frase.io):** 6 (30%)  
+> - **Completed (Live & Built):** 15 (75%)  
+> - **Remaining (Pending Frase.io):** 5 (25%)  
 > - **Total Attached Question Paper PDFs:** 39 verified files in `public/questions/`  
 > - **Combined Search Volume Potential:** 9,500,000+ monthly searches  
 
@@ -13,13 +13,13 @@
 
 | Status | Count | Percentage |
 | :--- | :--- | :--- |
-| **DONE (Live on Site)** | **14** | **70%** |
-| **PENDING (Left to Write)** | **6** | **30%** |
+| **DONE (Live on Site)** | **15** | **75%** |
+| **PENDING (Left to Write)** | **5** | **25%** |
 | **Total** | **20** | **100%** |
 
 ---
 
-## 2. Completed Blogs (14 Done)
+## 2. Completed Blogs (15 Done)
 
 | # | Article Title & Live URL | Primary Keyword | Volume | KD % | Attached Public PDFs | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -37,16 +37,16 @@
 | **12** | [CBSE Class 10 Science Sample Papers & Half Yearly Exam Guide (2026)](https://www.questionbodh.com/blog/mastering-class-10-science-the-definitive-hub-for-cbse-sample-papers-and-half-yearly-preparation)<br>`/blog/mastering-class-10-science-the-definitive-hub-for-cbse-sample-papers-and-half-yearly-preparation` | `share chat 10th question paper science` | 246,000 | 32% | `10th/10th-Science-SQP.pdf`<br>`10th/Class_10_Science_Question_Paper_QuestionBodh.pdf`<br>`10th/half-yearly-exam-science-class-10.pdf` | **DONE** |
 | **13** | [CBSE Class 10 Maths Standard & Basic Sample Papers (2026)](https://www.questionbodh.com/blog/mastering-cbse-class-10-mathematics-the-definitive-guide-to-standard-and-basic-sample-papers)<br>`/blog/mastering-cbse-class-10-mathematics-the-definitive-guide-to-standard-and-basic-sample-papers` | `bihar board math question` | 165,000 | 22% | `10th/10th-MathsBasic-SQP.pdf`<br>`10th/10th-MathsStandard-SQP.pdf`<br>`10th/Class_10_Mathematics_Question_Paper_QuestionBodh.pdf`<br>`10th/half-yearly-exam-maths-class-10.pdf` | **DONE** |
 | **14** | [CBSE Class 10 Social Science Sample Papers & Half Yearly Exam Guide (2026)](https://www.questionbodh.com/blog/class-10-social-science-the-definitive-hub-for-sample-papers-and-half-yearly-exam-success)<br>`/blog/class-10-social-science-the-definitive-hub-for-sample-papers-and-half-yearly-exam-success` | `share chat 10th question paper social science` | 301,000 | 23% | `10th/10th-SocialScience-SQP.pdf`<br>`10th/half-yearly-exam-social-science-class-10.pdf` | **DONE** |
+| **15** | [Class 9 Maths Question Papers: Half Yearly & Annual Model Papers (2026)](https://www.questionbodh.com/blog/class-9-maths-question-papers-the-definitive-resource-for-half-yearly-and-annual-exams)<br>`/blog/class-9-maths-question-papers-the-definitive-resource-for-half-yearly-and-annual-exams` | `9th class maths question paper 2018 to 2019` | 201,000 | 27% | `9th/half-yearly-exam-maths-class-9.pdf` (2.3 MB) | **DONE** |
 
 ---
 
-## 3. Pending Blogs (6 Left to Write)
+## 3. Pending Blogs (5 Left to Write)
 
 Ranked by search volume priority and matched to exact PDFs waiting in `public/questions/`:
 
 | # | Proposed Blog Title & Suggested Slug | Target Keyword | Search Volume | KD % | Ready Attached PDFs in `public/questions/` | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **15** | **Class 9 Maths Question Paper & Half Yearly Model Papers**<br>`/blog/class-9-maths-question-paper-half-yearly` | `9th class maths question paper 2018 to 2019` | 201,000 | 27% | `9th/half yearly exam maths class 9.pdf` (2.3 MB) | **PENDING** |
 | **16** | **Class 10 Telugu SA1 & SA2 Question Paper with Solutions**<br>`/blog/class-10-telugu-sa1-sa2-question-paper` | `10th class telugu sa1 question paper 2018 19` | 165,000 | 22% | `10th/Class_10_Telugu_SA_I_Question_Paper_QuestionBodh.pdf`<br>`10th/Class_10_Telugu_SA_II_Question_Paper_QuestionBodh.pdf` | **PENDING** |
 | **17** | **Class 10 English Communicative & Language Literature SQP**<br>`/blog/class-10-english-sample-paper` | `matric question paper` | 90,500 | 32% | `10th/10th-EnglishComm-SQP.pdf`<br>`10th/10th-EnglishL-SQP.pdf`<br>`10th/half yearly exam english class 10.pdf` | **PENDING** |
 | **18** | **Class 10 Urdu Course A & B Sample Question Papers**<br>`/blog/class-10-urdu-sample-question-paper` | `matric question paper` | 90,500 | 32% | `10th/10th-Urdu-A-Model-Paper.pdf`<br>`10th/10th-UrduA-SQP.pdf`<br>`10th/10th-UrduB-SQP.pdf` | **PENDING** |
@@ -57,10 +57,9 @@ Ranked by search volume priority and matched to exact PDFs waiting in `public/qu
 
 ## 4. Next Batch Recommendation
 
-When creating articles in Frase.io, complete the final 6:
-- #15: `class-9-maths-question-paper-half-yearly` (201K Vol)
-- #16: `class-10-telugu-sa1-sa2-question-paper` (165K Vol)
-- #17: `class-10-english-sample-paper` (90.5K Vol)
-- #18: `class-10-urdu-sample-question-paper` (90.5K Vol)
-- #19: `class-10-sanskrit-model-question-paper` (90.5K Vol)
-- #20: `class-10-artificial-intelligence-half-yearly-paper` (246K Vol)
+When creating articles in Frase.io, complete the final 5:
+- #16: `class-10-telugu-sa1-sa2-question-paper` (165K Vol, 2 PDFs)
+- #17: `class-10-english-sample-paper` (90.5K Vol, 3 PDFs)
+- #18: `class-10-urdu-sample-question-paper` (90.5K Vol, 3 PDFs)
+- #19: `class-10-sanskrit-model-question-paper` (90.5K Vol, 1 PDF)
+- #20: `class-10-artificial-intelligence-half-yearly-paper` (246K Vol, 1 PDF)

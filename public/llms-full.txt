@@ -132,6 +132,14 @@ QuestionBodh is an educational platform providing open, accessible, and syllabus
   - Class 10 Science Model Question Paper (/questions/10th/Class_10_Science_Question_Paper_QuestionBodh.pdf)
   - Class 10 Science Half Yearly Examination Question Paper (/questions/10th/half-yearly-exam-science-class-10.pdf)
 
+### 15. Class 9 Mathematics (Half Yearly & Annual Exam)
+- Canonical URL: https://www.questionbodh.com/blog/class-9-maths-question-papers-the-definitive-resource-for-half-yearly-and-annual-exams
+- Target Keywords: 9th class maths question paper 2018 to 2019, class 9 maths question paper, class 9 maths half yearly question paper
+- Curricular Coverage: Number Systems, Polynomials, Coordinate Geometry, Linear Equations in Two Variables, Introduction to Euclid's Geometry, Lines and Angles, Triangles (SAS, ASA, SSS congruence), Quadrilaterals, Circles, Heron's Formula, Surface Areas and Volumes, Statistics.
+- Blueprint Breakdown: 80 marks Theory across 6 units (Number Systems 6M, Algebra 20M, Coordinate Geometry 4M, Geometry 27M, Mensuration 13M, Statistics 10M) + 20 marks Internal Assessment (including 5 marks Lab Practical Activities).
+- Verified Downloads:
+  - Class 9 Mathematics Half Yearly Examination Question Paper PDF (/questions/9th/half-yearly-exam-maths-class-9.pdf)
+
 ## Trust, Authority, and Editorial Leadership
 - All examination papers and blueprints on QuestionBodh are collected from official board publications and verified educational archives.
 - Editorial oversight is led by Mohd Aftab (Founder & Lead Academic Curator).
