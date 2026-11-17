@@ -47,8 +47,8 @@ export default function DisclaimerPage() {
         </h2>
         <p>
           If you are a copyright owner or an agent thereof and believe that any content hosted on QuestionBodh infringes upon your copyright, please submit a formal notification to our editorial team at{" "}
-          <a href="mailto:contact@questionbodh.com" className="text-brand-gold hover:underline font-medium">
-            contact@questionbodh.com
+          <a href="mailto:questionbodh@gmail.com" className="text-brand-gold hover:underline font-medium">
+            questionbodh@gmail.com
           </a>. We will promptly review and take appropriate action.
         </p>
       </article>

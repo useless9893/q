@@ -25,8 +25,8 @@ export default function ContactPage() {
           </div>
           <h2 className="font-bold text-text-primary text-base">Email Us</h2>
           <p className="text-xs text-text-muted">For general inquiries & partnerships</p>
-          <a href="mailto:contact@questionbodh.com" className="text-sm font-semibold text-brand-gold hover:underline block pt-1">
-            contact@questionbodh.com
+          <a href="mailto:questionbodh@gmail.com" className="text-sm font-semibold text-brand-gold hover:underline block pt-1">
+            questionbodh@gmail.com
           </a>
         </div>
 
@@ -53,8 +53,8 @@ export default function ContactPage() {
         <h2 className="text-lg font-bold text-text-primary">Academic Corrections & Submissions</h2>
         <p className="text-sm text-text-secondary leading-relaxed">
           If you are a teacher or educator and notice any discrepancy in our model answers, please send the subject, grade, and specific question details to{" "}
-          <a href="mailto:contact@questionbodh.com" className="font-medium text-brand-gold underline">
-            contact@questionbodh.com
+          <a href="mailto:questionbodh@gmail.com" className="font-medium text-brand-gold underline">
+            questionbodh@gmail.com
           </a>{" "}
           with the subject header <em>&quot;Academic Revision Request&quot;</em>.
         </p>

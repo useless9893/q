@@ -48,7 +48,7 @@ export default function AboutPage() {
           Get In Touch
         </h2>
         <p>
-          We continually welcome feedback from teachers, school administrators, and students. If you have suggestions or wish to contribute official model papers, visit our <a href="/contact" className="text-brand-gold hover:underline">Contact page</a> or email us at <a href="mailto:contact@questionbodh.com" className="text-brand-gold hover:underline">contact@questionbodh.com</a>.
+          We continually welcome feedback from teachers, school administrators, and students. If you have suggestions or wish to contribute official model papers, visit our <a href="/contact" className="text-brand-gold hover:underline">Contact page</a> or email us at <a href="mailto:questionbodh@gmail.com" className="text-brand-gold hover:underline">questionbodh@gmail.com</a>.
         </p>
       </article>
     </div>

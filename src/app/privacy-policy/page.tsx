@@ -69,8 +69,8 @@ export default function PrivacyPolicyPage() {
         </h2>
         <p>
           If you have additional questions regarding our Privacy Policy, contact us at{" "}
-          <a href="mailto:contact@questionbodh.com" className="text-brand-gold hover:underline font-medium">
-            contact@questionbodh.com
+          <a href="mailto:questionbodh@gmail.com" className="text-brand-gold hover:underline font-medium">
+            questionbodh@gmail.com
           </a>.
         </p>
       </article>

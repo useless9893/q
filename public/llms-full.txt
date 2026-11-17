@@ -1,7 +1,7 @@
 # QuestionBodh (Full Specification & Academic Manifest)
 Canonical Domain: https://www.questionbodh.com
 Founder & Lead Academic Curator: Mohd Aftab
-Contact Email: contact@questionbodh.com
+Contact Email: questionbodh@gmail.com
 
 QuestionBodh is an educational platform providing open, accessible, and syllabus-aligned academic study guides, examination blueprints, and authentic past question paper PDF downloads for secondary and middle school students in India.
 
@@ -100,4 +100,4 @@ QuestionBodh is an educational platform providing open, accessible, and syllabus
 - Questions, solutions, and marking schemes undergo manual accuracy reviews before publication.
 - Platform provides transparent AdSense compliance disclosures, DART cookie policies, and CCPA/GDPR clauses.
 - Website: https://www.questionbodh.com
-- Contact: contact@questionbodh.com
+- Contact: questionbodh@gmail.com
