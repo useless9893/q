@@ -66,6 +66,64 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: ["/questionbodh-og.webp"],
   },
+  verification: {
+    google: "google375442b868e21bc5.html",
+  },
+};
+
+const globalStructuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_CONFIG.url}#website`,
+      url: SITE_CONFIG.url,
+      name: SITE_CONFIG.name,
+      description: SITE_CONFIG.description,
+      inLanguage: "en-IN",
+      publisher: {
+        "@id": `${SITE_CONFIG.url}#organization`,
+      },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: `${SITE_CONFIG.url}/?q={search_term_string}`,
+        },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_CONFIG.url}#organization`,
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.url,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.url}/sociobodh-logo.webp`,
+        width: 512,
+        height: 512,
+      },
+      founder: {
+        "@type": "Person",
+        "@id": `${SITE_CONFIG.url}/about#author`,
+        name: "Mohd Aftab",
+        jobTitle: "Founder & Lead Academic Curator",
+        image: `${SITE_CONFIG.url}/founder.webp`,
+        url: `${SITE_CONFIG.url}/about`,
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "questionbodh@gmail.com",
+        contactType: "Editorial & Academic Support",
+        availableLanguage: ["English", "Hindi"],
+      },
+      sameAs: [
+        "https://twitter.com/questionbodh",
+        "https://github.com/questionbodh",
+      ],
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -78,6 +136,16 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="QuestionBodh RSS Feed"
+          href={`${SITE_CONFIG.url}/feed.xml`}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(globalStructuredData) }}
+        />
         <Script
           strategy="afterInteractive"
           src="https://www.googletagmanager.com/gtag/js?id=G-1C9C8X70M8"

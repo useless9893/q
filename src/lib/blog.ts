@@ -15,6 +15,11 @@ export interface PostImage {
   title?: string;
 }
 
+export interface PostFAQ {
+  question: string;
+  answer: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -27,6 +32,7 @@ export interface BlogPost {
   keywords: string[];
   downloads: PostDownload[];
   images: PostImage[];
+  faqs: PostFAQ[];
   content: string;
   htmlContent: string;
   mtime: Date;
@@ -239,6 +245,9 @@ export function getAllPosts(): BlogPost[] {
       });
     }
 
+    // Extract FAQs if present
+    const faqs = extractFAQs(content);
+
     posts.push({
       slug: data.slug || slug,
       title: data.title || slug,
@@ -251,6 +260,7 @@ export function getAllPosts(): BlogPost[] {
       keywords: Array.isArray(data.keywords) ? data.keywords : [],
       downloads: Array.isArray(data.downloads) ? data.downloads : [],
       images,
+      faqs,
       content,
       htmlContent: markdownToHtml(content),
       mtime: stat.mtime,
@@ -258,6 +268,59 @@ export function getAllPosts(): BlogPost[] {
   }
 
   return posts.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+}
+
+export function extractFAQs(content: string): PostFAQ[] {
+  const faqMatch = content.match(/##\s*(?:Frequently Asked Questions|FAQ)[\s\S]*?(?=\n##\s|\Z)/i);
+  if (!faqMatch) return [];
+
+  const faqText = faqMatch[0];
+  const faqs: PostFAQ[] = [];
+
+  // Pattern 1: **Question?** Answer
+  const boldRegex = /\*\*([^*\n]+\?)\*\*[\r\n]+([\s\S]*?)(?=(?:\*\*[^*\n]+\?\*\*|###|\Z))/g;
+  let match: RegExpExecArray | null;
+  while ((match = boldRegex.exec(faqText)) !== null) {
+    const question = match[1].trim();
+    const answer = match[2].trim().replace(/\r?\n+/g, " ");
+    if (question && answer) {
+      faqs.push({ question, answer });
+    }
+  }
+
+  // Pattern 2: ### Question? Answer
+  if (faqs.length === 0) {
+    const headingRegex = /###\s*([^#\n]+\?)[\r\n]+([\s\S]*?)(?=(?:###|\Z))/g;
+    while ((match = headingRegex.exec(faqText)) !== null) {
+      const question = match[1].trim();
+      const answer = match[2].trim().replace(/\r?\n+/g, " ");
+      if (question && answer) {
+        faqs.push({ question, answer });
+      }
+    }
+  }
+
+  return faqs;
+}
+
+export function getRelatedPosts(currentSlug: string, limit = 3): BlogPost[] {
+  const allPosts = getAllPosts();
+  const current = allPosts.find((p) => p.slug === currentSlug);
+  if (!current) return allPosts.filter((p) => p.slug !== currentSlug).slice(0, limit);
+
+  // Score posts by relevance: same grade (+3), same subject (+3), same category (+1)
+  const scored = allPosts
+    .filter((p) => p.slug !== currentSlug)
+    .map((p) => {
+      let score = 0;
+      if (current.grade && p.grade && current.grade === p.grade) score += 3;
+      if (current.subject && p.subject && current.subject.toLowerCase().includes(p.subject.toLowerCase())) score += 3;
+      if (p.category === current.category) score += 1;
+      return { post: p, score };
+    })
+    .sort((a, b) => b.score - a.score);
+
+  return scored.slice(0, limit).map((s) => s.post);
 }
 
 export function getPostBySlug(slug: string): BlogPost | null {

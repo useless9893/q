@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_CONFIG.url}/blog/${post.slug}`,
     lastModified: post.mtime,
     changeFrequency: "weekly",
-    priority: 0.8,
+    priority: 0.9,
     images: post.images.map((img) => `${SITE_CONFIG.url}${img.src}`),
   }));
 
