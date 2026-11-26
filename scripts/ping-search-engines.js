@@ -11,7 +11,7 @@ const KEY = 'c61e89df0b624f2f9f1f0e478546b402';
 const KEY_LOCATION = `${BASE_URL}/${KEY}.txt`;
 
 async function main() {
-  console.log('🚀 Initiating Search Engine Ping & IndexNow Notification...\n');
+  console.log('🚀 Initiating Search Engine Ping, WebSub & IndexNow Notification...\n');
 
   // 1. Collect all static and dynamic URLs
   const postsDir = path.join(__dirname, '..', 'content', 'posts');
@@ -63,29 +63,39 @@ async function main() {
     console.error('❌ IndexNow Submission failed:', err.message);
   }
 
-  // 3. Ping Google and Bing Sitemap endpoints
-  const sitemapUrl = encodeURIComponent(`${BASE_URL}/sitemap.xml`);
-  const sitemapEndpoints = [
-    { name: 'Google Sitemap Ping', url: `https://www.google.com/ping?sitemap=${sitemapUrl}` },
-    { name: 'Bing Sitemap Ping', url: `https://www.bing.com/ping?sitemap=${sitemapUrl}` },
-  ];
+  // 3. Ping Google's WebSub (PubSubHubbub) hubs for instant real-time crawl dispatch
+  const feeds = [`${BASE_URL}/feed.xml`, `${BASE_URL}/atom.xml`];
+  const hubs = ['https://pubsubhubbub.appspot.com/', 'https://pubsubhubbub.superfeedr.com/'];
 
-  for (const endpoint of sitemapEndpoints) {
-    try {
-      console.log(`\n📡 Pinging ${endpoint.name}...`);
-      const res = await fetch(endpoint.url);
-      console.log(`ℹ️ ${endpoint.name} returned status: ${res.status}`);
-    } catch (err) {
-      console.warn(`⚠️ ${endpoint.name} request issue: ${err.message}`);
+  console.log('\n⚡ Notifying Google WebSub Hubs for instant feed crawling...');
+  for (const hub of hubs) {
+    for (const feedUrl of feeds) {
+      try {
+        const hubRes = await fetch(hub, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+          body: new URLSearchParams({
+            'hub.mode': 'publish',
+            'hub.url': feedUrl,
+          }).toString(),
+        });
+        console.log(`✅ WebSub Hub (${new URL(hub).hostname}) pinged for ${path.basename(feedUrl)} (Status: ${hubRes.status})`);
+      } catch (err) {
+        console.warn(`⚠️ WebSub Hub ping error for ${hub}:`, err.message);
+      }
     }
   }
 
   console.log('\n✨ Search engine notification routine complete!');
-  console.log('🔔 Pro-tip for instant Google Indexing:');
-  console.log(`   1. In Google Search Console -> Sitemaps, submit:`);
-  console.log(`      - ${BASE_URL}/sitemap.xml`);
-  console.log(`      - ${BASE_URL}/feed.xml (RSS 2.0 feed gives Googlebot instant real-time delta notifications)`);
-  console.log(`      - ${BASE_URL}/sitemap-images.xml`);
+  console.log('🔔 Instructions for Google Search Console (Instant Googlebot Indexing):');
+  console.log(`   1. Open Google Search Console -> Sitemaps tab`);
+  console.log(`   2. Submit the following XML endpoints:`);
+  console.log(`      - sitemap.xml       (Complete site structure)`);
+  console.log(`      - feed.xml          (Googlebot RSS 2.0 delta-feed)`);
+  console.log(`      - atom.xml          (Googlebot Atom 1.0 delta-feed)`);
+  console.log(`      - sitemap-images.xml (High-res images & diagrams)`);
 }
 
 main();

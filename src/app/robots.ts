@@ -44,6 +44,7 @@ export default function robots(): MetadataRoute.Robots {
       `${SITE_CONFIG.url}/sitemap.xml`,
       `${SITE_CONFIG.url}/sitemap-images.xml`,
       `${SITE_CONFIG.url}/feed.xml`,
+      `${SITE_CONFIG.url}/atom.xml`,
     ],
   };
 }

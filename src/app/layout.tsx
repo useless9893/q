@@ -139,8 +139,14 @@ export default function RootLayout({
         <link
           rel="alternate"
           type="application/rss+xml"
-          title="QuestionBodh RSS Feed"
+          title="QuestionBodh RSS 2.0 Feed"
           href={`${SITE_CONFIG.url}/feed.xml`}
+        />
+        <link
+          rel="alternate"
+          type="application/atom+xml"
+          title="QuestionBodh Atom Feed"
+          href={`${SITE_CONFIG.url}/atom.xml`}
         />
         <script
           type="application/ld+json"
