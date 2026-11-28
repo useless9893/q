@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import Link from "next/link";
+import Image from "next/image";
 import { SITE_CONFIG } from "@/lib/constants";
 import "./globals.css";
 import Script from "next/script";
@@ -172,31 +173,38 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans antialiased bg-bg-body text-text-primary min-h-screen flex flex-col justify-between selection:bg-brand-gold selection:text-text-on-gold">
-        {/* Header with older brand theme */}
-        <header className="border-b border-border-subtle bg-bg-card/90 backdrop-blur-md sticky top-0 z-40">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-brand-gold text-text-on-gold flex items-center justify-center font-bold text-lg shadow-sm">
-                Q
+        {/* Header */}
+        <header className="border-b border-border-subtle bg-bg-card/95 backdrop-blur-md sticky top-0 z-40">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+            <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
+              <div className="relative w-8 h-8 sm:w-9 sm:h-9 rounded-xl overflow-hidden border border-border-subtle bg-brand-navy flex items-center justify-center shrink-0">
+                <Image
+                  src="/sociobodh-logo.webp"
+                  alt="QuestionBodh"
+                  width={36}
+                  height={36}
+                  className="object-contain"
+                  priority
+                />
               </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-lg tracking-tight text-text-primary leading-none">
+              <div className="flex flex-col min-w-0">
+                <span className="font-outfit font-bold text-base sm:text-lg tracking-tight text-text-primary leading-tight group-hover:text-brand-gold transition-colors truncate">
                   QuestionBodh
                 </span>
-                <span className="text-[10px] text-text-muted tracking-wider font-medium uppercase mt-0.5">
-                  Academic Exam Hub
+                <span className="hidden sm:inline text-[11px] text-text-muted font-medium tracking-wide">
+                  Academic Exam Repository
                 </span>
               </div>
             </Link>
 
-            <nav className="flex items-center gap-5 text-sm font-medium text-text-secondary">
-              <Link href="/" className="hover:text-brand-gold transition-colors">
+            <nav className="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-text-secondary shrink-0">
+              <Link href="/" className="hover:text-brand-gold transition-colors py-1">
                 Home
               </Link>
-              <Link href="/about" className="hover:text-brand-gold transition-colors">
+              <Link href="/about" className="hover:text-brand-gold transition-colors py-1">
                 About
               </Link>
-              <Link href="/contact" className="hover:text-brand-gold transition-colors">
+              <Link href="/contact" className="hover:text-brand-gold transition-colors py-1">
                 Contact
               </Link>
             </nav>
@@ -206,7 +214,7 @@ export default function RootLayout({
         {/* Main Content */}
         <main className="flex-1">{children}</main>
 
-        {/* Footer with older brand theme */}
+        {/* Footer */}
         <footer className="border-t border-border-subtle bg-bg-card py-10 text-xs text-text-muted mt-16">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border-subtle pb-6">

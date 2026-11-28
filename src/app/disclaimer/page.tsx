@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function DisclaimerPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <article className="p-6 sm:p-10 rounded-2xl bg-bg-card border border-border-subtle shadow-md space-y-6 text-text-secondary leading-relaxed">
+      <article className="p-5 sm:p-8 md:p-10 rounded-2xl bg-bg-card border border-border-subtle shadow-md space-y-6 text-text-secondary leading-relaxed">
         <h1 className="text-3xl font-extrabold text-text-primary mb-2 font-heading">Disclaimer</h1>
         <p className="text-xs text-text-muted mb-6">Last Updated: November 8, 2026</p>
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <article className="p-6 sm:p-10 rounded-2xl bg-bg-card border border-border-subtle shadow-md space-y-6 text-text-secondary leading-relaxed">
+      <article className="p-5 sm:p-8 md:p-10 rounded-2xl bg-bg-card border border-border-subtle shadow-md space-y-6 text-text-secondary leading-relaxed">
         <h1 className="text-3xl font-extrabold text-text-primary mb-2 font-heading">About QuestionBodh</h1>
         <p className="text-xs text-text-muted mb-6">Empowering Students Through Open Academic Resources</p>
 
@@ -48,7 +49,7 @@ export default function AboutPage() {
           Get In Touch
         </h2>
         <p>
-          We continually welcome feedback from teachers, school administrators, and students. If you have suggestions or wish to contribute official model papers, visit our <a href="/contact" className="text-brand-gold hover:underline">Contact page</a> or email us at <a href="mailto:questionbodh@gmail.com" className="text-brand-gold hover:underline">questionbodh@gmail.com</a>.
+          We continually welcome feedback from teachers, school administrators, and students. If you have suggestions or wish to contribute official model papers, visit our <Link href="/contact" className="text-brand-gold hover:underline">Contact page</Link> or email us at <a href="mailto:questionbodh@gmail.com" className="text-brand-gold hover:underline">questionbodh@gmail.com</a>.
         </p>
       </article>
     </div>
