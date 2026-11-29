@@ -30,6 +30,11 @@ export const metadata: Metadata = {
   keywords: SITE_CONFIG.keywords,
   alternates: {
     canonical: SITE_CONFIG.url,
+    languages: {
+      "en-IN": SITE_CONFIG.url,
+      "en": SITE_CONFIG.url,
+      "x-default": SITE_CONFIG.url,
+    },
   },
   authors: [{ name: SITE_CONFIG.author.name, url: SITE_CONFIG.author.url }],
   creator: SITE_CONFIG.author.name,
@@ -47,7 +52,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
+    alternateLocale: ["en_US", "hi_IN"],
     url: SITE_CONFIG.url,
     siteName: SITE_CONFIG.name,
     title: "QuestionBodh — Academic Question Papers & Study Guides",
@@ -133,7 +139,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${outfit.variable} ${inter.variable} scroll-smooth`}>
+    <html lang="en-IN" className={`${outfit.variable} ${inter.variable} scroll-smooth`}>
       <head>
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />

@@ -7,7 +7,14 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about QuestionBodh, our academic mission, curriculum standards, and editorial leadership under Mohd Aftab. Providing free, verified question papers across India.",
-  alternates: { canonical: `${SITE_CONFIG.url}/about` },
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/about`,
+    languages: {
+      "en-IN": `${SITE_CONFIG.url}/about`,
+      "en": `${SITE_CONFIG.url}/about`,
+      "x-default": `${SITE_CONFIG.url}/about`,
+    },
+  },
 };
 
 export default function AboutPage() {

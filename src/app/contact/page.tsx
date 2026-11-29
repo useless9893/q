@@ -7,7 +7,14 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Get in touch with QuestionBodh's academic editorial team. Submit error reports, contribute board question papers, or make institutional inquiries.",
-  alternates: { canonical: `${SITE_CONFIG.url}/contact` },
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/contact`,
+    languages: {
+      "en-IN": `${SITE_CONFIG.url}/contact`,
+      "en": `${SITE_CONFIG.url}/contact`,
+      "x-default": `${SITE_CONFIG.url}/contact`,
+    },
+  },
 };
 
 export default function ContactPage() {

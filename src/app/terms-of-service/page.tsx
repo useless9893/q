@@ -7,7 +7,14 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description:
     "Terms and Conditions governing the use of QuestionBodh educational materials, question papers, downloads, and revision guides.",
-  alternates: { canonical: `${SITE_CONFIG.url}/terms-of-service` },
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/terms-of-service`,
+    languages: {
+      "en-IN": `${SITE_CONFIG.url}/terms-of-service`,
+      "en": `${SITE_CONFIG.url}/terms-of-service`,
+      "x-default": `${SITE_CONFIG.url}/terms-of-service`,
+    },
+  },
 };
 
 export default function TermsOfServicePage() {

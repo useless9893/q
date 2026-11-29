@@ -7,7 +7,14 @@ export const metadata: Metadata = {
   title: "Disclaimer",
   description:
     "Official educational disclaimer, non-affiliation notice, and fair use policy for QuestionBodh. We are an independent academic study repository.",
-  alternates: { canonical: `${SITE_CONFIG.url}/disclaimer` },
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/disclaimer`,
+    languages: {
+      "en-IN": `${SITE_CONFIG.url}/disclaimer`,
+      "en": `${SITE_CONFIG.url}/disclaimer`,
+      "x-default": `${SITE_CONFIG.url}/disclaimer`,
+    },
+  },
 };
 
 export default function DisclaimerPage() {

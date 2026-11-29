@@ -6,7 +6,14 @@ import { Shield, Lock, Eye, CheckCircle2, Cookie, HelpCircle, ArrowRight } from 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `Official Privacy Policy and Cookie Statement for QuestionBodh, including Google AdSense advertising disclosures, user rights under GDPR and CCPA, and children's privacy protections.`,
-  alternates: { canonical: `${SITE_CONFIG.url}/privacy-policy` },
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/privacy-policy`,
+    languages: {
+      "en-IN": `${SITE_CONFIG.url}/privacy-policy`,
+      "en": `${SITE_CONFIG.url}/privacy-policy`,
+      "x-default": `${SITE_CONFIG.url}/privacy-policy`,
+    },
+  },
 };
 
 export default function PrivacyPolicyPage() {
