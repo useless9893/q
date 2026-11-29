@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "You are Offline | QuestionBodh",
+  title: "You are Offline",
   description: "You appear to be offline. Any question papers you previously visited remain accessible.",
   robots: {
     index: false,

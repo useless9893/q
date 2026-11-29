@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Page Not Found | QuestionBodh",
+  title: "Page Not Found",
   description: "The page you are looking for does not exist or has been moved.",
   robots: {
     index: false,

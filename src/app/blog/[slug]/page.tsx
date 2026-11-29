@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     : `${SITE_CONFIG.url}/opengraph-image`;
 
   return {
-    title: `${post.title} | QuestionBodh`,
+    title: post.title,
     description: post.description,
     keywords: post.keywords,
     alternates: {
