@@ -11,31 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const postEntries: MetadataRoute.Sitemap = posts.map((post) => {
     const pageUrl = `${SITE_CONFIG.url}/blog/${post.slug}`;
-    const subjectLower = (post.subject || "").toLowerCase();
-    const titleLower = post.title.toLowerCase();
-
-    const languages: Record<string, string> = {
-      "en-IN": pageUrl,
-      "en": pageUrl,
-      "x-default": pageUrl,
-    };
-
-    if (subjectLower.includes("hindi") || titleLower.includes("hindi") || titleLower.includes("kavyansh")) {
-      languages["hi-IN"] = pageUrl;
-      languages["hi"] = pageUrl;
-    } else if (subjectLower.includes("telugu") || titleLower.includes("telugu")) {
-      languages["te-IN"] = pageUrl;
-      languages["te"] = pageUrl;
-    } else if (subjectLower.includes("bengali") || titleLower.includes("bengali")) {
-      languages["bn-IN"] = pageUrl;
-      languages["bn"] = pageUrl;
-    } else if (subjectLower.includes("urdu") || titleLower.includes("urdu")) {
-      languages["ur-IN"] = pageUrl;
-      languages["ur"] = pageUrl;
-    } else if (subjectLower.includes("sanskrit") || titleLower.includes("sanskrit")) {
-      languages["sa-IN"] = pageUrl;
-      languages["sa"] = pageUrl;
-    }
 
     return {
       url: pageUrl,
@@ -44,7 +19,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       images: post.images.map((img) => `${SITE_CONFIG.url}${img.src}`),
       alternates: {
-        languages,
+        languages: {
+          "en-IN": pageUrl,
+          "en": pageUrl,
+          "x-default": pageUrl,
+        },
       },
     };
   });

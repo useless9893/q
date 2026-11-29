@@ -46,31 +46,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     ? `${SITE_CONFIG.url}${post.images[0].src}`
     : `${SITE_CONFIG.url}/opengraph-image`;
 
-  const subjectLower = (post.subject || "").toLowerCase();
-  const titleLower = post.title.toLowerCase();
-
   const languageAlternates: Record<string, string> = {
     "en-IN": pageUrl,
     "en": pageUrl,
     "x-default": pageUrl,
   };
-
-  if (subjectLower.includes("hindi") || titleLower.includes("hindi") || titleLower.includes("kavyansh")) {
-    languageAlternates["hi-IN"] = pageUrl;
-    languageAlternates["hi"] = pageUrl;
-  } else if (subjectLower.includes("telugu") || titleLower.includes("telugu")) {
-    languageAlternates["te-IN"] = pageUrl;
-    languageAlternates["te"] = pageUrl;
-  } else if (subjectLower.includes("bengali") || titleLower.includes("bengali")) {
-    languageAlternates["bn-IN"] = pageUrl;
-    languageAlternates["bn"] = pageUrl;
-  } else if (subjectLower.includes("urdu") || titleLower.includes("urdu")) {
-    languageAlternates["ur-IN"] = pageUrl;
-    languageAlternates["ur"] = pageUrl;
-  } else if (subjectLower.includes("sanskrit") || titleLower.includes("sanskrit")) {
-    languageAlternates["sa-IN"] = pageUrl;
-    languageAlternates["sa"] = pageUrl;
-  }
 
   return {
     title: post.title,
@@ -86,7 +66,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: pageUrl,
       siteName: SITE_CONFIG.name,
       locale: "en_IN",
-      alternateLocale: subjectLower.includes("hindi") ? ["hi_IN", "en_US"] : ["en_US"],
+      alternateLocale: ["en_US"],
       type: "article",
       publishedTime: post.date,
       authors: [post.author],
@@ -161,17 +141,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         },
         headline: post.title,
         description: post.description,
-        inLanguage: (post.subject || "").toLowerCase().includes("hindi") || post.title.toLowerCase().includes("hindi")
-          ? ["hi-IN", "en-IN"]
-          : (post.subject || "").toLowerCase().includes("telugu")
-          ? ["te-IN", "en-IN"]
-          : (post.subject || "").toLowerCase().includes("bengali")
-          ? ["bn-IN", "en-IN"]
-          : (post.subject || "").toLowerCase().includes("urdu")
-          ? ["ur-IN", "en-IN"]
-          : (post.subject || "").toLowerCase().includes("sanskrit")
-          ? ["sa-IN", "en-IN"]
-          : "en-IN",
+        inLanguage: "en-IN",
         url: pageUrl,
         datePublished: post.date,
         dateModified: post.mtime.toISOString(),
