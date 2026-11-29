@@ -2,11 +2,11 @@
 
 import { useState, useMemo } from "react";
 import Link from "next/link";
-import { BlogPost } from "@/lib/blog";
+import { PostSummary } from "@/lib/blog";
 import { Search, Calendar, ArrowRight, FileText, X } from "lucide-react";
 
 interface ArticleDirectoryProps {
-  initialPosts: BlogPost[];
+  initialPosts: PostSummary[];
 }
 
 const FILTER_GRADES = ["All", "Class 10", "Class 9", "Class 8", "Class 6"];
@@ -33,9 +33,8 @@ export default function ArticleDirectory({ initialPosts }: ArticleDirectoryProps
         const inDesc = post.description.toLowerCase().includes(q);
         const inSubject = (post.subject || "").toLowerCase().includes(q);
         const inCategory = post.category.toLowerCase().includes(q);
-        const inKeywords = post.keywords.some((kw) => kw.toLowerCase().includes(q));
 
-        if (!inTitle && !inDesc && !inSubject && !inCategory && !inKeywords) {
+        if (!inTitle && !inDesc && !inSubject && !inCategory) {
           return false;
         }
       }
@@ -153,7 +152,7 @@ export default function ArticleDirectory({ initialPosts }: ArticleDirectoryProps
               </div>
 
               <div className="pt-4 mt-4 border-t border-border-subtle flex flex-wrap items-center justify-between gap-2">
-                {post.downloads.length > 0 ? (
+                {post.hasDownloads ? (
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded shrink-0">
                     <FileText className="w-3 h-3" /> PDF Included
                   </span>

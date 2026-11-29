@@ -21,6 +21,17 @@ export interface PostFAQ {
   answer: string;
 }
 
+export interface PostSummary {
+  slug: string;
+  title: string;
+  description: string;
+  date: string;
+  category: string;
+  grade?: string;
+  subject?: string;
+  hasDownloads: boolean;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -53,6 +64,42 @@ marked.use({
 
 export function markdownToHtml(md: string): string {
   return marked.parse(md) as string;
+}
+
+export function getPostSummaries(): PostSummary[] {
+  if (!fs.existsSync(postsDirectory)) {
+    return [];
+  }
+
+  const filenames = fs.readdirSync(postsDirectory);
+  const summaries: PostSummary[] = [];
+
+  for (const filename of filenames) {
+    if (!filename.endsWith(".md")) continue;
+
+    const fullPath = path.join(postsDirectory, filename);
+    const fileContent = fs.readFileSync(fullPath, "utf-8");
+    const stat = fs.statSync(fullPath);
+    const { data } = matter(fileContent);
+
+    if (!data.title) continue;
+
+    const slug = filename.replace(/\.md$/, "");
+    const rawDownloads = Array.isArray(data.downloads) ? data.downloads : [];
+
+    summaries.push({
+      slug: data.slug || slug,
+      title: data.title || slug,
+      description: data.description || "",
+      date: data.date || stat.mtime.toISOString().split("T")[0],
+      category: data.category || "Question Papers",
+      grade: data.grade || "",
+      subject: data.subject || "",
+      hasDownloads: rawDownloads.length > 0,
+    });
+  }
+
+  return summaries.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
 export function getAllPosts(): BlogPost[] {

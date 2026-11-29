@@ -139,6 +139,22 @@ export default function ContactPage() {
           </p>
         </section>
 
+        {/* Support for Parents & Homeschoolers */}
+        <section className="space-y-4 pt-6 border-t border-border-subtle">
+          <div className="flex items-center gap-2.5">
+            <HelpCircle className="w-5 h-5 text-brand-gold shrink-0" />
+            <h2 className="text-xl sm:text-2xl font-bold text-text-primary font-outfit">
+              Support for Parents, Tutors & Homeschoolers
+            </h2>
+          </div>
+          <p>
+            Navigating changing board patterns (such as NEP 2020 competency-based questions, case-based questions, and assertion-reason formats) can be daunting for parents and private tutors guiding students at home.
+          </p>
+          <p>
+            If you are assisting your child with exam preparation and need guidance on understanding official marking weightages, subject blueprint distributions, or locating syllabus-compliant revision resources, please reach out to our academic desk. Our curators are pleased to direct you toward verified public guidelines and free official syllabus circulars.
+          </p>
+        </section>
+
         {/* Copyright, Rights & Legal Communication */}
         <section className="space-y-4 pt-6 border-t border-border-subtle">
           <div className="flex items-center gap-2.5">
